@@ -1,0 +1,93 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║         ▶️  HOW TO RUN IN INTELLIJ IDEA  ▶️                    ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+✅ SETUP COMPLETE!
+═══════════════════════════════════════════════════════════════
+
+I've configured IntelliJ IDEA to run your JavaFX application.
+
+
+🚀 METHOD 1 - CLICK THE GREEN PLAY BUTTON (EASIEST)
+═══════════════════════════════════════════════════════════════
+
+1. Look at the top toolbar in IntelliJ
+2. You'll see a dropdown that says "Run JavaFX App (Maven)"
+3. Click the green ▶️ play button next to it
+4. Your app will launch! 🎉
+
+
+🚀 METHOD 2 - RIGHT-CLICK RUN
+═══════════════════════════════════════════════════════════════
+
+1. Open: src/main/java/ui/WeddingPlannerApp.java
+2. Right-click anywhere in the file
+3. Select "Run 'WeddingPlannerApp.main()'"
+4. Your app will launch! 🎉
+
+
+🚀 METHOD 3 - MAVEN PANEL
+═══════════════════════════════════════════════════════════════
+
+1. Open Maven panel (View → Tool Windows → Maven)
+2. Expand: wedding_planner → Plugins → javafx
+3. Double-click "javafx:run"
+4. Your app will launch! 🎉
+
+
+🚀 METHOD 4 - KEYBOARD SHORTCUT
+═══════════════════════════════════════════════════════════════
+
+Press: Shift + F10
+(After selecting the run configuration once)
+
+
+📋 WHAT I CONFIGURED:
+═══════════════════════════════════════════════════════════════
+
+✅ Created run configuration: "Run JavaFX App (Maven)"
+✅ Set it as default (selected automatically)
+✅ Configured JavaFX module path
+✅ Set main class: ui.WeddingPlannerApp
+
+
+⚙️ IF YOU DON'T SEE THE RUN BUTTON:
+═══════════════════════════════════════════════════════════════
+
+1. Close IntelliJ IDEA completely
+2. Reopen the project
+3. Wait for Maven to sync (bottom right corner)
+4. The run configuration will appear
+
+
+💡 TIP - RELOAD MAVEN:
+═══════════════════════════════════════════════════════════════
+
+If IntelliJ shows JavaFX errors:
+1. Right-click on pom.xml
+2. Select "Maven → Reload Project"
+3. Wait for dependencies to download
+4. Errors will disappear!
+
+
+🎨 ONCE RUNNING:
+═══════════════════════════════════════════════════════════════
+
+You'll see:
+• Main menu window with 3 buttons
+• Click "Gestion des Événements" → Events interface
+• Click "Gestion des Invités" → Guests interface
+• Full CRUD functionality with beautiful UI!
+
+
+✅ YOU'RE READY!
+═══════════════════════════════════════════════════════════════
+
+Just click the green ▶️ button at the top of IntelliJ!
+
+The configuration is already set up and ready to go.
+
+ENJOY YOUR WEDDING PLANNER APP! 🎊

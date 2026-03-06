@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="18.0" style="-fx-background-color: #f5f5f5;"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ui.controller.LoginController">
+    <padding>
+        <Insets bottom="25.0" left="25.0" right="25.0" top="25.0" />
+    </padding>
+
+    <!-- Title -->
+    <Label text="Wedding Planner" textFill="#2c3e50">
+        <font>
+            <Font name="System Bold" size="26.0" />
+        </font>
+    </Label>
+
+    <Label text="Système de Gestion d'Événements" textFill="#7f8c8d">
+        <font>
+            <Font size="12.0" />
+        </font>
+        <VBox.margin>
+            <Insets bottom="8.0" />
+        </VBox.margin>
+    </Label>
+
+    <!-- Login Form -->
+    <VBox spacing="12.0" alignment="CENTER" style="-fx-background-color: white; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0, 0, 2);" prefWidth="480.0">
+        <padding>
+            <Insets top="20.0" left="25.0" right="25.0" bottom="20.0" />
+        </padding>
+
+        <Label text="Connexion" textFill="#2c3e50">
+            <font>
+                <Font name="System Bold" size="20.0" />
+            </font>
+            <VBox.margin>
+                <Insets bottom="3.0" />
+            </VBox.margin>
+        </Label>
+
+        <!-- Username Field -->
+        <VBox spacing="6.0" prefWidth="430.0">
+            <Label text="Nom d'utilisateur" textFill="#7f8c8d">
+                <font>
+                    <Font size="12.0" />
+                </font>
+            </Label>
+            <TextField fx:id="usernameField" promptText="" prefHeight="38.0"
+                       style="-fx-background-radius: 6; -fx-border-color: #d0d0d0; -fx-border-radius: 6; -fx-border-width: 1; -fx-font-size: 13px; -fx-padding: 8;">
+            </TextField>
+        </VBox>
+
+        <!-- Password Field -->
+        <VBox spacing="6.0" prefWidth="430.0">
+            <Label text="Mot de passe" textFill="#7f8c8d">
+                <font>
+                    <Font size="12.0" />
+                </font>
+            </Label>
+            <PasswordField fx:id="passwordField" promptText="••••••••" prefHeight="38.0"
+                           style="-fx-background-radius: 6; -fx-border-color: #d0d0d0; -fx-border-radius: 6; -fx-border-width: 1; -fx-font-size: 13px; -fx-padding: 8;">
+            </PasswordField>
+        </VBox>
+
+        <!-- Error Label -->
+        <Label fx:id="errorLabel" textFill="#e74c3c" visible="false" wrapText="true" maxWidth="430.0" alignment="CENTER">
+            <font>
+                <Font size="11.0" />
+            </font>
+        </Label>
+
+        <!-- Login Button -->
+        <Button text="Se connecter" onAction="#handleLogin" prefWidth="430.0" prefHeight="42.0"
+                style="-fx-background-color: #c89666; -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 6; -fx-cursor: hand; -fx-font-weight: bold;">
+            <VBox.margin>
+                <Insets top="3.0" />
+            </VBox.margin>
+        </Button>
+    </VBox>
+
+    <!-- Footer -->
+    <Label text="© 2024 Wedding Planner - Tous droits réservés" textFill="#95a5a6">
+        <font>
+            <Font size="9.5" />
+        </font>
+        <VBox.margin>
+            <Insets top="8.0" />
+        </VBox.margin>
+    </Label>
+</VBox>

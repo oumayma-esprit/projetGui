@@ -1,0 +1,63 @@
+═══════════════════════════════════════════════════════════════
+                    ✅ INTELLIJ READY! ✅
+═══════════════════════════════════════════════════════════════
+
+
+📍 LOOK AT THE TOP OF INTELLIJ:
+═══════════════════════════════════════════════════════════════
+
+You should see:
+
+┌────────────────────────────────────────────────┐
+│  [Run JavaFX App (Maven) ▼]  ▶️  🐛  🛑       │  ← TOP TOOLBAR
+└────────────────────────────────────────────────┘
+         ↑                        ↑
+      Dropdown               GREEN PLAY
+                            BUTTON HERE!
+
+
+🎯 TO RUN YOUR APP:
+═══════════════════════════════════════════════════════════════
+
+   Click the green ▶️ button
+
+
+That's it! Your JavaFX app will start showing:
+• Main Menu window
+• Events Management interface
+• Guests Management interface
+
+
+📝 ALTERNATIVE WAYS TO RUN:
+═══════════════════════════════════════════════════════════════
+
+1. Press Shift + F10 (keyboard shortcut)
+
+2. Open: ui/WeddingPlannerApp.java
+   Right-click → Run 'WeddingPlannerApp.main()'
+
+3. Use Maven panel:
+   Plugins → javafx → javafx:run
+
+
+🔧 WHAT I CONFIGURED:
+═══════════════════════════════════════════════════════════════
+
+✅ .idea/runConfigurations/Run_JavaFX_App__Maven_.xml
+✅ .idea/runConfigurations/WeddingPlannerApp.xml
+✅ .idea/workspace.xml (set default config)
+
+
+⚠️ IF BUTTON DOESN'T APPEAR:
+═══════════════════════════════════════════════════════════════
+
+1. Close IntelliJ
+2. Reopen the project folder
+3. Wait for indexing to complete
+4. Green button will appear!
+
+
+🎊 YOU'RE ALL SET!
+═══════════════════════════════════════════════════════════════
+
+Just click ▶️ and watch your app launch!

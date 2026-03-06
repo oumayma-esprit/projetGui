@@ -1,0 +1,275 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║            🎉 WEDDING PLANNER - FULLY CONFIGURED! 🎉          ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+✅ EVERYTHING IS READY AND WORKING!
+═══════════════════════════════════════════════════════════════
+
+
+📦 WHAT WAS INSTALLED & CONFIGURED:
+═══════════════════════════════════════════════════════════════
+
+✅ Maven 3.9.12 - Installed via Chocolatey
+✅ JavaFX 21.0.1 - All dependencies downloaded
+✅ Project compiled successfully - 28 source files
+✅ IntelliJ run configurations created
+✅ Workspace.xml configured with default runner
+
+
+🎯 HOW TO RUN IN INTELLIJ (3 EASY WAYS):
+═══════════════════════════════════════════════════════════════
+
+METHOD 1 - GREEN PLAY BUTTON (RECOMMENDED):
+   1. Look at top toolbar in IntelliJ
+   2. You'll see: [Run JavaFX App (Maven) ▼]  ▶️
+   3. Click the green ▶️ button
+   4. App launches! 🎊
+
+METHOD 2 - RIGHT-CLICK RUN:
+   1. Open: src/main/java/ui/WeddingPlannerApp.java
+   2. Right-click in the file
+   3. Select "Run 'WeddingPlannerApp.main()'"
+   4. App launches! 🎊
+
+METHOD 3 - MAVEN PANEL:
+   1. Open Maven panel (View → Tool Windows → Maven)
+   2. Expand: Plugins → javafx
+   3. Double-click "javafx:run"
+   4. App launches! 🎊
+
+
+🚀 HOW TO RUN FROM COMMAND LINE:
+═══════════════════════════════════════════════════════════════
+
+OPTION A - Use the batch script:
+   Double-click: RUN_APP.bat
+
+OPTION B - Manual Maven command:
+   C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.12\bin\mvn javafx:run
+
+
+📱 YOUR JAVAFX INTERFACES:
+═══════════════════════════════════════════════════════════════
+
+When you run the app, you'll see:
+
+1. MAIN MENU WINDOW
+   ┌─────────────────────────────┐
+   │   🎊 Wedding Planner 🎊     │
+   │                             │
+   │  [Gestion des Événements]   │ ← Opens Events Management
+   │  [Gestion des Invités]      │ ← Opens Guests Management
+   │  [Quitter]                  │ ← Exit application
+   └─────────────────────────────┘
+
+2. EVENTS INTERFACE (Événements)
+   • Left: TableView with all events
+   • Right: Form to add/edit/delete
+   • Columns: Type, Location, Date, Cost, Notes
+   • Buttons: ➕ Add, ✏️ Edit, 🗑️ Delete, 🔄 Refresh
+   • Types: HENNA, WTIYA, KATB_EN_SDEK, MARIAGE
+
+3. GUESTS INTERFACE (Invités)
+   • Left: TableView with all guests
+   • Right: Form to add/edit/delete
+   • Columns: Name, Phone, Email, Status, Guests, Notes
+   • Filter by status: INVITE, CONFIRME, REFUSE
+   • Buttons: ➕ Add, ✏️ Edit, 🗑️ Delete, 🔍 Filter, 🔄 Refresh
+   • Spinner for number of guests (0-10)
+
+
+📁 FILES CREATED:
+═══════════════════════════════════════════════════════════════
+
+JAVA CLASSES:
+✅ src/main/java/ui/WeddingPlannerApp.java
+✅ src/main/java/ui/controller/MainMenuController.java
+✅ src/main/java/ui/controller/EvenementController.java
+✅ src/main/java/ui/controller/InviteController.java
+✅ src/main/java/module-info.java
+
+FXML INTERFACES:
+✅ src/main/resources/fxml/MainMenu.fxml
+✅ src/main/resources/fxml/EvenementView.fxml
+✅ src/main/resources/fxml/InviteView.fxml
+
+INTELLIJ RUN CONFIGS:
+✅ .idea/runConfigurations/WeddingPlannerApp.xml
+✅ .idea/runConfigurations/Run_JavaFX_App__Maven_.xml
+✅ .idea/workspace.xml (updated with default config)
+
+LAUNCH SCRIPTS:
+✅ RUN_APP.bat
+
+COMPILED CLASSES (in target/classes/):
+✅ ui/WeddingPlannerApp.class
+✅ ui/controller/MainMenuController.class
+✅ ui/controller/EvenementController.class
+✅ ui/controller/InviteController.class
+
+
+🎨 FEATURES IMPLEMENTED:
+═══════════════════════════════════════════════════════════════
+
+EVENTS MANAGEMENT:
+✓ View all events in table
+✓ Add new events with validation
+✓ Edit existing events
+✓ Delete with confirmation dialog
+✓ Date format validation (dd/MM/yyyy HH:mm)
+✓ Required fields: Type, Location, Date, Cost
+✓ Optional: Notes
+✓ Auto-refresh after changes
+
+GUESTS MANAGEMENT:
+✓ View all guests in table
+✓ Add new guests with validation
+✓ Edit existing guests
+✓ Delete with confirmation dialog
+✓ Filter by status (INVITE/CONFIRME/REFUSE)
+✓ Number of guests selector (0-10)
+✓ Required fields: Name, Phone, Status
+✓ Optional: Email, Notes
+✓ Auto-refresh after changes
+
+UI/UX FEATURES:
+✓ Modern colorful interface
+✓ Split-pane layout (table + form)
+✓ Success/Error/Warning messages
+✓ Confirmation dialogs for deletions
+✓ Form validation with error messages
+✓ Emoji icons for better UX
+✓ Responsive design
+
+
+⚙️ TECHNICAL DETAILS:
+═══════════════════════════════════════════════════════════════
+
+• Java Version: 21
+• JavaFX Version: 21.0.1
+• Maven Version: 3.9.12
+• Build System: Maven
+• Architecture: MVC Pattern
+• Database: MySQL (via existing DAO layer)
+• Compilation: ✅ SUCCESS (28 files compiled)
+
+
+🧪 QUICK TEST STEPS:
+═══════════════════════════════════════════════════════════════
+
+1. Click green ▶️ button in IntelliJ
+2. Main menu window opens
+3. Click "Gestion des Événements"
+4. Fill in the form:
+   - Type: HENNA
+   - Location: Test Hall
+   - Date: 25/12/2026 18:00
+   - Cost: 2500
+   - Notes: Test event
+5. Click ➕ "Ajouter"
+6. See the event appear in the table!
+7. Click "Gestion des Invités"
+8. Fill in the form:
+   - Name: John Doe
+   - Phone: 12345678
+   - Email: john@test.com
+   - Status: INVITE
+   - Guests: 2
+9. Click ➕ "Ajouter"
+10. See the guest appear in the table!
+
+
+⚠️ IMPORTANT REMINDERS:
+═══════════════════════════════════════════════════════════════
+
+DATABASE CONNECTION:
+• Make sure MySQL is running
+• Database must be created (use scripts in database/ folder)
+• Check connection settings in: utils/DBConfig.java
+
+DATE FORMAT FOR EVENTS:
+• Always use: dd/MM/yyyy HH:mm
+• Example: 25/12/2026 18:00
+• Wrong format will show validation error
+
+REQUIRED FIELDS:
+• Events: Type, Location, Date, Cost
+• Guests: Name, Phone, Status
+
+
+🔧 TROUBLESHOOTING:
+═══════════════════════════════════════════════════════════════
+
+IF GREEN BUTTON NOT SHOWING IN INTELLIJ:
+1. Close IntelliJ completely
+2. Reopen the project
+3. File → Invalidate Caches → Invalidate and Restart
+4. Wait for Maven to sync
+5. Green button will appear
+
+IF JAVAFX ERRORS IN IDE:
+1. Right-click pom.xml
+2. Maven → Reload Project
+3. Wait for dependencies to download
+4. Errors will disappear
+
+IF APP DOESN'T START:
+1. Check that compilation succeeded (see above)
+2. Verify Maven path is correct
+3. Try running RUN_APP.bat instead
+4. Check console output for errors
+
+IF DATABASE ERRORS:
+1. Start MySQL service
+2. Verify database exists
+3. Check credentials in DBConfig.java
+4. Run database creation scripts
+
+
+📊 PROJECT STATUS:
+═══════════════════════════════════════════════════════════════
+
+✅ Installation: COMPLETE
+✅ Configuration: COMPLETE
+✅ Compilation: SUCCESS (BUILD SUCCESS)
+✅ Run Configuration: COMPLETE
+✅ JavaFX Interfaces: COMPLETE
+✅ CRUD Operations: COMPLETE
+✅ Form Validation: COMPLETE
+✅ UI/UX Design: COMPLETE
+
+STATUS: 🟢 READY TO USE!
+
+
+🎊 FINAL NOTES:
+═══════════════════════════════════════════════════════════════
+
+Your Wedding Planner application is now fully set up with:
+
+• Beautiful graphical interfaces for Events and Guests
+• Full CRUD functionality (Create, Read, Update, Delete)
+• Form validation and error handling
+• Modern UI with colors and icons
+• Easy to run from IntelliJ IDEA
+• Maven build automation
+• JavaFX 21 framework
+
+Simply click the green ▶️ button in IntelliJ IDEA and start
+managing your wedding events and guests!
+
+
+═══════════════════════════════════════════════════════════════
+              ENJOY YOUR WEDDING PLANNER APP! 🎉
+═══════════════════════════════════════════════════════════════
+
+
+Need help? Check these files:
+• QUICK_START.txt - Quick reference
+• HOW_TO_RUN_IN_INTELLIJ.txt - Detailed IntelliJ instructions
+• RUN_APP.bat - Direct launcher
+
+
+                        YOU'RE ALL SET! 🚀

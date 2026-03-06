@@ -1,0 +1,153 @@
+r═══════════════════════════════════════════════════════════════
+          ✅ WEDDING PLANNER JAVAFX - READY TO USE! ✅
+═══════════════════════════════════════════════════════════════
+
+🎉 INSTALLATION COMPLETE!
+
+I've successfully:
+1. ✅ Installed Maven 3.9.12 using Chocolatey
+2. ✅ Downloaded all JavaFX 21 dependencies
+3. ✅ Compiled your project successfully
+4. ✅ Created launch scripts
+
+═══════════════════════════════════════════════════════════════
+                    🚀 HOW TO RUN THE APP
+═══════════════════════════════════════════════════════════════
+
+OPTION 1 - Double-click this file:
+   📄 RUN_APP.bat
+
+OPTION 2 - From command line:
+   cd C:\Users\MSI\Desktop\java_project\wedding_planner1\wedding_planner
+   C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.12\bin\mvn javafx:run
+
+═══════════════════════════════════════════════════════════════
+                  📱 WHAT YOU'LL SEE
+═══════════════════════════════════════════════════════════════
+
+MENU WINDOW:
+   • Wedding Planner title
+   • [Gestion des Événements] button → Opens Events interface
+   • [Gestion des Invités] button → Opens Guests interface
+   • [Quitter] button → Exit
+
+EVENTS INTERFACE:
+   • Table showing all events (Type, Location, Date, Cost, Notes)
+   • Form to add/edit events
+   • Buttons: ➕ Add, ✏️ Edit, 🗑️ Delete, 🔄 Refresh
+
+GUESTS INTERFACE:
+   • Table showing all guests (Name, Phone, Email, Status, Guests, Notes)
+   • Form to add/edit guests
+   • Filter by status dropdown
+   • Buttons: ➕ Add, ✏️ Edit, 🗑️ Delete, 🔍 Filter, 🔄 Refresh
+
+═══════════════════════════════════════════════════════════════
+                      📁 FILES CREATED
+═══════════════════════════════════════════════════════════════
+
+UI FILES:
+   ✅ src/main/java/ui/WeddingPlannerApp.java
+   ✅ src/main/java/ui/controller/MainMenuController.java
+   ✅ src/main/java/ui/controller/EvenementController.java
+   ✅ src/main/java/ui/controller/InviteController.java
+
+FXML FILES:
+   ✅ src/main/resources/fxml/MainMenu.fxml
+   ✅ src/main/resources/fxml/EvenementView.fxml
+   ✅ src/main/resources/fxml/InviteView.fxml
+
+CONFIGURATION:
+   ✅ pom.xml (updated with JavaFX dependencies)
+   ✅ src/main/java/module-info.java
+
+LAUNCH SCRIPTS:
+   ✅ RUN_APP.bat (Windows batch script)
+
+═══════════════════════════════════════════════════════════════
+                    ⚙️ WHAT WAS INSTALLED
+═══════════════════════════════════════════════════════════════
+
+• Maven 3.9.12
+  Location: C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.12
+
+• JavaFX 21.0.1 (downloaded by Maven)
+  - javafx-controls
+  - javafx-fxml
+  - javafx-graphics
+  - javafx-base
+
+• MySQL Connector/J 9.1.0
+
+═══════════════════════════════════════════════════════════════
+                    ✅ COMPILATION STATUS
+═══════════════════════════════════════════════════════════════
+
+BUILD SUCCESS ✅
+- 28 source files compiled
+- All dependencies downloaded
+- Target classes created
+
+═══════════════════════════════════════════════════════════════
+                 📝 QUICK USAGE GUIDE
+═══════════════════════════════════════════════════════════════
+
+ADD AN EVENT:
+1. Click "Gestion des Événements"
+2. Select Type (HENNA, WTIYA, KATB_EN_SDEK, MARIAGE)
+3. Enter Location
+4. Enter Date (format: dd/MM/yyyy HH:mm, e.g., 25/12/2026 18:00)
+5. Enter Cost
+6. Add Notes (optional)
+7. Click ➕ "Ajouter"
+
+ADD A GUEST:
+1. Click "Gestion des Invités"
+2. Enter Name
+3. Enter Phone
+4. Enter Email (optional)
+5. Select Status (INVITE, CONFIRME, REFUSE)
+6. Set number of guests (0-10)
+7. Add Notes (optional)
+8. Click ➕ "Ajouter"
+
+FILTER GUESTS:
+1. In Guests interface
+2. Select status from dropdown
+3. Click 🔍 "Filtrer"
+4. Click 🔄 "Rafraîchir" to see all
+
+═══════════════════════════════════════════════════════════════
+                    ⚠️ IMPORTANT NOTES
+═══════════════════════════════════════════════════════════════
+
+DATABASE:
+   • Make sure MySQL is running
+   • Database must be created (use scripts in database/ folder)
+   • Check connection settings in utils/DBConfig.java
+
+DATE FORMAT:
+   • Always use: dd/MM/yyyy HH:mm
+   • Example: 25/12/2026 18:00
+
+REQUIRED FIELDS:
+   Events: Type, Location, Date, Cost
+   Guests: Name, Phone, Status
+
+═══════════════════════════════════════════════════════════════
+              🎊 YOUR APP IS READY! 🎊
+═══════════════════════════════════════════════════════════════
+
+Just double-click RUN_APP.bat to start the application!
+
+The graphical interface will open automatically showing:
+- Beautiful modern design with colors
+- Full CRUD operations for Events and Guests
+- Table views with sorting
+- Form validation
+- Confirmation dialogs
+- Success/Error messages
+
+ENJOY YOUR WEDDING PLANNER APPLICATION! 🎉
+
+═══════════════════════════════════════════════════════════════

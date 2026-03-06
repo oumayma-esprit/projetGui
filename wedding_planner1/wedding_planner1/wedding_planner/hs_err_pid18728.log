@@ -1,0 +1,1725 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x000002db3e290a2f, pid=18728, tid=18088
+#
+# JRE version: Java(TM) SE Runtime Environment (21.0.8+12) (build 21.0.8+12-LTS-250)
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (21.0.8+12-LTS-250, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# Problematic frame:
+# v  ~BufferBlob::vtable chunks 0x000002db3e290a2f
+#
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+# If you would like to submit a bug report, please visit:
+#   https://bugreport.java.com/bugreport/crash.jsp
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: --module-path=C:\Users\MSI\Desktop\java_project\wedding_planner1\wedding_planner\target\classes;C:\Users\MSI\.m2\repository\org\openjfx\javafx-base\21.0.1\javafx-base-21.0.1-win.jar;C:\Users\MSI\.m2\repository\org\openjfx\javafx-controls\21.0.1\javafx-controls-21.0.1-win.jar;C:\Users\MSI\.m2\repository\org\openjfx\javafx-fxml\21.0.1\javafx-fxml-21.0.1-win.jar;C:\Users\MSI\.m2\repository\org\openjfx\javafx-graphics\21.0.1\javafx-graphics-21.0.1-win.jar --add-modules=wedding.planner -Djdk.module.main=wedding.planner wedding.planner/ui.WeddingPlannerApp
+
+Host: 12th Gen Intel(R) Core(TM) i5-12450H, 12 cores, 31G,  Windows 11 , 64 bit Build 26100 (10.0.26100.7623)
+Time: Thu Jan 29 16:28:30 2026 Afr. centrale Ouest elapsed time: 48.440038 seconds (0d 0h 0m 48s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000002db999bde00):  JavaThread "JavaFX Application Thread"        [_thread_in_Java, id=18088, stack(0x000000ddb3700000,0x000000ddb3800000) (1024K)]
+
+Stack: [0x000000ddb3700000,0x000000ddb3800000],  sp=0x000000ddb37fd978,  free space=1014k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+C  0x000002db3e290a2f
+
+The last pc belongs to vtable chunks (printed below).
+
+siginfo: EXCEPTION_ACCESS_VIOLATION (0xc0000005), reading address 0x000002e2b69631c0
+
+
+Registers:
+RAX=0x000002db5500cae8, RBX=0x0000000604e8fd00, RCX=0x0000000000000000, RDX=0x0000000606e8fc78
+RSP=0x000000ddb37fd978, RBP=0x000000ddb37fdc70, RSI=0x0000000604e8fce8, RDI=0x0000000000000001
+R8 =0x0000000604e8f070, R9 =0x0000000606e8fc78, R10=0x000002db54000000, R11=0x00000000ec52c600
+R12=0x0000000000000000, R13=0x000002db963e5820, R14=0x000002db5500cae8, R15=0x000002db999bde00
+RIP=0x000002db3e290a2f, EFLAGS=0x0000000000010206
+
+
+Register to memory mapping:
+
+RAX=0x000002db5500cae8 is a pointer to class: 
+javafx.beans.InvalidationListener {0x000002db5500caf0}
+ - instance size:     2
+ - klass size:        62
+ - access:            public interface abstract 
+ - flags:             rewritten should_verify_class 
+ - state:             linked
+ - name:              'javafx/beans/InvalidationListener'
+ - super:             'java/lang/Object'
+ - sub:               
+ - nof implementors:  2
+ - arrays:            'javafx/beans/InvalidationListener'[]
+ - methods:           Array<T>(0x000002db954352b8)
+ - method ordering:   Array<T>(0x000002db54b32470)
+ - local interfaces:  Array<T>(0x000002db54613fd8)
+ - trans. interfaces: Array<T>(0x000002db54613fd8)
+ - constants:         constant pool [11] {0x000002db95435208} for 'javafx/beans/InvalidationListener' cache=0x000002db954c5828
+ - class loader data:  loader data: 0x000002db538a5fa0 for instance a 'jdk/internal/loader/ClassLoaders$AppClassLoader'{0x00000006048c0fc8}
+ - source file:       'InvalidationListener.java'
+ - class annotations:       Array<T>(0x000002db95435358)
+ - inner classes:     Array<T>(0x000002db54613f60)
+ - nest members:     Array<T>(0x000002db54613f60)
+ - permitted subclasses:     Array<T>(0x000002db54613f60)
+ - java mirror:       a 'java/lang/Class'{0x00000006049b7d78} = 'javafx/beans/InvalidationListener'
+ - vtable length      5  (start addr: 0x000002db5500cca8)
+ - itable length      0 (start addr: 0x000002db5500ccd0)
+ - ---- static fields (0 words):
+ - ---- non-static fields (0 words):
+ - non-static oop maps: 
+RBX=0x0000000604e8fd00 is an oop: [Ljavafx.beans.value.ChangeListener; 
+{0x0000000604e8fd00} - klass: 'javafx/beans/value/ChangeListener'[]
+ - length: 1
+RCX=0x0 is null
+RDX=
+[error occurred during error reporting (printing register info), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffcec3fe2b1]
+RSP=0x000000ddb37fd978 is pointing into the stack for thread: 0x000002db999bde00
+RBP=0x000000ddb37fdc70 is pointing into the stack for thread: 0x000002db999bde00
+RSI=0x0000000604e8fce8 is an oop: [Ljavafx.beans.InvalidationListener; 
+{0x0000000604e8fce8} - klass: 'javafx/beans/InvalidationListener'[]
+ - length: 1
+RDI=0x0000000000000001 is an unknown value
+R8 =0x0000000604e8f070 is an oop: javafx.beans.property.ReadOnlyDoubleWrapper$ReadOnlyPropertyImpl 
+{0x0000000604e8f070} - klass: 'javafx/beans/property/ReadOnlyDoubleWrapper$ReadOnlyPropertyImpl'
+ - ---- fields (total size 3 words):
+ - 'helper' 'Lcom/sun/javafx/binding/ExpressionHelper;' @12  a 'com/sun/javafx/binding/ExpressionHelper$Generic'{0x0000000604e8fcc0} (0xc09d1f98)
+ - final synthetic 'this$0' 'Ljavafx/beans/property/ReadOnlyDoubleWrapper;' @16  a 'javafx/scene/layout/Region$8'{0x0000000604e8f038} (0xc09d1e07)
+R9 =
+[error occurred during error reporting (printing register info, attempt 2), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffcec3fe2b1]
+R10=0x000002db54000000 is pointing into metadata
+R11=0x00000000ec52c600 is an unknown value
+R12=0x0 is null
+R13=0x000002db963e5820 is pointing into metadata
+R14=0x000002db5500cae8 is a pointer to class: 
+javafx.beans.InvalidationListener {0x000002db5500caf0}
+ - instance size:     2
+ - klass size:        62
+ - access:            public interface abstract 
+ - flags:             rewritten should_verify_class 
+ - state:             linked
+ - name:              'javafx/beans/InvalidationListener'
+ - super:             'java/lang/Object'
+ - sub:               
+ - nof implementors:  2
+ - arrays:            'javafx/beans/InvalidationListener'[]
+ - methods:           Array<T>(0x000002db954352b8)
+ - method ordering:   Array<T>(0x000002db54b32470)
+ - local interfaces:  Array<T>(0x000002db54613fd8)
+ - trans. interfaces: Array<T>(0x000002db54613fd8)
+ - constants:         constant pool [11] {0x000002db95435208} for 'javafx/beans/InvalidationListener' cache=0x000002db954c5828
+ - class loader data:  loader data: 0x000002db538a5fa0 for instance a 'jdk/internal/loader/ClassLoaders$AppClassLoader'{0x00000006048c0fc8}
+ - source file:       'InvalidationListener.java'
+ - class annotations:       Array<T>(0x000002db95435358)
+ - inner classes:     Array<T>(0x000002db54613f60)
+ - nest members:     Array<T>(0x000002db54613f60)
+ - permitted subclasses:     Array<T>(0x000002db54613f60)
+ - java mirror:       a 'java/lang/Class'{0x00000006049b7d78} = 'javafx/beans/InvalidationListener'
+ - vtable length      5  (start addr: 0x000002db5500cca8)
+ - itable length      0 (start addr: 0x000002db5500ccd0)
+ - ---- static fields (0 words):
+ - ---- non-static fields (0 words):
+ - non-static oop maps: 
+R15=0x000002db999bde00 is a thread
+
+Top of Stack: (sp=0x000000ddb37fd978)
+0x000000ddb37fd978:   000002db375a2eac 0000000604e6aaa8
+0x000000ddb37fd988:   0000000604e634b0 0000000604e6aaa8
+0x000000ddb37fd998:   000000dd00000000 0000000604e6aaa8
+0x000000ddb37fd9a8:   000002db3e948164 000000ddb37fda90
+0x000000ddb37fd9b8:   000002db37238c04 406199999999999a
+0x000000ddb37fd9c8:   000002db999bde00 000000ddb37fdc70
+0x000000ddb37fd9d8:   000002db3749c7dc 000002db999bde00
+0x000000ddb37fd9e8:   0000000000000000 0000000100000000
+0x000000ddb37fd9f8:   0000000604e8fcc0 0000000604e8fce8
+0x000000ddb37fda08:   0000000000000001 0000000604e8fd00
+0x000000ddb37fda18:   0000000000000000 000000ddb37fda90
+0x000000ddb37fda28:   000002db3e178860 4038000000000000
+0x000000ddb37fda38:   0000000604e8f038 0000000604e6aaa8
+0x000000ddb37fda48:   000000ddb37fda48 000000ddb37fdc70
+0x000000ddb37fda58:   000002db374c25e4 000002db95a40000
+0x000000ddb37fda68:   000002db96417f28 00000006221fef30
+0x000000ddb37fda78:   000002db956ca408 0000000000000000
+0x000000ddb37fda88:   000000ddb37fdab0 0000000604e8f038
+0x000000ddb37fda98:   000002db371c106c 000000ddb37fdc70
+0x000000ddb37fdaa8:   000002db371c1124 0000000604e6aaa8
+0x000000ddb37fdab8:   0000000604e8da40 3ff4000000000000
+0x000000ddb37fdac8:   4038000000000000 3ff4000000000000
+0x000000ddb37fdad8:   400999999999999a 3ff4000000000000
+0x000000ddb37fdae8:   400999999999999a 0000000604e8f038
+0x000000ddb37fdaf8:   400999999999999a 0000000604e9c6a8
+0x000000ddb37fdb08:   0000000604e698d0 000000ddb37fdc70
+0x000000ddb37fdb18:   000002db373a80ec 000000ddb37fdc70
+0x000000ddb37fdb28:   000002db373a5f9c 000002db9609dcf0
+0x000000ddb37fdb38:   402f333333333334 000000ddb37fdba0
+0x000000ddb37fdb48:   000002db3e1789d2 000000ddb37fdc70
+0x000000ddb37fdb58:   000002db373df164 000002db9609dce1
+0x000000ddb37fdb68:   0000000000000003 000002db960a8000 
+
+Instructions: (pc=0x000002db3e290a2f)
+0x000002db3e29092f:   00 88 13 29 3e db 02 00 00 70 09 29 3e db 02 00
+0x000002db3e29093f:   00 70 09 29 3e db 02 00 00 00 00 00 00 00 00 00
+0x000002db3e29094f:   00 e8 c3 cc ec fc 7f 00 00 78 0a 00 00 60 00 00
+0x000002db3e29095f:   00 ff ff ff ff 78 0a 00 00 00 00 00 00 00 00 00
+0x000002db3e29096f:   00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x000002db3e29097f:   00 00 00 00 00 00 00 00 00 01 00 17 00 00 00 01
+0x000002db3e29098f:   00 8b 42 08 49 ba 00 00 00 54 db 02 00 00 49 03
+0x000002db3e29099f:   c2 48 8b 98 c8 01 00 00 ff 63 40 00 00 00 00 00
+0x000002db3e2909af:   00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x000002db3e2909bf:   00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x000002db3e2909cf:   00 00 00 00 00 00 00 00 00 03 00 17 00 00 00 01
+0x000002db3e2909df:   00 8b 42 08 49 ba 00 00 00 54 db 02 00 00 49 03
+0x000002db3e2909ef:   c2 48 8b 98 d8 01 00 00 ff 63 40 00 00 00 00 00
+0x000002db3e2909ff:   00 00 00 00 00 00 00 00 00 00 00 7e 00 07 00 00
+0x000002db3e290a0f:   00 4c 8b 70 08 48 8b 00 44 8b 52 08 49 bb 00 00
+0x000002db3e290a1f:   00 54 db 02 00 00 4d 03 d3 45 8b 9a a0 00 00 00
+0x000002db3e290a2f:   4b 8b 9c da c0 01 00 00 4f 8d 9c da d0 01 00 00
+0x000002db3e290a3f:   4d 33 ed 49 3b c6 75 24 48 85 db 74 45 48 3b c3
+0x000002db3e290a4f:   74 35 49 8b 1b 49 83 c3 10 48 3b c3 74 29 48 85
+0x000002db3e290a5f:   db 75 ef eb 2d 49 8b 1b 49 83 c3 10 48 3b c3 45
+0x000002db3e290a6f:   0f 44 6b f8 4c 3b f3 74 07 48 85 db 75 e7 eb 12
+0x000002db3e290a7f:   4d 85 ed 74 cd eb 04 45 8b 6b f8 4b 8b 1c 2a ff
+0x000002db3e290a8f:   63 40 e9 ea 6b ee ff 00 00 00 00 00 00 00 00 00
+0x000002db3e290a9f:   00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x000002db3e290aaf:   00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x000002db3e290abf:   00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x000002db3e290acf:   00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x000002db3e290adf:   00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x000002db3e290aef:   00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x000002db3e290aff:   00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x000002db3e290b0f:   00 00 00 00 00 00 00 00 00 02 00 7f 00 07 00 00
+0x000002db3e290b1f:   00 4c 8b 70 08 48 8b 00 44 8b 52 08 49 bb 00 00 
+
+
+Stack slot to memory mapping:
+
+stack at sp + 0 slots: 0x000002db375a2eac is at entry_point+428 in (nmethod*)0x000002db375a2990
+Compiled method (c1)   48475 4772   !   3       com.sun.javafx.binding.ExpressionHelper$Generic::fireValueChangedEvent (218 bytes)
+ total in heap  [0x000002db375a2990,0x000002db375a5708] = 11640
+ relocation     [0x000002db375a2af0,0x000002db375a2d00] = 528
+ main code      [0x000002db375a2d00,0x000002db375a4af0] = 7664
+ stub code      [0x000002db375a4af0,0x000002db375a4b98] = 168
+ oops           [0x000002db375a4b98,0x000002db375a4ba0] = 8
+ metadata       [0x000002db375a4ba0,0x000002db375a4be0] = 64
+ scopes data    [0x000002db375a4be0,0x000002db375a4f78] = 920
+ scopes pcs     [0x000002db375a4f78,0x000002db375a52e8] = 880
+ dependencies   [0x000002db375a52e8,0x000002db375a52f8] = 16
+ handler table  [0x000002db375a52f8,0x000002db375a5670] = 888
+ nul chk table  [0x000002db375a5670,0x000002db375a5708] = 152
+stack at sp + 1 slots: 0x0000000604e6aaa8 is an oop: javafx.scene.control.TableColumn$1$1 
+{0x0000000604e6aaa8} - klass: 'javafx/scene/control/TableColumn$1$1'
+ - ---- fields (total size 99 words):
+ - private 'pendingUpdateBounds' 'Z' @12  false (0x00)
+ - private 'derivedDepthTest' 'Z' @13  true (0x01)
+ - private 'transformDirty' 'Z' @14  true (0x01)
+ - 'boundsChanged' 'Z' @15  true (0x01)
+ - private 'geomBoundsInvalid' 'Z' @16  true (0x01)
+ - private 'localBoundsInvalid' 'Z' @17  true (0x01)
+ - private 'txBoundsInvalid' 'Z' @18  true (0x01)
+ - private 'resolvedNodeOrientation' 'B' @19  0 (0x00)
+ - private 'treeVisible' 'Z' @20  true (0x01)
+ - private 'canReceiveFocus' 'Z' @21  true (0x01)
+ - private 'nodeHelper' 'Lcom/sun/javafx/scene/NodeHelper;' @24  a 'com/sun/javafx/scene/control/ControlHelper'{0x0000000622495f38} (0xc4492be7)
+ - private 'dirtyBits' 'Ljava/util/Set;' @28  a 'java/util/RegularEnumSet'{0x0000000604e6adc0} (0xc09cd5b8)
+ - private '_geomBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @32  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6ade0} (0xc09cd5bc)
+ - private '_txBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @36  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6ae00} (0xc09cd5c0)
+ - private 'properties' 'Ljavafx/collections/ObservableMap;' @40  a 'com/sun/javafx/collections/ObservableMapWrapper'{0x0000000604e8fec8} (0xc09d1fd9)
+ - private 'parent' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @44  a 'javafx/scene/Node$2'{0x0000000604e717e8} (0xc09ce2fd)
+ - private 'subScene' 'Ljavafx/scene/SubScene;' @48  null (0x00000000)
+ - private 'scene' 'Ljavafx/scene/Node$ReadOnlyObjectWrapperManualFire;' @52  a 'javafx/scene/Node$ReadOnlyObjectWrapperManualFire'{0x0000000604e6ae20} (0xc09cd5c4)
+ - private 'id' 'Ljavafx/beans/property/StringProperty;' @56  a 'javafx/scene/Node$3'{0x0000000604e6bb90} (0xc09cd772)
+ - private 'styleClass' 'Ljavafx/collections/ObservableList;' @60  a 'javafx/scene/Node$4'{0x0000000604e6ae50} (0xc09cd5ca)
+ - private 'style' 'Ljavafx/beans/property/StringProperty;' @64  a 'javafx/scene/Node$5'{0x0000000604e6bbb8} (0xc09cd777)
+ - private 'visible' 'Ljavafx/beans/property/BooleanProperty;' @68  null (0x00000000)
+ - private 'opacity' 'Ljavafx/beans/property/DoubleProperty;' @72  null (0x00000000)
+ - private 'blendMode' 'Ljavafx/beans/property/ObjectProperty;' @76  null (0x00000000)
+ - private 'pickOnBounds' 'Ljavafx/beans/property/BooleanProperty;' @80  a 'javafx/beans/property/SimpleBooleanProperty'{0x0000000604e6b2c8} (0xc09cd659)
+ - private 'disabled' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @84  a 'javafx/scene/Node$9'{0x0000000604e71820} (0xc09ce304)
+ - private 'clipParent' 'Ljavafx/scene/Node;' @88  null (0x00000000)
+ - private 'peer' 'Lcom/sun/javafx/sg/prism/NGNode;' @92  null (0x00000000)
+ - private 'managed' 'Ljavafx/beans/property/BooleanProperty;' @96  null (0x00000000)
+ - private 'layoutX' 'Ljavafx/beans/property/DoubleProperty;' @100  null (0x00000000)
+ - private 'layoutY' 'Ljavafx/beans/property/DoubleProperty;' @104  null (0x00000000)
+ - private 'layoutBounds' 'Ljavafx/scene/Node$LazyBoundsProperty;' @108  a 'javafx/scene/Node$13'{0x0000000604e6aeb0} (0xc09cd5d6)
+ - private 'localToParentTx' 'Lcom/sun/javafx/geom/transform/BaseTransform;' @112  a 'com/sun/javafx/geom/transform/Identity'{0x00000006049075d0} (0xc0920eba)
+ - private 'txBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @116  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6aed0} (0xc09cd5da)
+ - private 'geomBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @120  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6aef0} (0xc09cd5de)
+ - private 'localBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @124  null (0x00000000)
+ - private 'nodeTransformation' 'Ljavafx/scene/Node$NodeTransformation;' @128  null (0x00000000)
+ - private 'eventHandlerProperties' 'Lcom/sun/javafx/scene/EventHandlerProperties;' @132  null (0x00000000)
+ - private 'nodeOrientation' 'Ljavafx/beans/property/ObjectProperty;' @136  null (0x00000000)
+ - private 'effectiveNodeOrientationProperty' 'Ljavafx/scene/Node$EffectiveOrientationProperty;' @140  null (0x00000000)
+ - private 'miscProperties' 'Ljavafx/scene/Node$MiscProperties;' @144  a 'javafx/scene/Node$MiscProperties'{0x0000000604e8fd18} (0xc09d1fa3)
+ - private 'hover' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @148  null (0x00000000)
+ - private 'pressed' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @152  null (0x00000000)
+ - private final 'focused' 'Ljavafx/scene/Node$FocusPropertyBase;' @156  a 'javafx/scene/Node$17'{0x0000000604e6af10} (0xc09cd5e2)
+ - final 'focusVisible' 'Ljavafx/scene/Node$FocusPropertyBase;' @160  a 'javafx/scene/Node$18'{0x0000000604e6af30} (0xc09cd5e6)
+ - private final 'focusWithin' 'Ljavafx/scene/Node$FocusWithinProperty;' @164  a 'javafx/scene/Node$FocusWithinProperty'{0x0000000604e6af50} (0xc09cd5ea)
+ - private 'focusTraversable' 'Ljavafx/beans/property/BooleanProperty;' @168  a 'javafx/scene/Node$19'{0x0000000604e6b350} (0xc09cd66a)
+ - private 'treeVisibleProperty' 'Ljavafx/scene/Node$TreeVisibleProperty;' @172  a 'javafx/scene/Node$TreeVisibleProperty'{0x0000000604e71868} (0xc09ce30d)
+ - private 'showMnemonics' 'Ljavafx/beans/property/BooleanProperty;' @176  null (0x00000000)
+ - private 'labeledBy' 'Ljavafx/scene/Node;' @180  null (0x00000000)
+ - private 'eventDispatcher' 'Ljavafx/beans/property/ObjectProperty;' @184  a 'javafx/beans/property/SimpleObjectProperty'{0x0000000604e6b408} (0xc09cd681)
+ - private 'internalEventDispatcher' 'Lcom/sun/javafx/scene/NodeEventDispatcher;' @188  a 'com/sun/javafx/scene/NodeEventDispatcher'{0x0000000604e6b378} (0xc09cd66f)
+ - private 'preprocessMouseEventDispatcher' 'Ljavafx/event/EventDispatcher;' @192  null (0x00000000)
+ - 'cssFlag' 'Lcom/sun/javafx/scene/CssFlags;' @196  a 'com/sun/javafx/scene/CssFlags'{0x0000000622495460} (0xc4492a8c)
+ - final 'pseudoClassStates' 'Ljavafx/collections/ObservableSet;' @200  a 'com/sun/javafx/css/PseudoClassState'{0x0000000604e6af70} (0xc09cd5ee)
+ - private final 'unmodifiablePseudoClassStates' 'Ljavafx/collections/ObservableSet;' @204  a 'javafx/collections/FXCollections$UnmodifiableObservableSet'{0x0000000604e6af88} (0xc09cd5f1)
+ - 'styleHelper' 'Ljavafx/scene/CssStyleHelper;' @208  a 'javafx/scene/CssStyleHelper'{0x0000000604e72d70} (0xc09ce5ae)
+ - private 'accessibleRole' 'Ljavafx/beans/property/ObjectProperty;' @212  a 'javafx/beans/property/SimpleObjectProperty'{0x0000000604e6b1e8} (0xc09cd63d)
+ - 'accessibilityProperties' 'Ljavafx/scene/Node$AccessibilityProperties;' @216  null (0x00000000)
+ - 'accessible' 'Lcom/sun/glass/ui/Accessible;' @220  null (0x00000000)
+ - private 'removedChildrenOptimizationDisabled' 'Z' @22  false (0x00)
+ - private 'childrenTriggerPermutation' 'Z' @23  false (0x00)
+ - private 'prefWidthCache' 'D' @224  140.800000 (0x406199999999999a)
+ - private 'prefHeightCache' 'D' @232  23.400000 (0x4037666666666666)
+ - private 'minWidthCache' 'D' @240  -1.000000 (0xbff0000000000000)
+ - private 'minHeightCache' 'D' @248  23.400000 (0x4037666666666666)
+ - private 'startIdx' 'I' @256  0 (0x00000000)
+ - private 'pgChildrenSize' 'I' @260  0 (0x00000000)
+ - private 'dirtyChildrenCount' 'I' @264  1 (0x00000001)
+ - private 'geomChanged' 'Z' @268  true (0x01)
+ - private 'childSetModified' 'Z' @269  true (0x01)
+ - private 'performingLayout' 'Z' @270  false (0x00)
+ - private 'sizeCacheClear' 'Z' @271  false (0x00)
+ - private 'forceParentLayout' 'Z' @272  false (0x00)
+ - private 'sceneRoot' 'Z' @273  false (0x00)
+ - 'layoutRoot' 'Z' @274  false (0x00)
+ - private 'cachedBoundsInvalid' 'Z' @275  true (0x01)
+ - private final 'childSet' 'Ljava/util/Set;' @276  a 'java/util/HashSet'{0x0000000604e6afa0} (0xc09cd5f4)
+ - private final 'viewOrderChildren' 'Ljava/util/List;' @280  a 'java/util/ArrayList'{0x0000000604e6afe0} (0xc09cd5fc)
+ - private 'removed' 'Ljava/util/List;' @284  a 'java/util/ArrayList'{0x0000000604e8e6d8} (0xc09d1cdb)
+ - private final 'children' 'Ljavafx/collections/ObservableList;' @288  a 'javafx/scene/Parent$3'{0x0000000604e6b010} (0xc09cd602)
+ - private final 'unmodifiableChildren' 'Ljavafx/collections/ObservableList;' @292  a 'javafx/collections/FXCollections$UnmodifiableObservableListImpl'{0x0000000604e6b0d8} (0xc09cd61b)
+ - private 'unmodifiableManagedChildren' 'Ljava/util/List;' @296  null (0x00000000)
+ - private 'traversalEngine' 'Lcom/sun/javafx/scene/traversal/ParentTraversalEngine;' @300  null (0x00000000)
+ - private 'needsLayout' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @304  null (0x00000000)
+ - 'layoutFlag' 'Lcom/sun/javafx/scene/LayoutFlags;' @308  a 'com/sun/javafx/scene/LayoutFlags'{0x000000062241c6d0} (0xc44838da)
+ - private 'currentLayoutChild' 'Ljavafx/scene/Node;' @312  null (0x00000000)
+ - private final 'stylesheets' 'Ljavafx/collections/ObservableList;' @316  a 'javafx/scene/Parent$4'{0x0000000604e6b148} (0xc09cd629)
+ - private 'tmp' 'Lcom/sun/javafx/geom/BaseBounds;' @320  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6b1a8} (0xc09cd635)
+ - private 'cachedBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @324  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6b1c8} (0xc09cd639)
+ - private 'dirtyChildren' 'Ljava/util/ArrayList;' @328  null (0x00000000)
+ - private 'top' 'Ljavafx/scene/Node;' @332  null (0x00000000)
+ - private 'left' 'Ljavafx/scene/Node;' @336  null (0x00000000)
+ - private 'bottom' 'Ljavafx/scene/Node;' @340  null (0x00000000)
+ - private 'right' 'Ljavafx/scene/Node;' @344  null (0x00000000)
+ - private 'near' 'Ljavafx/scene/Node;' @348  null (0x00000000)
+ - private 'far' 'Ljavafx/scene/Node;' @352  null (0x00000000)
+ - private 'currentlyProcessedChild' 'Ljavafx/scene/Node;' @356  null (0x00000000)
+ - private 'snappedTopInset' 'D' @360  3.200000 (0x400999999999999a)
+ - private 'snappedRightInset' 'D' @368  3.200000 (0x400999999999999a)
+ - private 'snappedBottomInset' 'D' @376  3.200000 (0x400999999999999a)
+ - private 'snappedLeftInset' 'D' @384  3.200000 (0x400999999999999a)
+ - private 'lastUsedSnapScaleY' 'D' @392  1.250000 (0x3ff4000000000000)
+ - private 'lastUsedSnapScaleX' 'D' @400  1.250000 (0x3ff4000000000000)
+ - private '_width' 'D' @408  140.800000 (0x406199999999999a)
+ - private '_height' 'D' @416  24.000000 (0x4038000000000000)
+ - private '_minWidth' 'D' @424  -1.000000 (0xbff0000000000000)
+ - private '_minHeight' 'D' @432  -1.000000 (0xbff0000000000000)
+ - private '_prefWidth' 'D' @440  -1.000000 (0xbff0000000000000)
+ - private '_prefHeight' 'D' @448  -1.000000 (0xbff0000000000000)
+ - private '_maxWidth' 'D' @456  -1.000000 (0xbff0000000000000)
+ - private '_maxHeight' 'D' @464  -1.000000 (0xbff0000000000000)
+ - private '_snapToPixel' 'Z' @472  true (0x01)
+ - private 'cornersValid' 'Z' @473  false (0x00)
+ - private 'imageChangeListener' 'Ljavafx/beans/InvalidationListener;' @476  a 'javafx/scene/layout/Region$$Lambda+0x000002db55112098'{0x0000000604e6b210} (0xc09cd642)
+ - private 'snapToPixel' 'Ljavafx/beans/property/BooleanProperty;' @480  null (0x00000000)
+ - private 'padding' 'Ljavafx/beans/property/ObjectProperty;' @484  a 'javafx/scene/layout/Region$3'{0x0000000604e6b220} (0xc09cd644)
+ - private final 'background' 'Ljavafx/beans/property/ObjectProperty;' @488  a 'javafx/scene/layout/Region$4'{0x0000000604e6b250} (0xc09cd64a)
+ - private final 'border' 'Ljavafx/beans/property/ObjectProperty;' @492  a 'javafx/scene/layout/Region$5'{0x0000000604e6b280} (0xc09cd650)
+ - private 'opaqueInsets' 'Ljavafx/beans/property/ObjectProperty;' @496  null (0x00000000)
+ - private final 'insets' 'Ljavafx/scene/layout/Region$InsetsProperty;' @500  a 'javafx/scene/layout/Region$InsetsProperty'{0x0000000604e6b2b0} (0xc09cd656)
+ - private 'width' 'Ljavafx/beans/property/ReadOnlyDoubleWrapper;' @504  a 'javafx/scene/layout/Region$7'{0x0000000604e8ef88} (0xc09d1df1)
+ - private 'height' 'Ljavafx/beans/property/ReadOnlyDoubleWrapper;' @508  a 'javafx/scene/layout/Region$8'{0x0000000604e8f038} (0xc09d1e07)
+ - private 'minWidth' 'Ljavafx/beans/property/DoubleProperty;' @512  null (0x00000000)
+ - private 'minHeight' 'Ljavafx/beans/property/DoubleProperty;' @516  null (0x00000000)
+ - private 'prefWidth' 'Ljavafx/beans/property/DoubleProperty;' @520  null (0x00000000)
+ - private 'prefHeight' 'Ljavafx/beans/property/DoubleProperty;' @524  null (0x00000000)
+ - private 'maxWidth' 'Ljavafx/beans/property/DoubleProperty;' @528  null (0x00000000)
+ - private 'maxHeight' 'Ljavafx/beans/property/DoubleProperty;' @532  null (0x00000000)
+ - private 'shape' 'Ljavafx/beans/property/ObjectProperty;' @536  null (0x00000000)
+ - private '_shape' 'Ljavafx/scene/shape/Shape;' @540  null (0x00000000)
+ - private 'scaleShape' 'Ljavafx/beans/property/BooleanProperty;' @544  null (0x00000000)
+ - private 'centerShape' 'Ljavafx/beans/property/BooleanProperty;' @548  null (0x00000000)
+ - private 'cacheShape' 'Ljavafx/beans/property/BooleanProperty;' @552  null (0x00000000)
+ - private 'normalizedFillCorners' 'Ljava/util/List;' @556  null (0x00000000)
+ - private 'normalizedStrokeCorners' 'Ljava/util/List;' @560  null (0x00000000)
+ - private 'boundingBox' 'Ljavafx/geometry/Bounds;' @564  null (0x00000000)
+ - private 'skinCreationLocked' 'Z' @474  false (0x00)
+ - private 'styleableProperties' 'Ljava/util/List;' @568  a 'java/util/ArrayList'{0x0000000604e92e88} (0xc09d25d1)
+ - private 'skinBase' 'Ljavafx/scene/control/SkinBase;' @572  a 'javafx/scene/control/skin/TableCellSkin'{0x0000000604e8da40} (0xc09d1b48)
+ - private 'skin' 'Ljavafx/beans/property/ObjectProperty;' @576  a 'javafx/scene/control/Control$2'{0x0000000604e6b2f0} (0xc09cd65e)
+ - private 'tooltip' 'Ljavafx/beans/property/ObjectProperty;' @580  null (0x00000000)
+ - private 'contextMenu' 'Ljavafx/beans/property/ObjectProperty;' @584  a 'javafx/scene/control/Control$4'{0x0000000604e6b320} (0xc09cd664)
+ - private 'currentSkinClassName' 'Ljava/lang/String;' @588  "javafx.scene.control.skin.TableCellSkin"{0x00000006227307b8} (0xc44e60f7)
+ - private 'skinClassName' 'Ljavafx/beans/property/StringProperty;' @592  a 'javafx/scene/control/Control$5'{0x0000000604e90b48} (0xc09d2169)
+ - private 'text' 'Ljavafx/beans/property/StringProperty;' @596  a 'javafx/beans/property/SimpleStringProperty'{0x0000000604e6b558} (0xc09cd6ab)
+ - private 'alignment' 'Ljavafx/beans/property/ObjectProperty;' @600  a 'javafx/scene/control/Labeled$1'{0x0000000604e8f358} (0xc09d1e6b)
+ - private 'textAlignment' 'Ljavafx/beans/property/ObjectProperty;' @604  a 'javafx/scene/control/Labeled$2'{0x0000000604e8e2c0} (0xc09d1c58)
+ - private 'textOverrun' 'Ljavafx/beans/property/ObjectProperty;' @608  a 'javafx/scene/control/Labeled$3'{0x0000000604e8f4f8} (0xc09d1e9f)
+ - private 'ellipsisString' 'Ljavafx/beans/property/StringProperty;' @612  a 'javafx/scene/control/Labeled$4'{0x0000000604e8ec40} (0xc09d1d88)
+ - private 'wrapText' 'Ljavafx/beans/property/BooleanProperty;' @616  a 'javafx/scene/control/Labeled$5'{0x0000000604e8f568} (0xc09d1ead)
+ - private 'font' 'Ljavafx/beans/property/ObjectProperty;' @620  a 'javafx/scene/control/Labeled$6'{0x0000000604e7b230} (0xc09cf646)
+ - private 'graphic' 'Ljavafx/beans/property/ObjectProperty;' @624  a 'javafx/scene/control/Labeled$7'{0x0000000604e8f170} (0xc09d1e2e)
+ - private 'imageUrl' 'Ljavafx/css/StyleableStringProperty;' @628  null (0x00000000)
+ - private 'underline' 'Ljavafx/beans/property/BooleanProperty;' @632  a 'javafx/scene/control/Labeled$9'{0x0000000604e8e330} (0xc09d1c66)
+ - private 'lineSpacing' 'Ljavafx/beans/property/DoubleProperty;' @636  a 'javafx/scene/control/Labeled$10'{0x0000000604e8e3a0} (0xc09d1c74)
+ - private 'contentDisplay' 'Ljavafx/beans/property/ObjectProperty;' @640  a 'javafx/scene/control/Labeled$11'{0x0000000604e8f1e0} (0xc09d1e3c)
+ - private 'labelPadding' 'Ljavafx/beans/property/ObjectProperty;' @644  a 'javafx/scene/control/Labeled$12'{0x0000000604e8f250} (0xc09d1e4a)
+ - private 'graphicTextGap' 'Ljavafx/beans/property/DoubleProperty;' @648  a 'javafx/scene/control/Labeled$13'{0x0000000604e8f2c8} (0xc09d1e59)
+ - private 'textFill' 'Ljavafx/beans/property/ObjectProperty;' @652  a 'javafx/scene/control/Labeled$14'{0x0000000604e8d598} (0xc09d1ab3)
+ - private 'mnemonicParsing' 'Ljavafx/beans/property/BooleanProperty;' @656  a 'javafx/beans/property/SimpleBooleanProperty'{0x0000000604e8f3c8} (0xc09d1e79)
+ - private 'itemDirty' 'Z' @475  false (0x00)
+ - private 'item' 'Ljavafx/beans/property/ObjectProperty;' @660  a 'javafx/beans/property/SimpleObjectProperty'{0x0000000604e6b4d0} (0xc09cd69a)
+ - private 'empty' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @664  a 'javafx/scene/control/Cell$2'{0x0000000604e6b4f8} (0xc09cd69f)
+ - private 'selected' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @668  a 'javafx/scene/control/Cell$3'{0x0000000604e6b528} (0xc09cd6a5)
+ - private 'editing' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @672  null (0x00000000)
+ - private 'editable' 'Ljavafx/beans/property/BooleanProperty;' @676  null (0x00000000)
+ - private 'oldIndex' 'I' @680  -1 (0xffffffff)
+ - private 'index' 'Ljavafx/beans/property/ReadOnlyIntegerWrapper;' @684  a 'javafx/scene/control/IndexedCell$1'{0x0000000604e6b718} (0xc09cd6e3)
+ - private 'columnIndex' 'I' @688  2 (0x00000002)
+ - 'lockItemOnEdit' 'Z' @692  false (0x00)
+ - private 'itemDirty' 'Z' @693  false (0x00)
+ - private 'isLastVisibleColumn' 'Z' @694  false (0x00)
+ - private 'updateEditingIndex' 'Z' @695  true (0x01)
+ - private 'isFirstRun' 'Z' @696  false (0x00)
+ - private 'selectedListener' 'Ljavafx/collections/ListChangeListener;' @700  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7128'{0x0000000604e6b7f8} (0xc09cd6ff)
+ - private final 'focusedListener' 'Ljavafx/beans/InvalidationListener;' @704  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7340'{0x0000000604e6b808} (0xc09cd701)
+ - private final 'tableRowUpdateObserver' 'Ljavafx/beans/InvalidationListener;' @708  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7558'{0x0000000604e6b818} (0xc09cd703)
+ - private final 'editingListener' 'Ljavafx/beans/InvalidationListener;' @712  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7770'{0x0000000604e6b828} (0xc09cd705)
+ - private 'visibleLeafColumnsListener' 'Ljavafx/collections/ListChangeListener;' @716  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7988'{0x0000000604e6b838} (0xc09cd707)
+ - private 'columnStyleClassListener' 'Ljavafx/collections/ListChangeListener;' @720  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7ba0'{0x0000000604e6b848} (0xc09cd709)
+ - private final 'columnStyleListener' 'Ljavafx/beans/InvalidationListener;' @724  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7db8'{0x0000000604e6b858} (0xc09cd70b)
+ - private final 'columnIdListener' 'Ljavafx/beans/InvalidationListener;' @728  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b8000'{0x0000000604e6b868} (0xc09cd70d)
+ - private final 'weakSelectedListener' 'Ljavafx/collections/WeakListChangeListener;' @732  a 'javafx/collections/WeakListChangeListener'{0x0000000604e6b878} (0xc09cd70f)
+ - private final 'weakFocusedListener' 'Ljavafx/beans/WeakInvalidationListener;' @736  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b8a8} (0xc09cd715)
+ - private final 'weaktableRowUpdateObserver' 'Ljavafx/beans/WeakInvalidationListener;' @740  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b8d8} (0xc09cd71b)
+ - private final 'weakEditingListener' 'Ljavafx/beans/WeakInvalidationListener;' @744  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b908} (0xc09cd721)
+ - private final 'weakColumnStyleListener' 'Ljavafx/beans/WeakInvalidationListener;' @748  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b938} (0xc09cd727)
+ - private final 'weakColumnIdListener' 'Ljavafx/beans/WeakInvalidationListener;' @752  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b968} (0xc09cd72d)
+ - private final 'weakVisibleLeafColumnsListener' 'Ljavafx/collections/WeakListChangeListener;' @756  a 'javafx/collections/WeakListChangeListener'{0x0000000604e6b998} (0xc09cd733)
+ - private final 'weakColumnStyleClassListener' 'Ljavafx/collections/WeakListChangeListener;' @760  a 'javafx/collections/WeakListChangeListener'{0x0000000604e6b9c8} (0xc09cd739)
+ - private 'tableColumn' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @764  a 'javafx/scene/control/TableCell$1'{0x0000000604e6b9f8} (0xc09cd73f)
+ - private 'tableView' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @768  a 'javafx/scene/control/TableCell$2'{0x0000000604e6bbe0} (0xc09cd77c)
+ - private 'tableRow' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @772  a 'javafx/beans/property/ReadOnlyObjectWrapper'{0x0000000604e6ba28} (0xc09cd745)
+ - private 'editingCellAtStartEdit' 'Ljavafx/scene/control/TablePosition;' @776  null (0x00000000)
+ - private 'currentObservableValue' 'Ljavafx/beans/value/ObservableValue;' @780  null (0x00000000)
+ - private 'oldRowItemRef' 'Ljava/lang/ref/WeakReference;' @784  null (0x00000000)
+ - final synthetic 'this$0' 'Ljavafx/scene/control/TableColumn$1;' @788  a 'javafx/scene/control/TableColumn$1'{0x0000000622732d00} (0xc44e65a0)
+stack at sp + 2 slots: 0x0000000604e634b0 is an oop: javafx.scene.control.TableRow 
+{0x0000000604e634b0} - klass: 'javafx/scene/control/TableRow'
+ - ---- fields (total size 90 words):
+ - private 'pendingUpdateBounds' 'Z' @12  false (0x00)
+ - private 'derivedDepthTest' 'Z' @13  true (0x01)
+ - private 'transformDirty' 'Z' @14  true (0x01)
+ - 'boundsChanged' 'Z' @15  true (0x01)
+ - private 'geomBoundsInvalid' 'Z' @16  true (0x01)
+ - private 'localBoundsInvalid' 'Z' @17  true (0x01)
+ - private 'txBoundsInvalid' 'Z' @18  true (0x01)
+ - private 'resolvedNodeOrientation' 'B' @19  0 (0x00)
+ - private 'treeVisible' 'Z' @20  true (0x01)
+ - private 'canReceiveFocus' 'Z' @21  true (0x01)
+ - private 'nodeHelper' 'Lcom/sun/javafx/scene/NodeHelper;' @24  a 'com/sun/javafx/scene/control/ControlHelper'{0x0000000622495f38} (0xc4492be7)
+ - private 'dirtyBits' 'Ljava/util/Set;' @28  a 'java/util/RegularEnumSet'{0x0000000604e63780} (0xc09cc6f0)
+ - private '_geomBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @32  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e637a0} (0xc09cc6f4)
+ - private '_txBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @36  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e637c0} (0xc09cc6f8)
+ - private 'properties' 'Ljavafx/collections/ObservableMap;' @40  a 'com/sun/javafx/collections/ObservableMapWrapper'{0x0000000604e643b0} (0xc09cc876)
+ - private 'parent' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @44  a 'javafx/scene/Node$2'{0x0000000604e64538} (0xc09cc8a7)
+ - private 'subScene' 'Ljavafx/scene/SubScene;' @48  null (0x00000000)
+ - private 'scene' 'Ljavafx/scene/Node$ReadOnlyObjectWrapperManualFire;' @52  a 'javafx/scene/Node$ReadOnlyObjectWrapperManualFire'{0x0000000604e637e0} (0xc09cc6fc)
+ - private 'id' 'Ljavafx/beans/property/StringProperty;' @56  null (0x00000000)
+ - private 'styleClass' 'Ljavafx/collections/ObservableList;' @60  a 'javafx/scene/Node$4'{0x0000000604e63810} (0xc09cc702)
+ - private 'style' 'Ljavafx/beans/property/StringProperty;' @64  null (0x00000000)
+ - private 'visible' 'Ljavafx/beans/property/BooleanProperty;' @68  a 'javafx/scene/Node$6'{0x0000000604e9c318} (0xc09d3863)
+ - private 'opacity' 'Ljavafx/beans/property/DoubleProperty;' @72  null (0x00000000)
+ - private 'blendMode' 'Ljavafx/beans/property/ObjectProperty;' @76  null (0x00000000)
+ - private 'pickOnBounds' 'Ljavafx/beans/property/BooleanProperty;' @80  a 'javafx/beans/property/SimpleBooleanProperty'{0x0000000604e63c88} (0xc09cc791)
+ - private 'disabled' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @84  a 'javafx/scene/Node$9'{0x0000000604e64570} (0xc09cc8ae)
+ - private 'clipParent' 'Ljavafx/scene/Node;' @88  null (0x00000000)
+ - private 'peer' 'Lcom/sun/javafx/sg/prism/NGNode;' @92  null (0x00000000)
+ - private 'managed' 'Ljavafx/beans/property/BooleanProperty;' @96  null (0x00000000)
+ - private 'layoutX' 'Ljavafx/beans/property/DoubleProperty;' @100  a 'javafx/scene/Node$11'{0x0000000604e9c250} (0xc09d384a)
+ - private 'layoutY' 'Ljavafx/beans/property/DoubleProperty;' @104  a 'javafx/scene/Node$12'{0x0000000604e9c278} (0xc09d384f)
+ - private 'layoutBounds' 'Ljavafx/scene/Node$LazyBoundsProperty;' @108  a 'javafx/scene/Node$13'{0x0000000604e63870} (0xc09cc70e)
+ - private 'localToParentTx' 'Lcom/sun/javafx/geom/transform/BaseTransform;' @112  a 'com/sun/javafx/geom/transform/Identity'{0x00000006049075d0} (0xc0920eba)
+ - private 'txBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @116  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e63890} (0xc09cc712)
+ - private 'geomBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @120  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e638b0} (0xc09cc716)
+ - private 'localBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @124  null (0x00000000)
+ - private 'nodeTransformation' 'Ljavafx/scene/Node$NodeTransformation;' @128  null (0x00000000)
+ - private 'eventHandlerProperties' 'Lcom/sun/javafx/scene/EventHandlerProperties;' @132  null (0x00000000)
+ - private 'nodeOrientation' 'Ljavafx/beans/property/ObjectProperty;' @136  null (0x00000000)
+ - private 'effectiveNodeOrientationProperty' 'Ljavafx/scene/Node$EffectiveOrientationProperty;' @140  null (0x00000000)
+ - private 'miscProperties' 'Ljavafx/scene/Node$MiscProperties;' @144  null (0x00000000)
+ - private 'hover' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @148  null (0x00000000)
+ - private 'pressed' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @152  null (0x00000000)
+ - private final 'focused' 'Ljavafx/scene/Node$FocusPropertyBase;' @156  a 'javafx/scene/Node$17'{0x0000000604e638d0} (0xc09cc71a)
+ - final 'focusVisible' 'Ljavafx/scene/Node$FocusPropertyBase;' @160  a 'javafx/scene/Node$18'{0x0000000604e638f0} (0xc09cc71e)
+ - private final 'focusWithin' 'Ljavafx/scene/Node$FocusWithinProperty;' @164  a 'javafx/scene/Node$FocusWithinProperty'{0x0000000604e63910} (0xc09cc722)
+ - private 'focusTraversable' 'Ljavafx/beans/property/BooleanProperty;' @168  a 'javafx/scene/Node$19'{0x0000000604e63d10} (0xc09cc7a2)
+ - private 'treeVisibleProperty' 'Ljavafx/scene/Node$TreeVisibleProperty;' @172  a 'javafx/scene/Node$TreeVisibleProperty'{0x0000000604e645b8} (0xc09cc8b7)
+ - private 'showMnemonics' 'Ljavafx/beans/property/BooleanProperty;' @176  null (0x00000000)
+ - private 'labeledBy' 'Ljavafx/scene/Node;' @180  null (0x00000000)
+ - private 'eventDispatcher' 'Ljavafx/beans/property/ObjectProperty;' @184  a 'javafx/beans/property/SimpleObjectProperty'{0x0000000604e63dc8} (0xc09cc7b9)
+ - private 'internalEventDispatcher' 'Lcom/sun/javafx/scene/NodeEventDispatcher;' @188  a 'com/sun/javafx/scene/NodeEventDispatcher'{0x0000000604e63d38} (0xc09cc7a7)
+ - private 'preprocessMouseEventDispatcher' 'Ljavafx/event/EventDispatcher;' @192  null (0x00000000)
+ - 'cssFlag' 'Lcom/sun/javafx/scene/CssFlags;' @196  a 'com/sun/javafx/scene/CssFlags'{0x000000062264ff08} (0xc44c9fe1)
+ - final 'pseudoClassStates' 'Ljavafx/collections/ObservableSet;' @200  a 'com/sun/javafx/css/PseudoClassState'{0x0000000604e63930} (0xc09cc726)
+ - private final 'unmodifiablePseudoClassStates' 'Ljavafx/collections/ObservableSet;' @204  a 'javafx/collections/FXCollections$UnmodifiableObservableSet'{0x0000000604e63948} (0xc09cc729)
+ - 'styleHelper' 'Ljavafx/scene/CssStyleHelper;' @208  a 'javafx/scene/CssStyleHelper'{0x0000000604e65060} (0xc09cca0c)
+ - private 'accessibleRole' 'Ljavafx/beans/property/ObjectProperty;' @212  a 'javafx/beans/property/SimpleObjectProperty'{0x0000000604e63ba8} (0xc09cc775)
+ - 'accessibilityProperties' 'Ljavafx/scene/Node$AccessibilityProperties;' @216  null (0x00000000)
+ - 'accessible' 'Lcom/sun/glass/ui/Accessible;' @220  null (0x00000000)
+ - private 'removedChildrenOptimizationDisabled' 'Z' @22  false (0x00)
+ - private 'childrenTriggerPermutation' 'Z' @23  false (0x00)
+ - private 'prefWidthCache' 'D' @224  -1.000000 (0xbff0000000000000)
+ - private 'prefHeightCache' 'D' @232  -1.000000 (0xbff0000000000000)
+ - private 'minWidthCache' 'D' @240  -1.000000 (0xbff0000000000000)
+ - private 'minHeightCache' 'D' @248  -1.000000 (0xbff0000000000000)
+ - private 'startIdx' 'I' @256  0 (0x00000000)
+ - private 'pgChildrenSize' 'I' @260  0 (0x00000000)
+ - private 'dirtyChildrenCount' 'I' @264  4 (0x00000004)
+ - private 'geomChanged' 'Z' @268  true (0x01)
+ - private 'childSetModified' 'Z' @269  true (0x01)
+ - private 'performingLayout' 'Z' @270  true (0x01)
+ - private 'sizeCacheClear' 'Z' @271  true (0x01)
+ - private 'forceParentLayout' 'Z' @272  false (0x00)
+ - private 'sceneRoot' 'Z' @273  false (0x00)
+ - 'layoutRoot' 'Z' @274  false (0x00)
+ - private 'cachedBoundsInvalid' 'Z' @275  true (0x01)
+ - private final 'childSet' 'Ljava/util/Set;' @276  a 'java/util/HashSet'{0x0000000604e63960} (0xc09cc72c)
+ - private final 'viewOrderChildren' 'Ljava/util/List;' @280  a 'java/util/ArrayList'{0x0000000604e639a0} (0xc09cc734)
+ - private 'removed' 'Ljava/util/List;' @284  a 'java/util/ArrayList'{0x0000000604e67400} (0xc09cce80)
+ - private final 'children' 'Ljavafx/collections/ObservableList;' @288  a 'javafx/scene/Parent$3'{0x0000000604e639d0} (0xc09cc73a)
+ - private final 'unmodifiableChildren' 'Ljavafx/collections/ObservableList;' @292  a 'javafx/collections/FXCollections$UnmodifiableObservableListImpl'{0x0000000604e63a98} (0xc09cc753)
+ - private 'unmodifiableManagedChildren' 'Ljava/util/List;' @296  null (0x00000000)
+ - private 'traversalEngine' 'Lcom/sun/javafx/scene/traversal/ParentTraversalEngine;' @300  null (0x00000000)
+ - private 'needsLayout' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @304  null (0x00000000)
+ - 'layoutFlag' 'Lcom/sun/javafx/scene/LayoutFlags;' @308  a 'com/sun/javafx/scene/LayoutFlags'{0x000000062241c6d0} (0xc44838da)
+ - private 'currentLayoutChild' 'Ljavafx/scene/Node;' @312  null (0x00000000)
+ - private final 'stylesheets' 'Ljavafx/collections/ObservableList;' @316  a 'javafx/scene/Parent$4'{0x0000000604e63b08} (0xc09cc761)
+ - private 'tmp' 'Lcom/sun/javafx/geom/BaseBounds;' @320  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e63b68} (0xc09cc76d)
+ - private 'cachedBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @324  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e63b88} (0xc09cc771)
+ - private 'dirtyChildren' 'Ljava/util/ArrayList;' @328  null (0x00000000)
+ - private 'top' 'Ljavafx/scene/Node;' @332  null (0x00000000)
+ - private 'left' 'Ljavafx/scene/Node;' @336  null (0x00000000)
+ - private 'bottom' 'Ljavafx/scene/Node;' @340  null (0x00000000)
+ - private 'right' 'Ljavafx/scene/Node;' @344  null (0x00000000)
+ - private 'near' 'Ljavafx/scene/Node;' @348  null (0x00000000)
+ - private 'far' 'Ljavafx/scene/Node;' @352  null (0x00000000)
+ - private 'currentlyProcessedChild' 'Ljavafx/scene/Node;' @356  null (0x00000000)
+ - private 'snappedTopInset' 'D' @360  0.000000 (0x0000000000000000)
+ - private 'snappedRightInset' 'D' @368  0.000000 (0x0000000000000000)
+ - private 'snappedBottomInset' 'D' @376  0.000000 (0x0000000000000000)
+ - private 'snappedLeftInset' 'D' @384  0.000000 (0x0000000000000000)
+ - private 'lastUsedSnapScaleY' 'D' @392  1.250000 (0x3ff4000000000000)
+ - private 'lastUsedSnapScaleX' 'D' @400  1.250000 (0x3ff4000000000000)
+ - private '_width' 'D' @408  574.400000 (0x4081f33333333334)
+ - private '_height' 'D' @416  24.000000 (0x4038000000000000)
+ - private '_minWidth' 'D' @424  -1.000000 (0xbff0000000000000)
+ - private '_minHeight' 'D' @432  -1.000000 (0xbff0000000000000)
+ - private '_prefWidth' 'D' @440  -1.000000 (0xbff0000000000000)
+ - private '_prefHeight' 'D' @448  -1.000000 (0xbff0000000000000)
+ - private '_maxWidth' 'D' @456  -1.000000 (0xbff0000000000000)
+ - private '_maxHeight' 'D' @464  -1.000000 (0xbff0000000000000)
+ - private '_snapToPixel' 'Z' @472  true (0x01)
+ - private 'cornersValid' 'Z' @473  false (0x00)
+ - private 'imageChangeListener' 'Ljavafx/beans/InvalidationListener;' @476  a 'javafx/scene/layout/Region$$Lambda+0x000002db55112098'{0x0000000604e63bd0} (0xc09cc77a)
+ - private 'snapToPixel' 'Ljavafx/beans/property/BooleanProperty;' @480  null (0x00000000)
+ - private 'padding' 'Ljavafx/beans/property/ObjectProperty;' @484  a 'javafx/scene/layout/Region$3'{0x0000000604e63be0} (0xc09cc77c)
+ - private final 'background' 'Ljavafx/beans/property/ObjectProperty;' @488  a 'javafx/scene/layout/Region$4'{0x0000000604e63c10} (0xc09cc782)
+ - private final 'border' 'Ljavafx/beans/property/ObjectProperty;' @492  a 'javafx/scene/layout/Region$5'{0x0000000604e63c40} (0xc09cc788)
+ - private 'opaqueInsets' 'Ljavafx/beans/property/ObjectProperty;' @496  null (0x00000000)
+ - private final 'insets' 'Ljavafx/scene/layout/Region$InsetsProperty;' @500  a 'javafx/scene/layout/Region$InsetsProperty'{0x0000000604e63c70} (0xc09cc78e)
+ - private 'width' 'Ljavafx/beans/property/ReadOnlyDoubleWrapper;' @504  a 'javafx/scene/layout/Region$7'{0x0000000604e67c98} (0xc09ccf93)
+ - private 'height' 'Ljavafx/beans/property/ReadOnlyDoubleWrapper;' @508  a 'javafx/scene/layout/Region$8'{0x0000000604e67d48} (0xc09ccfa9)
+ - private 'minWidth' 'Ljavafx/beans/property/DoubleProperty;' @512  null (0x00000000)
+ - private 'minHeight' 'Ljavafx/beans/property/DoubleProperty;' @516  null (0x00000000)
+ - private 'prefWidth' 'Ljavafx/beans/property/DoubleProperty;' @520  null (0x00000000)
+ - private 'prefHeight' 'Ljavafx/beans/property/DoubleProperty;' @524  null (0x00000000)
+ - private 'maxWidth' 'Ljavafx/beans/property/DoubleProperty;' @528  null (0x00000000)
+ - private 'maxHeight' 'Ljavafx/beans/property/DoubleProperty;' @532  null (0x00000000)
+ - private 'shape' 'Ljavafx/beans/property/ObjectProperty;' @536  null (0x00000000)
+ - private '_shape' 'Ljavafx/scene/shape/Shape;' @540  null (0x00000000)
+ - private 'scaleShape' 'Ljavafx/beans/property/BooleanProperty;' @544  null (0x00000000)
+ - private 'centerShape' 'Ljavafx/beans/property/BooleanProperty;' @548  null (0x00000000)
+ - private 'cacheShape' 'Ljavafx/beans/property/BooleanProperty;' @552  null (0x00000000)
+ - private 'normalizedFillCorners' 'Ljava/util/List;' @556  null (0x00000000)
+ - private 'normalizedStrokeCorners' 'Ljava/util/List;' @560  null (0x00000000)
+ - private 'boundingBox' 'Ljavafx/geometry/Bounds;' @564  a 'javafx/geometry/BoundingBox'{0x0000000604e9c2c0} (0xc09d3858)
+ - private 'skinCreationLocked' 'Z' @474  false (0x00)
+ - private 'styleableProperties' 'Ljava/util/List;' @568  a 'java/util/ArrayList'{0x0000000604e7d2c0} (0xc09cfa58)
+ - private 'skinBase' 'Ljavafx/scene/control/SkinBase;' @572  a 'javafx/scene/control/skin/TableRowSkin'{0x0000000604e66758} (0xc09ccceb)
+ - private 'skin' 'Ljavafx/beans/property/ObjectProperty;' @576  a 'javafx/scene/control/Control$2'{0x0000000604e63cb0} (0xc09cc796)
+ - private 'tooltip' 'Ljavafx/beans/property/ObjectProperty;' @580  null (0x00000000)
+ - private 'contextMenu' 'Ljavafx/beans/property/ObjectProperty;' @584  a 'javafx/scene/control/Control$4'{0x0000000604e63ce0} (0xc09cc79c)
+ - private 'currentSkinClassName' 'Ljava/lang/String;' @588  "javafx.scene.control.skin.TableRowSkin"{0x000000062202d590} (0xc4405ab2)
+ - private 'skinClassName' 'Ljavafx/beans/property/StringProperty;' @592  a 'javafx/scene/control/Control$5'{0x0000000604e76718} (0xc09cece3)
+ - private 'text' 'Ljavafx/beans/property/StringProperty;' @596  a 'javafx/beans/property/SimpleStringProperty'{0x0000000604e63f18} (0xc09cc7e3)
+ - private 'alignment' 'Ljavafx/beans/property/ObjectProperty;' @600  a 'javafx/scene/control/Labeled$1'{0x0000000604e68068} (0xc09cd00d)
+ - private 'textAlignment' 'Ljavafx/beans/property/ObjectProperty;' @604  a 'javafx/scene/control/Labeled$2'{0x0000000604e66fe8} (0xc09ccdfd)
+ - private 'textOverrun' 'Ljavafx/beans/property/ObjectProperty;' @608  a 'javafx/scene/control/Labeled$3'{0x0000000604e68208} (0xc09cd041)
+ - private 'ellipsisString' 'Ljavafx/beans/property/StringProperty;' @612  a 'javafx/scene/control/Labeled$4'{0x0000000604e67950} (0xc09ccf2a)
+ - private 'wrapText' 'Ljavafx/beans/property/BooleanProperty;' @616  a 'javafx/scene/control/Labeled$5'{0x0000000604e68278} (0xc09cd04f)
+ - private 'font' 'Ljavafx/beans/property/ObjectProperty;' @620  a 'javafx/scene/control/Labeled$6'{0x0000000604e65d80} (0xc09ccbb0)
+ - private 'graphic' 'Ljavafx/beans/property/ObjectProperty;' @624  a 'javafx/scene/control/Labeled$7'{0x0000000604e67e80} (0xc09ccfd0)
+ - private 'imageUrl' 'Ljavafx/css/StyleableStringProperty;' @628  null (0x00000000)
+ - private 'underline' 'Ljavafx/beans/property/BooleanProperty;' @632  a 'javafx/scene/control/Labeled$9'{0x0000000604e67058} (0xc09cce0b)
+ - private 'lineSpacing' 'Ljavafx/beans/property/DoubleProperty;' @636  a 'javafx/scene/control/Labeled$10'{0x0000000604e670c8} (0xc09cce19)
+ - private 'contentDisplay' 'Ljavafx/beans/property/ObjectProperty;' @640  a 'javafx/scene/control/Labeled$11'{0x0000000604e67ef0} (0xc09ccfde)
+ - private 'labelPadding' 'Ljavafx/beans/property/ObjectProperty;' @644  a 'javafx/scene/control/Labeled$12'{0x0000000604e67f60} (0xc09ccfec)
+ - private 'graphicTextGap' 'Ljavafx/beans/property/DoubleProperty;' @648  a 'javafx/scene/control/Labeled$13'{0x0000000604e67fd8} (0xc09ccffb)
+ - private 'textFill' 'Ljavafx/beans/property/ObjectProperty;' @652  a 'javafx/scene/control/Labeled$14'{0x0000000604e666c0} (0xc09cccd8)
+ - private 'mnemonicParsing' 'Ljavafx/beans/property/BooleanProperty;' @656  a 'javafx/beans/property/SimpleBooleanProperty'{0x0000000604e680d8} (0xc09cd01b)
+ - private 'itemDirty' 'Z' @475  false (0x00)
+ - private 'item' 'Ljavafx/beans/property/ObjectProperty;' @660  a 'javafx/beans/property/SimpleObjectProperty'{0x0000000604e63e90} (0xc09cc7d2)
+ - private 'empty' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @664  a 'javafx/scene/control/Cell$2'{0x0000000604e63eb8} (0xc09cc7d7)
+ - private 'selected' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @668  a 'javafx/scene/control/Cell$3'{0x0000000604e63ee8} (0xc09cc7dd)
+ - private 'editing' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @672  null (0x00000000)
+ - private 'editable' 'Ljavafx/beans/property/BooleanProperty;' @676  null (0x00000000)
+ - private 'oldIndex' 'I' @680  -1 (0xffffffff)
+ - private 'index' 'Ljavafx/beans/property/ReadOnlyIntegerWrapper;' @684  a 'javafx/scene/control/IndexedCell$1'{0x0000000604e640d8} (0xc09cc81b)
+ - private 'isFirstRun' 'Z' @688  false (0x00)
+ - private 'selectedListener' 'Ljavafx/collections/ListChangeListener;' @692  a 'javafx/scene/control/TableRow$$Lambda+0x000002db552b3fc8'{0x0000000604e641b8} (0xc09cc837)
+ - private final 'focusedListener' 'Ljavafx/beans/InvalidationListener;' @696  a 'javafx/scene/control/TableRow$$Lambda+0x000002db552b41e0'{0x0000000604e641c8} (0xc09cc839)
+ - private final 'editingListener' 'Ljavafx/beans/InvalidationListener;' @700  a 'javafx/scene/control/TableRow$$Lambda+0x000002db552b43f8'{0x0000000604e641d8} (0xc09cc83b)
+ - private final 'weakSelectedListener' 'Ljavafx/collections/WeakListChangeListener;' @704  a 'javafx/collections/WeakListChangeListener'{0x0000000604e641e8} (0xc09cc83d)
+ - private final 'weakFocusedListener' 'Ljavafx/beans/WeakInvalidationListener;' @708  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e64218} (0xc09cc843)
+ - private final 'weakEditingListener' 'Ljavafx/beans/WeakInvalidationListener;' @712  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e64248} (0xc09cc849)
+ - private 'tableView' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @716  a 'javafx/scene/control/TableRow$1'{0x0000000604e64328} (0xc09cc865)
+stack at sp + 3 slots: 0x0000000604e6aaa8 is an oop: javafx.scene.control.TableColumn$1$1 
+{0x0000000604e6aaa8} - klass: 'javafx/scene/control/TableColumn$1$1'
+ - ---- fields (total size 99 words):
+ - private 'pendingUpdateBounds' 'Z' @12  false (0x00)
+ - private 'derivedDepthTest' 'Z' @13  true (0x01)
+ - private 'transformDirty' 'Z' @14  true (0x01)
+ - 'boundsChanged' 'Z' @15  true (0x01)
+ - private 'geomBoundsInvalid' 'Z' @16  true (0x01)
+ - private 'localBoundsInvalid' 'Z' @17  true (0x01)
+ - private 'txBoundsInvalid' 'Z' @18  true (0x01)
+ - private 'resolvedNodeOrientation' 'B' @19  0 (0x00)
+ - private 'treeVisible' 'Z' @20  true (0x01)
+ - private 'canReceiveFocus' 'Z' @21  true (0x01)
+ - private 'nodeHelper' 'Lcom/sun/javafx/scene/NodeHelper;' @24  a 'com/sun/javafx/scene/control/ControlHelper'{0x0000000622495f38} (0xc4492be7)
+ - private 'dirtyBits' 'Ljava/util/Set;' @28  a 'java/util/RegularEnumSet'{0x0000000604e6adc0} (0xc09cd5b8)
+ - private '_geomBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @32  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6ade0} (0xc09cd5bc)
+ - private '_txBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @36  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6ae00} (0xc09cd5c0)
+ - private 'properties' 'Ljavafx/collections/ObservableMap;' @40  a 'com/sun/javafx/collections/ObservableMapWrapper'{0x0000000604e8fec8} (0xc09d1fd9)
+ - private 'parent' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @44  a 'javafx/scene/Node$2'{0x0000000604e717e8} (0xc09ce2fd)
+ - private 'subScene' 'Ljavafx/scene/SubScene;' @48  null (0x00000000)
+ - private 'scene' 'Ljavafx/scene/Node$ReadOnlyObjectWrapperManualFire;' @52  a 'javafx/scene/Node$ReadOnlyObjectWrapperManualFire'{0x0000000604e6ae20} (0xc09cd5c4)
+ - private 'id' 'Ljavafx/beans/property/StringProperty;' @56  a 'javafx/scene/Node$3'{0x0000000604e6bb90} (0xc09cd772)
+ - private 'styleClass' 'Ljavafx/collections/ObservableList;' @60  a 'javafx/scene/Node$4'{0x0000000604e6ae50} (0xc09cd5ca)
+ - private 'style' 'Ljavafx/beans/property/StringProperty;' @64  a 'javafx/scene/Node$5'{0x0000000604e6bbb8} (0xc09cd777)
+ - private 'visible' 'Ljavafx/beans/property/BooleanProperty;' @68  null (0x00000000)
+ - private 'opacity' 'Ljavafx/beans/property/DoubleProperty;' @72  null (0x00000000)
+ - private 'blendMode' 'Ljavafx/beans/property/ObjectProperty;' @76  null (0x00000000)
+ - private 'pickOnBounds' 'Ljavafx/beans/property/BooleanProperty;' @80  a 'javafx/beans/property/SimpleBooleanProperty'{0x0000000604e6b2c8} (0xc09cd659)
+ - private 'disabled' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @84  a 'javafx/scene/Node$9'{0x0000000604e71820} (0xc09ce304)
+ - private 'clipParent' 'Ljavafx/scene/Node;' @88  null (0x00000000)
+ - private 'peer' 'Lcom/sun/javafx/sg/prism/NGNode;' @92  null (0x00000000)
+ - private 'managed' 'Ljavafx/beans/property/BooleanProperty;' @96  null (0x00000000)
+ - private 'layoutX' 'Ljavafx/beans/property/DoubleProperty;' @100  null (0x00000000)
+ - private 'layoutY' 'Ljavafx/beans/property/DoubleProperty;' @104  null (0x00000000)
+ - private 'layoutBounds' 'Ljavafx/scene/Node$LazyBoundsProperty;' @108  a 'javafx/scene/Node$13'{0x0000000604e6aeb0} (0xc09cd5d6)
+ - private 'localToParentTx' 'Lcom/sun/javafx/geom/transform/BaseTransform;' @112  a 'com/sun/javafx/geom/transform/Identity'{0x00000006049075d0} (0xc0920eba)
+ - private 'txBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @116  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6aed0} (0xc09cd5da)
+ - private 'geomBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @120  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6aef0} (0xc09cd5de)
+ - private 'localBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @124  null (0x00000000)
+ - private 'nodeTransformation' 'Ljavafx/scene/Node$NodeTransformation;' @128  null (0x00000000)
+ - private 'eventHandlerProperties' 'Lcom/sun/javafx/scene/EventHandlerProperties;' @132  null (0x00000000)
+ - private 'nodeOrientation' 'Ljavafx/beans/property/ObjectProperty;' @136  null (0x00000000)
+ - private 'effectiveNodeOrientationProperty' 'Ljavafx/scene/Node$EffectiveOrientationProperty;' @140  null (0x00000000)
+ - private 'miscProperties' 'Ljavafx/scene/Node$MiscProperties;' @144  a 'javafx/scene/Node$MiscProperties'{0x0000000604e8fd18} (0xc09d1fa3)
+ - private 'hover' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @148  null (0x00000000)
+ - private 'pressed' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @152  null (0x00000000)
+ - private final 'focused' 'Ljavafx/scene/Node$FocusPropertyBase;' @156  a 'javafx/scene/Node$17'{0x0000000604e6af10} (0xc09cd5e2)
+ - final 'focusVisible' 'Ljavafx/scene/Node$FocusPropertyBase;' @160  a 'javafx/scene/Node$18'{0x0000000604e6af30} (0xc09cd5e6)
+ - private final 'focusWithin' 'Ljavafx/scene/Node$FocusWithinProperty;' @164  a 'javafx/scene/Node$FocusWithinProperty'{0x0000000604e6af50} (0xc09cd5ea)
+ - private 'focusTraversable' 'Ljavafx/beans/property/BooleanProperty;' @168  a 'javafx/scene/Node$19'{0x0000000604e6b350} (0xc09cd66a)
+ - private 'treeVisibleProperty' 'Ljavafx/scene/Node$TreeVisibleProperty;' @172  a 'javafx/scene/Node$TreeVisibleProperty'{0x0000000604e71868} (0xc09ce30d)
+ - private 'showMnemonics' 'Ljavafx/beans/property/BooleanProperty;' @176  null (0x00000000)
+ - private 'labeledBy' 'Ljavafx/scene/Node;' @180  null (0x00000000)
+ - private 'eventDispatcher' 'Ljavafx/beans/property/ObjectProperty;' @184  a 'javafx/beans/property/SimpleObjectProperty'{0x0000000604e6b408} (0xc09cd681)
+ - private 'internalEventDispatcher' 'Lcom/sun/javafx/scene/NodeEventDispatcher;' @188  a 'com/sun/javafx/scene/NodeEventDispatcher'{0x0000000604e6b378} (0xc09cd66f)
+ - private 'preprocessMouseEventDispatcher' 'Ljavafx/event/EventDispatcher;' @192  null (0x00000000)
+ - 'cssFlag' 'Lcom/sun/javafx/scene/CssFlags;' @196  a 'com/sun/javafx/scene/CssFlags'{0x0000000622495460} (0xc4492a8c)
+ - final 'pseudoClassStates' 'Ljavafx/collections/ObservableSet;' @200  a 'com/sun/javafx/css/PseudoClassState'{0x0000000604e6af70} (0xc09cd5ee)
+ - private final 'unmodifiablePseudoClassStates' 'Ljavafx/collections/ObservableSet;' @204  a 'javafx/collections/FXCollections$UnmodifiableObservableSet'{0x0000000604e6af88} (0xc09cd5f1)
+ - 'styleHelper' 'Ljavafx/scene/CssStyleHelper;' @208  a 'javafx/scene/CssStyleHelper'{0x0000000604e72d70} (0xc09ce5ae)
+ - private 'accessibleRole' 'Ljavafx/beans/property/ObjectProperty;' @212  a 'javafx/beans/property/SimpleObjectProperty'{0x0000000604e6b1e8} (0xc09cd63d)
+ - 'accessibilityProperties' 'Ljavafx/scene/Node$AccessibilityProperties;' @216  null (0x00000000)
+ - 'accessible' 'Lcom/sun/glass/ui/Accessible;' @220  null (0x00000000)
+ - private 'removedChildrenOptimizationDisabled' 'Z' @22  false (0x00)
+ - private 'childrenTriggerPermutation' 'Z' @23  false (0x00)
+ - private 'prefWidthCache' 'D' @224  140.800000 (0x406199999999999a)
+ - private 'prefHeightCache' 'D' @232  23.400000 (0x4037666666666666)
+ - private 'minWidthCache' 'D' @240  -1.000000 (0xbff0000000000000)
+ - private 'minHeightCache' 'D' @248  23.400000 (0x4037666666666666)
+ - private 'startIdx' 'I' @256  0 (0x00000000)
+ - private 'pgChildrenSize' 'I' @260  0 (0x00000000)
+ - private 'dirtyChildrenCount' 'I' @264  1 (0x00000001)
+ - private 'geomChanged' 'Z' @268  true (0x01)
+ - private 'childSetModified' 'Z' @269  true (0x01)
+ - private 'performingLayout' 'Z' @270  false (0x00)
+ - private 'sizeCacheClear' 'Z' @271  false (0x00)
+ - private 'forceParentLayout' 'Z' @272  false (0x00)
+ - private 'sceneRoot' 'Z' @273  false (0x00)
+ - 'layoutRoot' 'Z' @274  false (0x00)
+ - private 'cachedBoundsInvalid' 'Z' @275  true (0x01)
+ - private final 'childSet' 'Ljava/util/Set;' @276  a 'java/util/HashSet'{0x0000000604e6afa0} (0xc09cd5f4)
+ - private final 'viewOrderChildren' 'Ljava/util/List;' @280  a 'java/util/ArrayList'{0x0000000604e6afe0} (0xc09cd5fc)
+ - private 'removed' 'Ljava/util/List;' @284  a 'java/util/ArrayList'{0x0000000604e8e6d8} (0xc09d1cdb)
+ - private final 'children' 'Ljavafx/collections/ObservableList;' @288  a 'javafx/scene/Parent$3'{0x0000000604e6b010} (0xc09cd602)
+ - private final 'unmodifiableChildren' 'Ljavafx/collections/ObservableList;' @292  a 'javafx/collections/FXCollections$UnmodifiableObservableListImpl'{0x0000000604e6b0d8} (0xc09cd61b)
+ - private 'unmodifiableManagedChildren' 'Ljava/util/List;' @296  null (0x00000000)
+ - private 'traversalEngine' 'Lcom/sun/javafx/scene/traversal/ParentTraversalEngine;' @300  null (0x00000000)
+ - private 'needsLayout' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @304  null (0x00000000)
+ - 'layoutFlag' 'Lcom/sun/javafx/scene/LayoutFlags;' @308  a 'com/sun/javafx/scene/LayoutFlags'{0x000000062241c6d0} (0xc44838da)
+ - private 'currentLayoutChild' 'Ljavafx/scene/Node;' @312  null (0x00000000)
+ - private final 'stylesheets' 'Ljavafx/collections/ObservableList;' @316  a 'javafx/scene/Parent$4'{0x0000000604e6b148} (0xc09cd629)
+ - private 'tmp' 'Lcom/sun/javafx/geom/BaseBounds;' @320  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6b1a8} (0xc09cd635)
+ - private 'cachedBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @324  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6b1c8} (0xc09cd639)
+ - private 'dirtyChildren' 'Ljava/util/ArrayList;' @328  null (0x00000000)
+ - private 'top' 'Ljavafx/scene/Node;' @332  null (0x00000000)
+ - private 'left' 'Ljavafx/scene/Node;' @336  null (0x00000000)
+ - private 'bottom' 'Ljavafx/scene/Node;' @340  null (0x00000000)
+ - private 'right' 'Ljavafx/scene/Node;' @344  null (0x00000000)
+ - private 'near' 'Ljavafx/scene/Node;' @348  null (0x00000000)
+ - private 'far' 'Ljavafx/scene/Node;' @352  null (0x00000000)
+ - private 'currentlyProcessedChild' 'Ljavafx/scene/Node;' @356  null (0x00000000)
+ - private 'snappedTopInset' 'D' @360  3.200000 (0x400999999999999a)
+ - private 'snappedRightInset' 'D' @368  3.200000 (0x400999999999999a)
+ - private 'snappedBottomInset' 'D' @376  3.200000 (0x400999999999999a)
+ - private 'snappedLeftInset' 'D' @384  3.200000 (0x400999999999999a)
+ - private 'lastUsedSnapScaleY' 'D' @392  1.250000 (0x3ff4000000000000)
+ - private 'lastUsedSnapScaleX' 'D' @400  1.250000 (0x3ff4000000000000)
+ - private '_width' 'D' @408  140.800000 (0x406199999999999a)
+ - private '_height' 'D' @416  24.000000 (0x4038000000000000)
+ - private '_minWidth' 'D' @424  -1.000000 (0xbff0000000000000)
+ - private '_minHeight' 'D' @432  -1.000000 (0xbff0000000000000)
+ - private '_prefWidth' 'D' @440  -1.000000 (0xbff0000000000000)
+ - private '_prefHeight' 'D' @448  -1.000000 (0xbff0000000000000)
+ - private '_maxWidth' 'D' @456  -1.000000 (0xbff0000000000000)
+ - private '_maxHeight' 'D' @464  -1.000000 (0xbff0000000000000)
+ - private '_snapToPixel' 'Z' @472  true (0x01)
+ - private 'cornersValid' 'Z' @473  false (0x00)
+ - private 'imageChangeListener' 'Ljavafx/beans/InvalidationListener;' @476  a 'javafx/scene/layout/Region$$Lambda+0x000002db55112098'{0x0000000604e6b210} (0xc09cd642)
+ - private 'snapToPixel' 'Ljavafx/beans/property/BooleanProperty;' @480  null (0x00000000)
+ - private 'padding' 'Ljavafx/beans/property/ObjectProperty;' @484  a 'javafx/scene/layout/Region$3'{0x0000000604e6b220} (0xc09cd644)
+ - private final 'background' 'Ljavafx/beans/property/ObjectProperty;' @488  a 'javafx/scene/layout/Region$4'{0x0000000604e6b250} (0xc09cd64a)
+ - private final 'border' 'Ljavafx/beans/property/ObjectProperty;' @492  a 'javafx/scene/layout/Region$5'{0x0000000604e6b280} (0xc09cd650)
+ - private 'opaqueInsets' 'Ljavafx/beans/property/ObjectProperty;' @496  null (0x00000000)
+ - private final 'insets' 'Ljavafx/scene/layout/Region$InsetsProperty;' @500  a 'javafx/scene/layout/Region$InsetsProperty'{0x0000000604e6b2b0} (0xc09cd656)
+ - private 'width' 'Ljavafx/beans/property/ReadOnlyDoubleWrapper;' @504  a 'javafx/scene/layout/Region$7'{0x0000000604e8ef88} (0xc09d1df1)
+ - private 'height' 'Ljavafx/beans/property/ReadOnlyDoubleWrapper;' @508  a 'javafx/scene/layout/Region$8'{0x0000000604e8f038} (0xc09d1e07)
+ - private 'minWidth' 'Ljavafx/beans/property/DoubleProperty;' @512  null (0x00000000)
+ - private 'minHeight' 'Ljavafx/beans/property/DoubleProperty;' @516  null (0x00000000)
+ - private 'prefWidth' 'Ljavafx/beans/property/DoubleProperty;' @520  null (0x00000000)
+ - private 'prefHeight' 'Ljavafx/beans/property/DoubleProperty;' @524  null (0x00000000)
+ - private 'maxWidth' 'Ljavafx/beans/property/DoubleProperty;' @528  null (0x00000000)
+ - private 'maxHeight' 'Ljavafx/beans/property/DoubleProperty;' @532  null (0x00000000)
+ - private 'shape' 'Ljavafx/beans/property/ObjectProperty;' @536  null (0x00000000)
+ - private '_shape' 'Ljavafx/scene/shape/Shape;' @540  null (0x00000000)
+ - private 'scaleShape' 'Ljavafx/beans/property/BooleanProperty;' @544  null (0x00000000)
+ - private 'centerShape' 'Ljavafx/beans/property/BooleanProperty;' @548  null (0x00000000)
+ - private 'cacheShape' 'Ljavafx/beans/property/BooleanProperty;' @552  null (0x00000000)
+ - private 'normalizedFillCorners' 'Ljava/util/List;' @556  null (0x00000000)
+ - private 'normalizedStrokeCorners' 'Ljava/util/List;' @560  null (0x00000000)
+ - private 'boundingBox' 'Ljavafx/geometry/Bounds;' @564  null (0x00000000)
+ - private 'skinCreationLocked' 'Z' @474  false (0x00)
+ - private 'styleableProperties' 'Ljava/util/List;' @568  a 'java/util/ArrayList'{0x0000000604e92e88} (0xc09d25d1)
+ - private 'skinBase' 'Ljavafx/scene/control/SkinBase;' @572  a 'javafx/scene/control/skin/TableCellSkin'{0x0000000604e8da40} (0xc09d1b48)
+ - private 'skin' 'Ljavafx/beans/property/ObjectProperty;' @576  a 'javafx/scene/control/Control$2'{0x0000000604e6b2f0} (0xc09cd65e)
+ - private 'tooltip' 'Ljavafx/beans/property/ObjectProperty;' @580  null (0x00000000)
+ - private 'contextMenu' 'Ljavafx/beans/property/ObjectProperty;' @584  a 'javafx/scene/control/Control$4'{0x0000000604e6b320} (0xc09cd664)
+ - private 'currentSkinClassName' 'Ljava/lang/String;' @588  "javafx.scene.control.skin.TableCellSkin"{0x00000006227307b8} (0xc44e60f7)
+ - private 'skinClassName' 'Ljavafx/beans/property/StringProperty;' @592  a 'javafx/scene/control/Control$5'{0x0000000604e90b48} (0xc09d2169)
+ - private 'text' 'Ljavafx/beans/property/StringProperty;' @596  a 'javafx/beans/property/SimpleStringProperty'{0x0000000604e6b558} (0xc09cd6ab)
+ - private 'alignment' 'Ljavafx/beans/property/ObjectProperty;' @600  a 'javafx/scene/control/Labeled$1'{0x0000000604e8f358} (0xc09d1e6b)
+ - private 'textAlignment' 'Ljavafx/beans/property/ObjectProperty;' @604  a 'javafx/scene/control/Labeled$2'{0x0000000604e8e2c0} (0xc09d1c58)
+ - private 'textOverrun' 'Ljavafx/beans/property/ObjectProperty;' @608  a 'javafx/scene/control/Labeled$3'{0x0000000604e8f4f8} (0xc09d1e9f)
+ - private 'ellipsisString' 'Ljavafx/beans/property/StringProperty;' @612  a 'javafx/scene/control/Labeled$4'{0x0000000604e8ec40} (0xc09d1d88)
+ - private 'wrapText' 'Ljavafx/beans/property/BooleanProperty;' @616  a 'javafx/scene/control/Labeled$5'{0x0000000604e8f568} (0xc09d1ead)
+ - private 'font' 'Ljavafx/beans/property/ObjectProperty;' @620  a 'javafx/scene/control/Labeled$6'{0x0000000604e7b230} (0xc09cf646)
+ - private 'graphic' 'Ljavafx/beans/property/ObjectProperty;' @624  a 'javafx/scene/control/Labeled$7'{0x0000000604e8f170} (0xc09d1e2e)
+ - private 'imageUrl' 'Ljavafx/css/StyleableStringProperty;' @628  null (0x00000000)
+ - private 'underline' 'Ljavafx/beans/property/BooleanProperty;' @632  a 'javafx/scene/control/Labeled$9'{0x0000000604e8e330} (0xc09d1c66)
+ - private 'lineSpacing' 'Ljavafx/beans/property/DoubleProperty;' @636  a 'javafx/scene/control/Labeled$10'{0x0000000604e8e3a0} (0xc09d1c74)
+ - private 'contentDisplay' 'Ljavafx/beans/property/ObjectProperty;' @640  a 'javafx/scene/control/Labeled$11'{0x0000000604e8f1e0} (0xc09d1e3c)
+ - private 'labelPadding' 'Ljavafx/beans/property/ObjectProperty;' @644  a 'javafx/scene/control/Labeled$12'{0x0000000604e8f250} (0xc09d1e4a)
+ - private 'graphicTextGap' 'Ljavafx/beans/property/DoubleProperty;' @648  a 'javafx/scene/control/Labeled$13'{0x0000000604e8f2c8} (0xc09d1e59)
+ - private 'textFill' 'Ljavafx/beans/property/ObjectProperty;' @652  a 'javafx/scene/control/Labeled$14'{0x0000000604e8d598} (0xc09d1ab3)
+ - private 'mnemonicParsing' 'Ljavafx/beans/property/BooleanProperty;' @656  a 'javafx/beans/property/SimpleBooleanProperty'{0x0000000604e8f3c8} (0xc09d1e79)
+ - private 'itemDirty' 'Z' @475  false (0x00)
+ - private 'item' 'Ljavafx/beans/property/ObjectProperty;' @660  a 'javafx/beans/property/SimpleObjectProperty'{0x0000000604e6b4d0} (0xc09cd69a)
+ - private 'empty' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @664  a 'javafx/scene/control/Cell$2'{0x0000000604e6b4f8} (0xc09cd69f)
+ - private 'selected' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @668  a 'javafx/scene/control/Cell$3'{0x0000000604e6b528} (0xc09cd6a5)
+ - private 'editing' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @672  null (0x00000000)
+ - private 'editable' 'Ljavafx/beans/property/BooleanProperty;' @676  null (0x00000000)
+ - private 'oldIndex' 'I' @680  -1 (0xffffffff)
+ - private 'index' 'Ljavafx/beans/property/ReadOnlyIntegerWrapper;' @684  a 'javafx/scene/control/IndexedCell$1'{0x0000000604e6b718} (0xc09cd6e3)
+ - private 'columnIndex' 'I' @688  2 (0x00000002)
+ - 'lockItemOnEdit' 'Z' @692  false (0x00)
+ - private 'itemDirty' 'Z' @693  false (0x00)
+ - private 'isLastVisibleColumn' 'Z' @694  false (0x00)
+ - private 'updateEditingIndex' 'Z' @695  true (0x01)
+ - private 'isFirstRun' 'Z' @696  false (0x00)
+ - private 'selectedListener' 'Ljavafx/collections/ListChangeListener;' @700  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7128'{0x0000000604e6b7f8} (0xc09cd6ff)
+ - private final 'focusedListener' 'Ljavafx/beans/InvalidationListener;' @704  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7340'{0x0000000604e6b808} (0xc09cd701)
+ - private final 'tableRowUpdateObserver' 'Ljavafx/beans/InvalidationListener;' @708  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7558'{0x0000000604e6b818} (0xc09cd703)
+ - private final 'editingListener' 'Ljavafx/beans/InvalidationListener;' @712  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7770'{0x0000000604e6b828} (0xc09cd705)
+ - private 'visibleLeafColumnsListener' 'Ljavafx/collections/ListChangeListener;' @716  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7988'{0x0000000604e6b838} (0xc09cd707)
+ - private 'columnStyleClassListener' 'Ljavafx/collections/ListChangeListener;' @720  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7ba0'{0x0000000604e6b848} (0xc09cd709)
+ - private final 'columnStyleListener' 'Ljavafx/beans/InvalidationListener;' @724  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7db8'{0x0000000604e6b858} (0xc09cd70b)
+ - private final 'columnIdListener' 'Ljavafx/beans/InvalidationListener;' @728  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b8000'{0x0000000604e6b868} (0xc09cd70d)
+ - private final 'weakSelectedListener' 'Ljavafx/collections/WeakListChangeListener;' @732  a 'javafx/collections/WeakListChangeListener'{0x0000000604e6b878} (0xc09cd70f)
+ - private final 'weakFocusedListener' 'Ljavafx/beans/WeakInvalidationListener;' @736  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b8a8} (0xc09cd715)
+ - private final 'weaktableRowUpdateObserver' 'Ljavafx/beans/WeakInvalidationListener;' @740  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b8d8} (0xc09cd71b)
+ - private final 'weakEditingListener' 'Ljavafx/beans/WeakInvalidationListener;' @744  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b908} (0xc09cd721)
+ - private final 'weakColumnStyleListener' 'Ljavafx/beans/WeakInvalidationListener;' @748  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b938} (0xc09cd727)
+ - private final 'weakColumnIdListener' 'Ljavafx/beans/WeakInvalidationListener;' @752  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b968} (0xc09cd72d)
+ - private final 'weakVisibleLeafColumnsListener' 'Ljavafx/collections/WeakListChangeListener;' @756  a 'javafx/collections/WeakListChangeListener'{0x0000000604e6b998} (0xc09cd733)
+ - private final 'weakColumnStyleClassListener' 'Ljavafx/collections/WeakListChangeListener;' @760  a 'javafx/collections/WeakListChangeListener'{0x0000000604e6b9c8} (0xc09cd739)
+ - private 'tableColumn' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @764  a 'javafx/scene/control/TableCell$1'{0x0000000604e6b9f8} (0xc09cd73f)
+ - private 'tableView' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @768  a 'javafx/scene/control/TableCell$2'{0x0000000604e6bbe0} (0xc09cd77c)
+ - private 'tableRow' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @772  a 'javafx/beans/property/ReadOnlyObjectWrapper'{0x0000000604e6ba28} (0xc09cd745)
+ - private 'editingCellAtStartEdit' 'Ljavafx/scene/control/TablePosition;' @776  null (0x00000000)
+ - private 'currentObservableValue' 'Ljavafx/beans/value/ObservableValue;' @780  null (0x00000000)
+ - private 'oldRowItemRef' 'Ljava/lang/ref/WeakReference;' @784  null (0x00000000)
+ - final synthetic 'this$0' 'Ljavafx/scene/control/TableColumn$1;' @788  a 'javafx/scene/control/TableColumn$1'{0x0000000622732d00} (0xc44e65a0)
+stack at sp + 4 slots: 0x000000dd00000000 is an unknown value
+stack at sp + 5 slots: 0x0000000604e6aaa8 is an oop: javafx.scene.control.TableColumn$1$1 
+{0x0000000604e6aaa8} - klass: 'javafx/scene/control/TableColumn$1$1'
+ - ---- fields (total size 99 words):
+ - private 'pendingUpdateBounds' 'Z' @12  false (0x00)
+ - private 'derivedDepthTest' 'Z' @13  true (0x01)
+ - private 'transformDirty' 'Z' @14  true (0x01)
+ - 'boundsChanged' 'Z' @15  true (0x01)
+ - private 'geomBoundsInvalid' 'Z' @16  true (0x01)
+ - private 'localBoundsInvalid' 'Z' @17  true (0x01)
+ - private 'txBoundsInvalid' 'Z' @18  true (0x01)
+ - private 'resolvedNodeOrientation' 'B' @19  0 (0x00)
+ - private 'treeVisible' 'Z' @20  true (0x01)
+ - private 'canReceiveFocus' 'Z' @21  true (0x01)
+ - private 'nodeHelper' 'Lcom/sun/javafx/scene/NodeHelper;' @24  a 'com/sun/javafx/scene/control/ControlHelper'{0x0000000622495f38} (0xc4492be7)
+ - private 'dirtyBits' 'Ljava/util/Set;' @28  a 'java/util/RegularEnumSet'{0x0000000604e6adc0} (0xc09cd5b8)
+ - private '_geomBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @32  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6ade0} (0xc09cd5bc)
+ - private '_txBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @36  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6ae00} (0xc09cd5c0)
+ - private 'properties' 'Ljavafx/collections/ObservableMap;' @40  a 'com/sun/javafx/collections/ObservableMapWrapper'{0x0000000604e8fec8} (0xc09d1fd9)
+ - private 'parent' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @44  a 'javafx/scene/Node$2'{0x0000000604e717e8} (0xc09ce2fd)
+ - private 'subScene' 'Ljavafx/scene/SubScene;' @48  null (0x00000000)
+ - private 'scene' 'Ljavafx/scene/Node$ReadOnlyObjectWrapperManualFire;' @52  a 'javafx/scene/Node$ReadOnlyObjectWrapperManualFire'{0x0000000604e6ae20} (0xc09cd5c4)
+ - private 'id' 'Ljavafx/beans/property/StringProperty;' @56  a 'javafx/scene/Node$3'{0x0000000604e6bb90} (0xc09cd772)
+ - private 'styleClass' 'Ljavafx/collections/ObservableList;' @60  a 'javafx/scene/Node$4'{0x0000000604e6ae50} (0xc09cd5ca)
+ - private 'style' 'Ljavafx/beans/property/StringProperty;' @64  a 'javafx/scene/Node$5'{0x0000000604e6bbb8} (0xc09cd777)
+ - private 'visible' 'Ljavafx/beans/property/BooleanProperty;' @68  null (0x00000000)
+ - private 'opacity' 'Ljavafx/beans/property/DoubleProperty;' @72  null (0x00000000)
+ - private 'blendMode' 'Ljavafx/beans/property/ObjectProperty;' @76  null (0x00000000)
+ - private 'pickOnBounds' 'Ljavafx/beans/property/BooleanProperty;' @80  a 'javafx/beans/property/SimpleBooleanProperty'{0x0000000604e6b2c8} (0xc09cd659)
+ - private 'disabled' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @84  a 'javafx/scene/Node$9'{0x0000000604e71820} (0xc09ce304)
+ - private 'clipParent' 'Ljavafx/scene/Node;' @88  null (0x00000000)
+ - private 'peer' 'Lcom/sun/javafx/sg/prism/NGNode;' @92  null (0x00000000)
+ - private 'managed' 'Ljavafx/beans/property/BooleanProperty;' @96  null (0x00000000)
+ - private 'layoutX' 'Ljavafx/beans/property/DoubleProperty;' @100  null (0x00000000)
+ - private 'layoutY' 'Ljavafx/beans/property/DoubleProperty;' @104  null (0x00000000)
+ - private 'layoutBounds' 'Ljavafx/scene/Node$LazyBoundsProperty;' @108  a 'javafx/scene/Node$13'{0x0000000604e6aeb0} (0xc09cd5d6)
+ - private 'localToParentTx' 'Lcom/sun/javafx/geom/transform/BaseTransform;' @112  a 'com/sun/javafx/geom/transform/Identity'{0x00000006049075d0} (0xc0920eba)
+ - private 'txBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @116  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6aed0} (0xc09cd5da)
+ - private 'geomBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @120  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6aef0} (0xc09cd5de)
+ - private 'localBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @124  null (0x00000000)
+ - private 'nodeTransformation' 'Ljavafx/scene/Node$NodeTransformation;' @128  null (0x00000000)
+ - private 'eventHandlerProperties' 'Lcom/sun/javafx/scene/EventHandlerProperties;' @132  null (0x00000000)
+ - private 'nodeOrientation' 'Ljavafx/beans/property/ObjectProperty;' @136  null (0x00000000)
+ - private 'effectiveNodeOrientationProperty' 'Ljavafx/scene/Node$EffectiveOrientationProperty;' @140  null (0x00000000)
+ - private 'miscProperties' 'Ljavafx/scene/Node$MiscProperties;' @144  a 'javafx/scene/Node$MiscProperties'{0x0000000604e8fd18} (0xc09d1fa3)
+ - private 'hover' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @148  null (0x00000000)
+ - private 'pressed' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @152  null (0x00000000)
+ - private final 'focused' 'Ljavafx/scene/Node$FocusPropertyBase;' @156  a 'javafx/scene/Node$17'{0x0000000604e6af10} (0xc09cd5e2)
+ - final 'focusVisible' 'Ljavafx/scene/Node$FocusPropertyBase;' @160  a 'javafx/scene/Node$18'{0x0000000604e6af30} (0xc09cd5e6)
+ - private final 'focusWithin' 'Ljavafx/scene/Node$FocusWithinProperty;' @164  a 'javafx/scene/Node$FocusWithinProperty'{0x0000000604e6af50} (0xc09cd5ea)
+ - private 'focusTraversable' 'Ljavafx/beans/property/BooleanProperty;' @168  a 'javafx/scene/Node$19'{0x0000000604e6b350} (0xc09cd66a)
+ - private 'treeVisibleProperty' 'Ljavafx/scene/Node$TreeVisibleProperty;' @172  a 'javafx/scene/Node$TreeVisibleProperty'{0x0000000604e71868} (0xc09ce30d)
+ - private 'showMnemonics' 'Ljavafx/beans/property/BooleanProperty;' @176  null (0x00000000)
+ - private 'labeledBy' 'Ljavafx/scene/Node;' @180  null (0x00000000)
+ - private 'eventDispatcher' 'Ljavafx/beans/property/ObjectProperty;' @184  a 'javafx/beans/property/SimpleObjectProperty'{0x0000000604e6b408} (0xc09cd681)
+ - private 'internalEventDispatcher' 'Lcom/sun/javafx/scene/NodeEventDispatcher;' @188  a 'com/sun/javafx/scene/NodeEventDispatcher'{0x0000000604e6b378} (0xc09cd66f)
+ - private 'preprocessMouseEventDispatcher' 'Ljavafx/event/EventDispatcher;' @192  null (0x00000000)
+ - 'cssFlag' 'Lcom/sun/javafx/scene/CssFlags;' @196  a 'com/sun/javafx/scene/CssFlags'{0x0000000622495460} (0xc4492a8c)
+ - final 'pseudoClassStates' 'Ljavafx/collections/ObservableSet;' @200  a 'com/sun/javafx/css/PseudoClassState'{0x0000000604e6af70} (0xc09cd5ee)
+ - private final 'unmodifiablePseudoClassStates' 'Ljavafx/collections/ObservableSet;' @204  a 'javafx/collections/FXCollections$UnmodifiableObservableSet'{0x0000000604e6af88} (0xc09cd5f1)
+ - 'styleHelper' 'Ljavafx/scene/CssStyleHelper;' @208  a 'javafx/scene/CssStyleHelper'{0x0000000604e72d70} (0xc09ce5ae)
+ - private 'accessibleRole' 'Ljavafx/beans/property/ObjectProperty;' @212  a 'javafx/beans/property/SimpleObjectProperty'{0x0000000604e6b1e8} (0xc09cd63d)
+ - 'accessibilityProperties' 'Ljavafx/scene/Node$AccessibilityProperties;' @216  null (0x00000000)
+ - 'accessible' 'Lcom/sun/glass/ui/Accessible;' @220  null (0x00000000)
+ - private 'removedChildrenOptimizationDisabled' 'Z' @22  false (0x00)
+ - private 'childrenTriggerPermutation' 'Z' @23  false (0x00)
+ - private 'prefWidthCache' 'D' @224  140.800000 (0x406199999999999a)
+ - private 'prefHeightCache' 'D' @232  23.400000 (0x4037666666666666)
+ - private 'minWidthCache' 'D' @240  -1.000000 (0xbff0000000000000)
+ - private 'minHeightCache' 'D' @248  23.400000 (0x4037666666666666)
+ - private 'startIdx' 'I' @256  0 (0x00000000)
+ - private 'pgChildrenSize' 'I' @260  0 (0x00000000)
+ - private 'dirtyChildrenCount' 'I' @264  1 (0x00000001)
+ - private 'geomChanged' 'Z' @268  true (0x01)
+ - private 'childSetModified' 'Z' @269  true (0x01)
+ - private 'performingLayout' 'Z' @270  false (0x00)
+ - private 'sizeCacheClear' 'Z' @271  false (0x00)
+ - private 'forceParentLayout' 'Z' @272  false (0x00)
+ - private 'sceneRoot' 'Z' @273  false (0x00)
+ - 'layoutRoot' 'Z' @274  false (0x00)
+ - private 'cachedBoundsInvalid' 'Z' @275  true (0x01)
+ - private final 'childSet' 'Ljava/util/Set;' @276  a 'java/util/HashSet'{0x0000000604e6afa0} (0xc09cd5f4)
+ - private final 'viewOrderChildren' 'Ljava/util/List;' @280  a 'java/util/ArrayList'{0x0000000604e6afe0} (0xc09cd5fc)
+ - private 'removed' 'Ljava/util/List;' @284  a 'java/util/ArrayList'{0x0000000604e8e6d8} (0xc09d1cdb)
+ - private final 'children' 'Ljavafx/collections/ObservableList;' @288  a 'javafx/scene/Parent$3'{0x0000000604e6b010} (0xc09cd602)
+ - private final 'unmodifiableChildren' 'Ljavafx/collections/ObservableList;' @292  a 'javafx/collections/FXCollections$UnmodifiableObservableListImpl'{0x0000000604e6b0d8} (0xc09cd61b)
+ - private 'unmodifiableManagedChildren' 'Ljava/util/List;' @296  null (0x00000000)
+ - private 'traversalEngine' 'Lcom/sun/javafx/scene/traversal/ParentTraversalEngine;' @300  null (0x00000000)
+ - private 'needsLayout' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @304  null (0x00000000)
+ - 'layoutFlag' 'Lcom/sun/javafx/scene/LayoutFlags;' @308  a 'com/sun/javafx/scene/LayoutFlags'{0x000000062241c6d0} (0xc44838da)
+ - private 'currentLayoutChild' 'Ljavafx/scene/Node;' @312  null (0x00000000)
+ - private final 'stylesheets' 'Ljavafx/collections/ObservableList;' @316  a 'javafx/scene/Parent$4'{0x0000000604e6b148} (0xc09cd629)
+ - private 'tmp' 'Lcom/sun/javafx/geom/BaseBounds;' @320  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6b1a8} (0xc09cd635)
+ - private 'cachedBounds' 'Lcom/sun/javafx/geom/BaseBounds;' @324  a 'com/sun/javafx/geom/RectBounds'{0x0000000604e6b1c8} (0xc09cd639)
+ - private 'dirtyChildren' 'Ljava/util/ArrayList;' @328  null (0x00000000)
+ - private 'top' 'Ljavafx/scene/Node;' @332  null (0x00000000)
+ - private 'left' 'Ljavafx/scene/Node;' @336  null (0x00000000)
+ - private 'bottom' 'Ljavafx/scene/Node;' @340  null (0x00000000)
+ - private 'right' 'Ljavafx/scene/Node;' @344  null (0x00000000)
+ - private 'near' 'Ljavafx/scene/Node;' @348  null (0x00000000)
+ - private 'far' 'Ljavafx/scene/Node;' @352  null (0x00000000)
+ - private 'currentlyProcessedChild' 'Ljavafx/scene/Node;' @356  null (0x00000000)
+ - private 'snappedTopInset' 'D' @360  3.200000 (0x400999999999999a)
+ - private 'snappedRightInset' 'D' @368  3.200000 (0x400999999999999a)
+ - private 'snappedBottomInset' 'D' @376  3.200000 (0x400999999999999a)
+ - private 'snappedLeftInset' 'D' @384  3.200000 (0x400999999999999a)
+ - private 'lastUsedSnapScaleY' 'D' @392  1.250000 (0x3ff4000000000000)
+ - private 'lastUsedSnapScaleX' 'D' @400  1.250000 (0x3ff4000000000000)
+ - private '_width' 'D' @408  140.800000 (0x406199999999999a)
+ - private '_height' 'D' @416  24.000000 (0x4038000000000000)
+ - private '_minWidth' 'D' @424  -1.000000 (0xbff0000000000000)
+ - private '_minHeight' 'D' @432  -1.000000 (0xbff0000000000000)
+ - private '_prefWidth' 'D' @440  -1.000000 (0xbff0000000000000)
+ - private '_prefHeight' 'D' @448  -1.000000 (0xbff0000000000000)
+ - private '_maxWidth' 'D' @456  -1.000000 (0xbff0000000000000)
+ - private '_maxHeight' 'D' @464  -1.000000 (0xbff0000000000000)
+ - private '_snapToPixel' 'Z' @472  true (0x01)
+ - private 'cornersValid' 'Z' @473  false (0x00)
+ - private 'imageChangeListener' 'Ljavafx/beans/InvalidationListener;' @476  a 'javafx/scene/layout/Region$$Lambda+0x000002db55112098'{0x0000000604e6b210} (0xc09cd642)
+ - private 'snapToPixel' 'Ljavafx/beans/property/BooleanProperty;' @480  null (0x00000000)
+ - private 'padding' 'Ljavafx/beans/property/ObjectProperty;' @484  a 'javafx/scene/layout/Region$3'{0x0000000604e6b220} (0xc09cd644)
+ - private final 'background' 'Ljavafx/beans/property/ObjectProperty;' @488  a 'javafx/scene/layout/Region$4'{0x0000000604e6b250} (0xc09cd64a)
+ - private final 'border' 'Ljavafx/beans/property/ObjectProperty;' @492  a 'javafx/scene/layout/Region$5'{0x0000000604e6b280} (0xc09cd650)
+ - private 'opaqueInsets' 'Ljavafx/beans/property/ObjectProperty;' @496  null (0x00000000)
+ - private final 'insets' 'Ljavafx/scene/layout/Region$InsetsProperty;' @500  a 'javafx/scene/layout/Region$InsetsProperty'{0x0000000604e6b2b0} (0xc09cd656)
+ - private 'width' 'Ljavafx/beans/property/ReadOnlyDoubleWrapper;' @504  a 'javafx/scene/layout/Region$7'{0x0000000604e8ef88} (0xc09d1df1)
+ - private 'height' 'Ljavafx/beans/property/ReadOnlyDoubleWrapper;' @508  a 'javafx/scene/layout/Region$8'{0x0000000604e8f038} (0xc09d1e07)
+ - private 'minWidth' 'Ljavafx/beans/property/DoubleProperty;' @512  null (0x00000000)
+ - private 'minHeight' 'Ljavafx/beans/property/DoubleProperty;' @516  null (0x00000000)
+ - private 'prefWidth' 'Ljavafx/beans/property/DoubleProperty;' @520  null (0x00000000)
+ - private 'prefHeight' 'Ljavafx/beans/property/DoubleProperty;' @524  null (0x00000000)
+ - private 'maxWidth' 'Ljavafx/beans/property/DoubleProperty;' @528  null (0x00000000)
+ - private 'maxHeight' 'Ljavafx/beans/property/DoubleProperty;' @532  null (0x00000000)
+ - private 'shape' 'Ljavafx/beans/property/ObjectProperty;' @536  null (0x00000000)
+ - private '_shape' 'Ljavafx/scene/shape/Shape;' @540  null (0x00000000)
+ - private 'scaleShape' 'Ljavafx/beans/property/BooleanProperty;' @544  null (0x00000000)
+ - private 'centerShape' 'Ljavafx/beans/property/BooleanProperty;' @548  null (0x00000000)
+ - private 'cacheShape' 'Ljavafx/beans/property/BooleanProperty;' @552  null (0x00000000)
+ - private 'normalizedFillCorners' 'Ljava/util/List;' @556  null (0x00000000)
+ - private 'normalizedStrokeCorners' 'Ljava/util/List;' @560  null (0x00000000)
+ - private 'boundingBox' 'Ljavafx/geometry/Bounds;' @564  null (0x00000000)
+ - private 'skinCreationLocked' 'Z' @474  false (0x00)
+ - private 'styleableProperties' 'Ljava/util/List;' @568  a 'java/util/ArrayList'{0x0000000604e92e88} (0xc09d25d1)
+ - private 'skinBase' 'Ljavafx/scene/control/SkinBase;' @572  a 'javafx/scene/control/skin/TableCellSkin'{0x0000000604e8da40} (0xc09d1b48)
+ - private 'skin' 'Ljavafx/beans/property/ObjectProperty;' @576  a 'javafx/scene/control/Control$2'{0x0000000604e6b2f0} (0xc09cd65e)
+ - private 'tooltip' 'Ljavafx/beans/property/ObjectProperty;' @580  null (0x00000000)
+ - private 'contextMenu' 'Ljavafx/beans/property/ObjectProperty;' @584  a 'javafx/scene/control/Control$4'{0x0000000604e6b320} (0xc09cd664)
+ - private 'currentSkinClassName' 'Ljava/lang/String;' @588  "javafx.scene.control.skin.TableCellSkin"{0x00000006227307b8} (0xc44e60f7)
+ - private 'skinClassName' 'Ljavafx/beans/property/StringProperty;' @592  a 'javafx/scene/control/Control$5'{0x0000000604e90b48} (0xc09d2169)
+ - private 'text' 'Ljavafx/beans/property/StringProperty;' @596  a 'javafx/beans/property/SimpleStringProperty'{0x0000000604e6b558} (0xc09cd6ab)
+ - private 'alignment' 'Ljavafx/beans/property/ObjectProperty;' @600  a 'javafx/scene/control/Labeled$1'{0x0000000604e8f358} (0xc09d1e6b)
+ - private 'textAlignment' 'Ljavafx/beans/property/ObjectProperty;' @604  a 'javafx/scene/control/Labeled$2'{0x0000000604e8e2c0} (0xc09d1c58)
+ - private 'textOverrun' 'Ljavafx/beans/property/ObjectProperty;' @608  a 'javafx/scene/control/Labeled$3'{0x0000000604e8f4f8} (0xc09d1e9f)
+ - private 'ellipsisString' 'Ljavafx/beans/property/StringProperty;' @612  a 'javafx/scene/control/Labeled$4'{0x0000000604e8ec40} (0xc09d1d88)
+ - private 'wrapText' 'Ljavafx/beans/property/BooleanProperty;' @616  a 'javafx/scene/control/Labeled$5'{0x0000000604e8f568} (0xc09d1ead)
+ - private 'font' 'Ljavafx/beans/property/ObjectProperty;' @620  a 'javafx/scene/control/Labeled$6'{0x0000000604e7b230} (0xc09cf646)
+ - private 'graphic' 'Ljavafx/beans/property/ObjectProperty;' @624  a 'javafx/scene/control/Labeled$7'{0x0000000604e8f170} (0xc09d1e2e)
+ - private 'imageUrl' 'Ljavafx/css/StyleableStringProperty;' @628  null (0x00000000)
+ - private 'underline' 'Ljavafx/beans/property/BooleanProperty;' @632  a 'javafx/scene/control/Labeled$9'{0x0000000604e8e330} (0xc09d1c66)
+ - private 'lineSpacing' 'Ljavafx/beans/property/DoubleProperty;' @636  a 'javafx/scene/control/Labeled$10'{0x0000000604e8e3a0} (0xc09d1c74)
+ - private 'contentDisplay' 'Ljavafx/beans/property/ObjectProperty;' @640  a 'javafx/scene/control/Labeled$11'{0x0000000604e8f1e0} (0xc09d1e3c)
+ - private 'labelPadding' 'Ljavafx/beans/property/ObjectProperty;' @644  a 'javafx/scene/control/Labeled$12'{0x0000000604e8f250} (0xc09d1e4a)
+ - private 'graphicTextGap' 'Ljavafx/beans/property/DoubleProperty;' @648  a 'javafx/scene/control/Labeled$13'{0x0000000604e8f2c8} (0xc09d1e59)
+ - private 'textFill' 'Ljavafx/beans/property/ObjectProperty;' @652  a 'javafx/scene/control/Labeled$14'{0x0000000604e8d598} (0xc09d1ab3)
+ - private 'mnemonicParsing' 'Ljavafx/beans/property/BooleanProperty;' @656  a 'javafx/beans/property/SimpleBooleanProperty'{0x0000000604e8f3c8} (0xc09d1e79)
+ - private 'itemDirty' 'Z' @475  false (0x00)
+ - private 'item' 'Ljavafx/beans/property/ObjectProperty;' @660  a 'javafx/beans/property/SimpleObjectProperty'{0x0000000604e6b4d0} (0xc09cd69a)
+ - private 'empty' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @664  a 'javafx/scene/control/Cell$2'{0x0000000604e6b4f8} (0xc09cd69f)
+ - private 'selected' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @668  a 'javafx/scene/control/Cell$3'{0x0000000604e6b528} (0xc09cd6a5)
+ - private 'editing' 'Ljavafx/beans/property/ReadOnlyBooleanWrapper;' @672  null (0x00000000)
+ - private 'editable' 'Ljavafx/beans/property/BooleanProperty;' @676  null (0x00000000)
+ - private 'oldIndex' 'I' @680  -1 (0xffffffff)
+ - private 'index' 'Ljavafx/beans/property/ReadOnlyIntegerWrapper;' @684  a 'javafx/scene/control/IndexedCell$1'{0x0000000604e6b718} (0xc09cd6e3)
+ - private 'columnIndex' 'I' @688  2 (0x00000002)
+ - 'lockItemOnEdit' 'Z' @692  false (0x00)
+ - private 'itemDirty' 'Z' @693  false (0x00)
+ - private 'isLastVisibleColumn' 'Z' @694  false (0x00)
+ - private 'updateEditingIndex' 'Z' @695  true (0x01)
+ - private 'isFirstRun' 'Z' @696  false (0x00)
+ - private 'selectedListener' 'Ljavafx/collections/ListChangeListener;' @700  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7128'{0x0000000604e6b7f8} (0xc09cd6ff)
+ - private final 'focusedListener' 'Ljavafx/beans/InvalidationListener;' @704  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7340'{0x0000000604e6b808} (0xc09cd701)
+ - private final 'tableRowUpdateObserver' 'Ljavafx/beans/InvalidationListener;' @708  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7558'{0x0000000604e6b818} (0xc09cd703)
+ - private final 'editingListener' 'Ljavafx/beans/InvalidationListener;' @712  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7770'{0x0000000604e6b828} (0xc09cd705)
+ - private 'visibleLeafColumnsListener' 'Ljavafx/collections/ListChangeListener;' @716  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7988'{0x0000000604e6b838} (0xc09cd707)
+ - private 'columnStyleClassListener' 'Ljavafx/collections/ListChangeListener;' @720  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7ba0'{0x0000000604e6b848} (0xc09cd709)
+ - private final 'columnStyleListener' 'Ljavafx/beans/InvalidationListener;' @724  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b7db8'{0x0000000604e6b858} (0xc09cd70b)
+ - private final 'columnIdListener' 'Ljavafx/beans/InvalidationListener;' @728  a 'javafx/scene/control/TableCell$$Lambda+0x000002db552b8000'{0x0000000604e6b868} (0xc09cd70d)
+ - private final 'weakSelectedListener' 'Ljavafx/collections/WeakListChangeListener;' @732  a 'javafx/collections/WeakListChangeListener'{0x0000000604e6b878} (0xc09cd70f)
+ - private final 'weakFocusedListener' 'Ljavafx/beans/WeakInvalidationListener;' @736  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b8a8} (0xc09cd715)
+ - private final 'weaktableRowUpdateObserver' 'Ljavafx/beans/WeakInvalidationListener;' @740  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b8d8} (0xc09cd71b)
+ - private final 'weakEditingListener' 'Ljavafx/beans/WeakInvalidationListener;' @744  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b908} (0xc09cd721)
+ - private final 'weakColumnStyleListener' 'Ljavafx/beans/WeakInvalidationListener;' @748  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b938} (0xc09cd727)
+ - private final 'weakColumnIdListener' 'Ljavafx/beans/WeakInvalidationListener;' @752  a 'javafx/beans/WeakInvalidationListener'{0x0000000604e6b968} (0xc09cd72d)
+ - private final 'weakVisibleLeafColumnsListener' 'Ljavafx/collections/WeakListChangeListener;' @756  a 'javafx/collections/WeakListChangeListener'{0x0000000604e6b998} (0xc09cd733)
+ - private final 'weakColumnStyleClassListener' 'Ljavafx/collections/WeakListChangeListener;' @760  a 'javafx/collections/WeakListChangeListener'{0x0000000604e6b9c8} (0xc09cd739)
+ - private 'tableColumn' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @764  a 'javafx/scene/control/TableCell$1'{0x0000000604e6b9f8} (0xc09cd73f)
+ - private 'tableView' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @768  a 'javafx/scene/control/TableCell$2'{0x0000000604e6bbe0} (0xc09cd77c)
+ - private 'tableRow' 'Ljavafx/beans/property/ReadOnlyObjectWrapper;' @772  a 'javafx/beans/property/ReadOnlyObjectWrapper'{0x0000000604e6ba28} (0xc09cd745)
+ - private 'editingCellAtStartEdit' 'Ljavafx/scene/control/TablePosition;' @776  null (0x00000000)
+ - private 'currentObservableValue' 'Ljavafx/beans/value/ObservableValue;' @780  null (0x00000000)
+ - private 'oldRowItemRef' 'Ljava/lang/ref/WeakReference;' @784  null (0x00000000)
+ - final synthetic 'this$0' 'Ljavafx/scene/control/TableColumn$1;' @788  a 'javafx/scene/control/TableColumn$1'{0x0000000622732d00} (0xc44e65a0)
+stack at sp + 6 slots: 0x000002db3e948164 is at entry_point+324 in (nmethod*)0x000002db3e947e10
+Compiled method (c2)   48523 4232       4       javafx.scene.Parent::requestLayout (14 bytes)
+ total in heap  [0x000002db3e947e10,0x000002db3e948c90] = 3712
+ relocation     [0x000002db3e947f70,0x000002db3e947ff8] = 136
+ constants      [0x000002db3e948000,0x000002db3e948020] = 32
+ main code      [0x000002db3e948020,0x000002db3e948890] = 2160
+ stub code      [0x000002db3e948890,0x000002db3e9488c8] = 56
+ oops           [0x000002db3e9488c8,0x000002db3e9488d8] = 16
+ metadata       [0x000002db3e9488d8,0x000002db3e948970] = 152
+ scopes data    [0x000002db3e948970,0x000002db3e948ae8] = 376
+ scopes pcs     [0x000002db3e948ae8,0x000002db3e948bf8] = 272
+ dependencies   [0x000002db3e948bf8,0x000002db3e948c20] = 40
+ handler table  [0x000002db3e948c20,0x000002db3e948c80] = 96
+ nul chk table  [0x000002db3e948c80,0x000002db3e948c90] = 16
+stack at sp + 7 slots: 0x000000ddb37fda90 is pointing into the stack for thread: 0x000002db999bde00
+
+--------------------------------------------------------------------------------
+Decoding CodeBlob, name: vtable chunks, at  [0x000002db3e290980, 0x000002db3e291388]  2568 bytes
+[MachCode]
+  0x000002db3e290980: 0000 0000 | 0000 0000 | 0100 1700 | 0000 0100 | 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 
+  0x000002db3e2909a0: 488b 98c8 | 0100 00ff | 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e2909c0: 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0300 1700 | 0000 0100 
+  0x000002db3e2909e0: 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 | 488b 98d8 | 0100 00ff | 6340 0000 | 0000 0000 
+  0x000002db3e290a00: 0000 0000 | 0000 0000 | 0000 7e00 | 0700 0000 | 4c8b 7008 | 488b 0044 | 8b52 0849 | bb00 0000 
+  0x000002db3e290a20: 54db 0200 | 004d 03d3 | 458b 9aa0 | 0000 004b | 8b9c dac0 | 0100 004f | 8d9c dad0 | 0100 004d 
+  0x000002db3e290a40: 33ed 493b | c675 2448 | 85db 7445 | 483b c374 | 3549 8b1b | 4983 c310 | 483b c374 | 2948 85db 
+  0x000002db3e290a60: 75ef eb2d | 498b 1b49 | 83c3 1048 | 3bc3 450f | 446b f84c | 3bf3 7407 | 4885 db75 | e7eb 124d 
+  0x000002db3e290a80: 85ed 74cd | eb04 458b | 6bf8 4b8b | 1c2a ff63 | 40e9 ea6b | eeff 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e290aa0: 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e290ac0: 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e290ae0: 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e290b00: 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0200 7f00 | 0700 0000 
+  0x000002db3e290b20: 4c8b 7008 | 488b 0044 | 8b52 0849 | bb00 0000 | 54db 0200 | 004d 03d3 | 458b 9aa0 | 0000 004b 
+  0x000002db3e290b40: 8b9c dac0 | 0100 004f | 8d9c dad0 | 0100 004d | 33ed 493b | c675 2448 | 85db 7446 | 483b c374 
+  0x000002db3e290b60: 3549 8b1b | 4983 c310 | 483b c374 | 2948 85db | 75ef eb2e | 498b 1b49 | 83c3 1048 | 3bc3 450f 
+  0x000002db3e290b80: 446b f84c | 3bf3 7407 | 4885 db75 | e7eb 134d | 85ed 74cd | eb04 458b | 6bf8 4b8b | 5c2a 10ff 
+  0x000002db3e290ba0: 6340 e9d9 | 6aee ff00 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e290bc0: 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0100 7f00 | 0700 0000 | 4c8b 7008 | 488b 0044 
+  0x000002db3e290be0: 8b52 0849 | bb00 0000 | 54db 0200 | 004d 03d3 | 458b 9aa0 | 0000 004b | 8b9c dac0 | 0100 004f 
+  0x000002db3e290c00: 8d9c dad0 | 0100 004d | 33ed 493b | c675 2448 | 85db 7446 | 483b c374 | 3549 8b1b | 4983 c310 
+  0x000002db3e290c20: 483b c374 | 2948 85db | 75ef eb2e | 498b 1b49 | 83c3 1048 | 3bc3 450f | 446b f84c | 3bf3 7407 
+  0x000002db3e290c40: 4885 db75 | e7eb 134d | 85ed 74cd | eb04 458b | 6bf8 4b8b | 5c2a 08ff | 6340 e921 | 6aee ff00 
+  0x000002db3e290c60: 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e290c80: 0000 0000 | 0000 0000 | 0300 7f00 | 0700 0000 | 4c8b 7008 | 488b 0044 | 8b52 0849 | bb00 0000 
+  0x000002db3e290ca0: 54db 0200 | 004d 03d3 | 458b 9aa0 | 0000 004b | 8b9c dac0 | 0100 004f | 8d9c dad0 | 0100 004d 
+  0x000002db3e290cc0: 33ed 493b | c675 2448 | 85db 7446 | 483b c374 | 3549 8b1b | 4983 c310 | 483b c374 | 2948 85db 
+  0x000002db3e290ce0: 75ef eb2e | 498b 1b49 | 83c3 1048 | 3bc3 450f | 446b f84c | 3bf3 7407 | 4885 db75 | e7eb 134d 
+  0x000002db3e290d00: 85ed 74cd | eb04 458b | 6bf8 4b8b | 5c2a 18ff | 6340 e969 | 69ee ff00 | 0000 0000 | 0000 0000 
+  0x000002db3e290d20: 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e290d40: 0f00 1700 | 0000 0100 | 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 | 488b 9838 | 0200 00ff 
+  0x000002db3e290d60: 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0700 7f00 | 0700 0000 | 4c8b 7008 | 488b 0044 
+  0x000002db3e290d80: 8b52 0849 | bb00 0000 | 54db 0200 | 004d 03d3 | 458b 9aa0 | 0000 004b | 8b9c dac0 | 0100 004f 
+  0x000002db3e290da0: 8d9c dad0 | 0100 004d | 33ed 493b | c675 2448 | 85db 7446 | 483b c374 | 3549 8b1b | 4983 c310 
+  0x000002db3e290dc0: 483b c374 | 2948 85db | 75ef eb2e | 498b 1b49 | 83c3 1048 | 3bc3 450f | 446b f84c | 3bf3 7407 
+  0x000002db3e290de0: 4885 db75 | e7eb 134d | 85ed 74cd | eb04 458b | 6bf8 4b8b | 5c2a 38ff | 6340 e981 | 68ee ff00 
+  0x000002db3e290e00: 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e290e20: 0000 0000 | 0000 0000 | 0800 1700 | 0000 0100 | 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 
+  0x000002db3e290e40: 488b 9800 | 0200 00ff | 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0700 1700 | 0000 0100 
+  0x000002db3e290e60: 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 | 488b 98f8 | 0100 00ff | 6340 0000 | 0000 0000 
+  0x000002db3e290e80: 0000 0000 | 0000 0000 | 0900 1700 | 0000 0100 | 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 
+  0x000002db3e290ea0: 488b 9808 | 0200 00ff | 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0400 7f00 | 0700 0000 
+  0x000002db3e290ec0: 4c8b 7008 | 488b 0044 | 8b52 0849 | bb00 0000 | 54db 0200 | 004d 03d3 | 458b 9aa0 | 0000 004b 
+  0x000002db3e290ee0: 8b9c dac0 | 0100 004f | 8d9c dad0 | 0100 004d | 33ed 493b | c675 2448 | 85db 7446 | 483b c374 
+  0x000002db3e290f00: 3549 8b1b | 4983 c310 | 483b c374 | 2948 85db | 75ef eb2e | 498b 1b49 | 83c3 1048 | 3bc3 450f 
+  0x000002db3e290f20: 446b f84c | 3bf3 7407 | 4885 db75 | e7eb 134d | 85ed 74cd | eb04 458b | 6bf8 4b8b | 5c2a 20ff 
+  0x000002db3e290f40: 6340 e939 | 67ee ff00 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e290f60: 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 2800 1700 | 0000 0100 | 8b42 0849 | ba00 0000 
+  0x000002db3e290f80: 54db 0200 | 0049 03c2 | 488b 9800 | 0300 00ff | 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e290fa0: 0600 1700 | 0000 0100 | 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 | 488b 98f0 | 0100 00ff 
+  0x000002db3e290fc0: 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0500 7f00 | 0700 0000 | 4c8b 7008 | 488b 0044 
+  0x000002db3e290fe0: 8b52 0849 | bb00 0000 | 54db 0200 | 004d 03d3 | 458b 9aa0 | 0000 004b | 8b9c dac0 | 0100 004f 
+  0x000002db3e291000: 8d9c dad0 | 0100 004d | 33ed 493b | c675 2448 | 85db 7446 | 483b c374 | 3549 8b1b | 4983 c310 
+  0x000002db3e291020: 483b c374 | 2948 85db | 75ef eb2e | 498b 1b49 | 83c3 1048 | 3bc3 450f | 446b f84c | 3bf3 7407 
+  0x000002db3e291040: 4885 db75 | e7eb 134d | 85ed 74cd | eb04 458b | 6bf8 4b8b | 5c2a 28ff | 6340 e921 | 66ee ff00 
+  0x000002db3e291060: 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e291080: 0000 0000 | 0000 0000 | 0200 1700 | 0000 0100 | 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 
+  0x000002db3e2910a0: 488b 98d0 | 0100 00ff | 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 2500 1700 | 0000 0100 
+  0x000002db3e2910c0: 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 | 488b 98e8 | 0200 00ff | 6340 0000 | 0000 0000 
+  0x000002db3e2910e0: 0000 0000 | 0000 0000 | 1900 1700 | 0000 0100 | 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 
+  0x000002db3e291100: 488b 9888 | 0200 00ff | 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 1f00 1700 | 0000 0100 
+  0x000002db3e291120: 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 | 488b 98b8 | 0200 00ff | 6340 0000 | 0000 0000 
+  0x000002db3e291140: 0000 0000 | 0000 0000 | 0800 7f00 | 0700 0000 | 4c8b 7008 | 488b 0044 | 8b52 0849 | bb00 0000 
+  0x000002db3e291160: 54db 0200 | 004d 03d3 | 458b 9aa0 | 0000 004b | 8b9c dac0 | 0100 004f | 8d9c dad0 | 0100 004d 
+  0x000002db3e291180: 33ed 493b | c675 2448 | 85db 7446 | 483b c374 | 3549 8b1b | 4983 c310 | 483b c374 | 2948 85db 
+  0x000002db3e2911a0: 75ef eb2e | 498b 1b49 | 83c3 1048 | 3bc3 450f | 446b f84c | 3bf3 7407 | 4885 db75 | e7eb 134d 
+  0x000002db3e2911c0: 85ed 74cd | eb04 458b | 6bf8 4b8b | 5c2a 40ff | 6340 e9a9 | 64ee ff00 | 0000 0000 | 0000 0000 
+  0x000002db3e2911e0: 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e291200: 3700 1700 | 0000 0100 | 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 | 488b 9878 | 0300 00ff 
+  0x000002db3e291220: 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0c00 1700 | 0000 0100 | 8b42 0849 | ba00 0000 
+  0x000002db3e291240: 54db 0200 | 0049 03c2 | 488b 9820 | 0200 00ff | 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e291260: 0d00 1700 | 0000 0100 | 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 | 488b 9828 | 0200 00ff 
+  0x000002db3e291280: 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 1800 1700 | 0000 0100 | 8b42 0849 | ba00 0000 
+  0x000002db3e2912a0: 54db 0200 | 0049 03c2 | 488b 9880 | 0200 00ff | 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e2912c0: 1300 1700 | 0000 0100 | 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 | 488b 9858 | 0200 00ff 
+  0x000002db3e2912e0: 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 0500 1700 | 0000 0100 | 8b42 0849 | ba00 0000 
+  0x000002db3e291300: 54db 0200 | 0049 03c2 | 488b 98e8 | 0100 00ff | 6340 0000 | 0000 0000 | 800c 293e | db02 0000 
+  0x000002db3e291320: 3000 1700 | 0000 0100 | 8b42 0849 | ba00 0000 | 54db 0200 | 0049 03c2 | 488b 9840 | 0300 00ff 
+  0x000002db3e291340: 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 | 3800 1700 | 0000 0100 | 8b42 0849 | ba00 0000 
+  0x000002db3e291360: 54db 0200 | 0049 03c2 | 488b 9880 | 0300 00ff | 6340 0000 | 0000 0000 | 0000 0000 | 0000 0000 
+  0x000002db3e291380: 0000 0000 | 0000 0000 
+[/MachCode]
+--------------------------------------------------------------------------------
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x000002dbb998a350, length=21, elements={
+0x000002db2cf59240, 0x000002db535da270, 0x000002db535dccd0, 0x000002db535dd720,
+0x000002db535e0420, 0x000002db535e10d0, 0x000002db535e9d90, 0x000002db5360aed0,
+0x000002db5360d510, 0x000002db53708830, 0x000002db993147a0, 0x000002db997333c0,
+0x000002db99b1c6d0, 0x000002db999bde00, 0x000002db9a0a7120, 0x000002db9a0a3ab0,
+0x000002db9a25ede0, 0x000002dba3662db0, 0x000002dba3663ad0, 0x000002dbb5402bd0,
+0x000002dbb5405b80
+}
+
+Java Threads: ( => current thread )
+  0x000002db2cf59240 JavaThread "main"                              [_thread_blocked, id=11692, stack(0x000000ddb2300000,0x000000ddb2400000) (1024K)]
+  0x000002db535da270 JavaThread "Reference Handler"          daemon [_thread_blocked, id=2548, stack(0x000000ddb2b00000,0x000000ddb2c00000) (1024K)]
+  0x000002db535dccd0 JavaThread "Finalizer"                  daemon [_thread_blocked, id=18056, stack(0x000000ddb2c00000,0x000000ddb2d00000) (1024K)]
+  0x000002db535dd720 JavaThread "Signal Dispatcher"          daemon [_thread_blocked, id=7096, stack(0x000000ddb2d00000,0x000000ddb2e00000) (1024K)]
+  0x000002db535e0420 JavaThread "Attach Listener"            daemon [_thread_blocked, id=19156, stack(0x000000ddb2e00000,0x000000ddb2f00000) (1024K)]
+  0x000002db535e10d0 JavaThread "Service Thread"             daemon [_thread_blocked, id=14068, stack(0x000000ddb2f00000,0x000000ddb3000000) (1024K)]
+  0x000002db535e9d90 JavaThread "Monitor Deflation Thread"   daemon [_thread_blocked, id=3500, stack(0x000000ddb3000000,0x000000ddb3100000) (1024K)]
+  0x000002db5360aed0 JavaThread "C2 CompilerThread0"         daemon [_thread_blocked, id=17824, stack(0x000000ddb3100000,0x000000ddb3200000) (1024K)]
+  0x000002db5360d510 JavaThread "C1 CompilerThread0"         daemon [_thread_blocked, id=3000, stack(0x000000ddb3200000,0x000000ddb3300000) (1024K)]
+  0x000002db53708830 JavaThread "Common-Cleaner"             daemon [_thread_blocked, id=19316, stack(0x000000ddb3300000,0x000000ddb3400000) (1024K)]
+  0x000002db993147a0 JavaThread "Notification Thread"        daemon [_thread_blocked, id=3116, stack(0x000000ddb3600000,0x000000ddb3700000) (1024K)]
+  0x000002db997333c0 JavaThread "QuantumRenderer-0"          daemon [_thread_blocked, id=2088, stack(0x000000ddb3500000,0x000000ddb3600000) (1024K)]
+  0x000002db99b1c6d0 JavaThread "InvokeLaterDispatcher"      daemon [_thread_blocked, id=17988, stack(0x000000ddb3400000,0x000000ddb3500000) (1024K)]
+=>0x000002db999bde00 JavaThread "JavaFX Application Thread"         [_thread_in_Java, id=18088, stack(0x000000ddb3700000,0x000000ddb3800000) (1024K)]
+  0x000002db9a0a7120 JavaThread "Thread-1"                   daemon [_thread_in_native, id=15060, stack(0x000000ddb4700000,0x000000ddb4800000) (1024K)]
+  0x000002db9a0a3ab0 JavaThread "JavaFX-Launcher"                   [_thread_blocked, id=15776, stack(0x000000ddb4800000,0x000000ddb4900000) (1024K)]
+  0x000002db9a25ede0 JavaThread "Prism Font Disposer"        daemon [_thread_blocked, id=4996, stack(0x000000ddb5300000,0x000000ddb5400000) (1024K)]
+  0x000002dba3662db0 JavaThread "Cleaner-0"                  daemon [_thread_blocked, id=8532, stack(0x000000ddb5700000,0x000000ddb5800000) (1024K)]
+  0x000002dba3663ad0 JavaThread "mysql-cj-abandoned-connection-cleanup" daemon [_thread_blocked, id=17780, stack(0x000000ddb5200000,0x000000ddb5300000) (1024K)]
+  0x000002dbb5402bd0 JavaThread "C2 CompilerThread1"         daemon [_thread_in_native, id=11712, stack(0x000000ddb5800000,0x000000ddb5900000) (1024K)]
+  0x000002dbb5405b80 JavaThread "C2 CompilerThread2"         daemon [_thread_blocked, id=10200, stack(0x000000ddb5900000,0x000000ddb5a00000) (1024K)]
+Total: 21
+
+Other Threads:
+  0x000002db52ae14c0 VMThread "VM Thread"                           [id=13460, stack(0x000000ddb2a00000,0x000000ddb2b00000) (1024K)]
+  0x000002db52acf160 WatcherThread "VM Periodic Task Thread"        [id=7884, stack(0x000000ddb2900000,0x000000ddb2a00000) (1024K)]
+  0x000002db2cfff400 WorkerThread "GC Thread#0"                     [id=18852, stack(0x000000ddb2400000,0x000000ddb2500000) (1024K)]
+  0x000002db9a0c9760 WorkerThread "GC Thread#1"                     [id=5624, stack(0x000000ddb4900000,0x000000ddb4a00000) (1024K)]
+  0x000002db9a0d6dd0 WorkerThread "GC Thread#2"                     [id=7864, stack(0x000000ddb4a00000,0x000000ddb4b00000) (1024K)]
+  0x000002db9a0d7170 WorkerThread "GC Thread#3"                     [id=17024, stack(0x000000ddb4b00000,0x000000ddb4c00000) (1024K)]
+  0x000002db9a133270 WorkerThread "GC Thread#4"                     [id=11624, stack(0x000000ddb4c00000,0x000000ddb4d00000) (1024K)]
+  0x000002db9a150d90 WorkerThread "GC Thread#5"                     [id=2372, stack(0x000000ddb4d00000,0x000000ddb4e00000) (1024K)]
+  0x000002db9a1514d0 WorkerThread "GC Thread#6"                     [id=18124, stack(0x000000ddb4e00000,0x000000ddb4f00000) (1024K)]
+  0x000002db9a151c10 WorkerThread "GC Thread#7"                     [id=2456, stack(0x000000ddb4f00000,0x000000ddb5000000) (1024K)]
+  0x000002db9a151fb0 WorkerThread "GC Thread#8"                     [id=17456, stack(0x000000ddb5000000,0x000000ddb5100000) (1024K)]
+  0x000002db9a152350 WorkerThread "GC Thread#9"                     [id=7612, stack(0x000000ddb5100000,0x000000ddb5200000) (1024K)]
+  0x000002db2d011dc0 ConcurrentGCThread "G1 Main Marker"            [id=12060, stack(0x000000ddb2500000,0x000000ddb2600000) (1024K)]
+  0x000002db2d013740 WorkerThread "G1 Conc#0"                       [id=11868, stack(0x000000ddb2600000,0x000000ddb2700000) (1024K)]
+  0x000002dba3861ca0 WorkerThread "G1 Conc#1"                       [id=3028, stack(0x000000ddb5a00000,0x000000ddb5b00000) (1024K)]
+  0x000002dba3862780 WorkerThread "G1 Conc#2"                       [id=2632, stack(0x000000ddb5b00000,0x000000ddb5c00000) (1024K)]
+  0x000002db5299fdf0 ConcurrentGCThread "G1 Refine#0"               [id=16892, stack(0x000000ddb2700000,0x000000ddb2800000) (1024K)]
+  0x000002db529a0610 ConcurrentGCThread "G1 Service"                [id=1152, stack(0x000000ddb2800000,0x000000ddb2900000) (1024K)]
+Total: 18
+
+Threads with active compile tasks:
+C2 CompilerThread1    48539 4668   !   4       javafx.scene.CssStyleHelper::transitionToState (1039 bytes)
+Total: 1
+
+VM state: not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000604800000, size: 8120 MB, Compressed Oops mode: Zero based, Oop shift amount: 3
+
+CDS archive(s) mapped at: [0x000002db54000000-0x000002db54c90000-0x000002db54c90000), size 13172736, SharedBaseAddress: 0x000002db54000000, ArchiveRelocationMode: 1.
+Compressed class space mapped at: 0x000002db55000000-0x000002db95000000, reserved size: 1073741824
+Narrow klass base: 0x000002db54000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
+
+GC Precious Log:
+ CardTable entry size: 512
+ Card Set container configuration: InlinePtr #cards 4 size 8 Array Of Cards #cards 32 size 80 Howl #buckets 8 coarsen threshold 7372 Howl Bitmap #cards 1024 size 144 coarsen threshold 921 Card regions per heap region 1 cards per card region 8192
+ CPUs: 12 total, 12 available
+ Memory: 32469M
+ Large Page Support: Disabled
+ NUMA Support: Disabled
+ Compressed Oops: Enabled (Zero based)
+ Heap Region Size: 4M
+ Heap Min Capacity: 8M
+ Heap Initial Capacity: 508M
+ Heap Max Capacity: 8120M
+ Pre-touch: Disabled
+ Parallel Workers: 10
+ Concurrent Workers: 3
+ Concurrent Refinement Workers: 10
+ Periodic GC: Disabled
+
+Heap:
+ garbage-first heap   total 69632K, used 61117K [0x0000000604800000, 0x0000000800000000)
+  region size 4096K, 16 young (65536K), 3 survivors (12288K)
+ Metaspace       used 23668K, committed 24064K, reserved 1114112K
+  class space    used 3364K, committed 3584K, reserved 1048576K
+
+Heap Regions: E=young(eden), S=young(survivor), O=old, HS=humongous(starts), HC=humongous(continues), CS=collection set, F=free, TAMS=top-at-mark-start, PB=parsable bottom
+|   0|0x0000000604800000, 0x0000000604aa0c10, 0x0000000604c00000| 65%| O|Cm|TAMS 0x0000000604800000| PB 0x0000000604800000| Complete 
+|   1|0x0000000604c00000, 0x0000000604f35500, 0x0000000605000000| 80%| E|  |TAMS 0x0000000604c00000| PB 0x0000000604c00000| Complete 
+|   2|0x0000000605000000, 0x0000000605400000, 0x0000000605400000|100%| E|CS|TAMS 0x0000000605000000| PB 0x0000000605000000| Complete 
+|   3|0x0000000605400000, 0x0000000605800000, 0x0000000605800000|100%| E|CS|TAMS 0x0000000605400000| PB 0x0000000605400000| Complete 
+|   4|0x0000000605800000, 0x0000000605c00000, 0x0000000605c00000|100%| E|CS|TAMS 0x0000000605800000| PB 0x0000000605800000| Complete 
+|   5|0x0000000605c00000, 0x0000000606000000, 0x0000000606000000|100%| E|CS|TAMS 0x0000000605c00000| PB 0x0000000605c00000| Complete 
+|   6|0x0000000606000000, 0x0000000606400000, 0x0000000606400000|100%| E|CS|TAMS 0x0000000606000000| PB 0x0000000606000000| Complete 
+|   7|0x0000000606400000, 0x0000000606800000, 0x0000000606800000|100%| E|CS|TAMS 0x0000000606400000| PB 0x0000000606400000| Complete 
+|   8|0x0000000606800000, 0x0000000606c00000, 0x0000000606c00000|100%| E|CS|TAMS 0x0000000606800000| PB 0x0000000606800000| Complete 
+|   9|0x0000000606c00000, 0x0000000607000000, 0x0000000607000000|100%| E|CS|TAMS 0x0000000606c00000| PB 0x0000000606c00000| Complete 
+|  10|0x0000000607000000, 0x0000000607400000, 0x0000000607400000|100%| E|CS|TAMS 0x0000000607000000| PB 0x0000000607000000| Complete 
+|  11|0x0000000607400000, 0x0000000607800000, 0x0000000607800000|100%| E|CS|TAMS 0x0000000607400000| PB 0x0000000607400000| Complete 
+|  12|0x0000000607800000, 0x0000000607c00000, 0x0000000607c00000|100%| E|CS|TAMS 0x0000000607800000| PB 0x0000000607800000| Complete 
+| 117|0x0000000621c00000, 0x0000000621d0e998, 0x0000000622000000| 26%| S|CS|TAMS 0x0000000621c00000| PB 0x0000000621c00000| Complete 
+| 118|0x0000000622000000, 0x0000000622400000, 0x0000000622400000|100%| S|CS|TAMS 0x0000000622000000| PB 0x0000000622000000| Complete 
+| 119|0x0000000622400000, 0x0000000622800000, 0x0000000622800000|100%| S|CS|TAMS 0x0000000622400000| PB 0x0000000622400000| Complete 
+| 126|0x0000000624000000, 0x0000000624400000, 0x0000000624400000|100%| E|CS|TAMS 0x0000000624000000| PB 0x0000000624000000| Complete 
+
+Card table byte_map: [0x000002db478a0000,0x000002db48880000] _byte_map_base: 0x000002db4487c000
+
+Marking Bits: (CMBitMap*) 0x000002db2d000710
+ Bits: [0x000002db48880000, 0x000002db50760000)
+
+Polling page: 0x000002db2d020000
+
+Metaspace:
+
+Usage:
+  Non-class:     19.83 MB used.
+      Class:      3.29 MB used.
+       Both:     23.11 MB used.
+
+Virtual space:
+  Non-class space:       64.00 MB reserved,      20.00 MB ( 31%) committed,  1 nodes.
+      Class space:        1.00 GB reserved,       3.50 MB ( <1%) committed,  1 nodes.
+             Both:        1.06 GB reserved,      23.50 MB (  2%) committed. 
+
+Chunk freelists:
+   Non-Class:  11.88 MB
+       Class:  12.55 MB
+        Both:  24.42 MB
+
+MaxMetaspaceSize: unlimited
+CompressedClassSpaceSize: 1.00 GB
+Initial GC threshold: 21.00 MB
+Current GC threshold: 35.12 MB
+CDS: on
+ - commit_granule_bytes: 65536.
+ - commit_granule_words: 8192.
+ - virtual_space_node_default_size: 8388608.
+ - enlarge_chunks_in_place: 1.
+ - use_allocation_guard: 0.
+
+
+Internal statistics:
+
+num_allocs_failed_limit: 3.
+num_arena_births: 408.
+num_arena_deaths: 0.
+num_vsnodes_births: 2.
+num_vsnodes_deaths: 0.
+num_space_committed: 376.
+num_space_uncommitted: 0.
+num_chunks_returned_to_freelist: 3.
+num_chunks_taken_from_freelist: 1224.
+num_chunk_merges: 3.
+num_chunk_splits: 860.
+num_chunks_enlarged: 639.
+num_inconsistent_stats: 0.
+
+CodeHeap 'non-profiled nmethods': size=120000Kb used=2697Kb max_used=2697Kb free=117302Kb
+ bounds [0x000002db3e710000, 0x000002db3e9c0000, 0x000002db45c40000]
+CodeHeap 'profiled nmethods': size=120000Kb used=9857Kb max_used=9857Kb free=110142Kb
+ bounds [0x000002db36c40000, 0x000002db375f0000, 0x000002db3e170000]
+CodeHeap 'non-nmethods': size=5760Kb used=1860Kb max_used=1908Kb free=3899Kb
+ bounds [0x000002db3e170000, 0x000002db3e3e0000, 0x000002db3e710000]
+ total_blobs=5667 nmethods=4803 adapters=766
+ compilation: enabled
+              stopped_count=0, restarted_count=0
+ full_count=0
+
+Compilation events (20 events):
+Event: 48.421 Thread 0x000002db5360d510 nmethod 4801 0x000002db375de510 code [0x000002db375de6c0, 0x000002db375de9a8]
+Event: 48.421 Thread 0x000002db5360d510 4802       3       javafx.scene.text.Text$StyleableProperties$8::getStyleableProperty (9 bytes)
+Event: 48.421 Thread 0x000002db5360d510 nmethod 4802 0x000002db375dea90 code [0x000002db375dec60, 0x000002db375df000]
+Event: 48.421 Thread 0x000002db5360d510 4803       3       javafx.scene.text.Text$StyleableProperties$8::getStyleableProperty (8 bytes)
+Event: 48.421 Thread 0x000002db5360d510 nmethod 4803 0x000002db375df110 code [0x000002db375df2c0, 0x000002db375df510]
+Event: 48.421 Thread 0x000002db5360d510 4786   !   3       com.sun.javafx.text.GlyphLayout::getInstance (42 bytes)
+Event: 48.422 Thread 0x000002db5360d510 nmethod 4786 0x000002db375df610 code [0x000002db375df840, 0x000002db375e0048]
+Event: 48.422 Thread 0x000002db5360d510 4787       3       com.sun.javafx.text.GlyphLayout::dispose (12 bytes)
+Event: 48.422 Thread 0x000002dbb5405b80 nmethod 4626 0x000002db3e9a8990 code [0x000002db3e9a8b40, 0x000002db3e9a8c70]
+Event: 48.422 Thread 0x000002db5360d510 nmethod 4787 0x000002db375e0390 code [0x000002db375e0540, 0x000002db375e06a8]
+Event: 48.422 Thread 0x000002dbb5405b80 4630       4       java.lang.Math::ulp (103 bytes)
+Event: 48.423 Thread 0x000002dbb5405b80 nmethod 4630 0x000002db3e9a8d90 code [0x000002db3e9a8f40, 0x000002db3e9a9040]
+Event: 48.423 Thread 0x000002dbb5405b80 4602       4       com.sun.javafx.binding.ExpressionHelper::addListener (44 bytes)
+Event: 48.426 Thread 0x000002dbb5405b80 nmethod 4602 0x000002db3e9a9110 code [0x000002db3e9a92c0, 0x000002db3e9a9700]
+Event: 48.426 Thread 0x000002dbb5405b80 4616       4       javafx.css.StyleableObjectProperty::<init> (11 bytes)
+Event: 48.428 Thread 0x000002dbb5405b80 nmethod 4616 0x000002db3e9a9890 code [0x000002db3e9a9a20, 0x000002db3e9a9d20]
+Event: 48.428 Thread 0x000002dbb5405b80 4625       4       javafx.scene.paint.Color::to32BitInteger (45 bytes)
+Event: 48.428 Thread 0x000002dbb5405b80 nmethod 4625 0x000002db3e9a9d90 code [0x000002db3e9a9f00, 0x000002db3e9a9f78]
+Event: 48.428 Thread 0x000002dbb5405b80 4646       4       javafx.scene.Node$ReadOnlyObjectWrapperManualFire::fireValueChangedEvent (1 bytes)
+Event: 48.428 Thread 0x000002dbb5405b80 nmethod 4646 0x000002db3e9aa090 code [0x000002db3e9aa220, 0x000002db3e9aa2a8]
+
+GC Heap History (6 events):
+Event: 2.798 GC heap before
+{Heap before GC invocations=0 (full 0):
+ garbage-first heap   total 520192K, used 20480K [0x0000000604800000, 0x0000000800000000)
+  region size 4096K, 6 young (24576K), 0 survivors (0K)
+ Metaspace       used 4769K, committed 4992K, reserved 1114112K
+  class space    used 557K, committed 640K, reserved 1048576K
+}
+Event: 2.803 GC heap after
+{Heap after GC invocations=1 (full 0):
+ garbage-first heap   total 520192K, used 2628K [0x0000000604800000, 0x0000000800000000)
+  region size 4096K, 1 young (4096K), 1 survivors (4096K)
+ Metaspace       used 4769K, committed 4992K, reserved 1114112K
+  class space    used 557K, committed 640K, reserved 1048576K
+}
+Event: 15.890 GC heap before
+{Heap before GC invocations=1 (full 0):
+ garbage-first heap   total 520192K, used 47684K [0x0000000604800000, 0x0000000800000000)
+  region size 4096K, 12 young (49152K), 1 survivors (4096K)
+ Metaspace       used 15962K, committed 16320K, reserved 1114112K
+  class space    used 2068K, committed 2240K, reserved 1048576K
+}
+Event: 15.896 GC heap after
+{Heap after GC invocations=2 (full 0):
+ garbage-first heap   total 520192K, used 8934K [0x0000000604800000, 0x0000000800000000)
+  region size 4096K, 2 young (8192K), 2 survivors (8192K)
+ Metaspace       used 15962K, committed 16320K, reserved 1114112K
+  class space    used 2068K, committed 2240K, reserved 1048576K
+}
+Event: 16.500 GC heap before
+{Heap before GC invocations=2 (full 0):
+ garbage-first heap   total 520192K, used 33510K [0x0000000604800000, 0x0000000800000000)
+  region size 4096K, 9 young (36864K), 2 survivors (8192K)
+ Metaspace       used 21165K, committed 21504K, reserved 1114112K
+  class space    used 3150K, committed 3328K, reserved 1048576K
+}
+Event: 16.508 GC heap after
+{Heap after GC invocations=3 (full 0):
+ garbage-first heap   total 520192K, used 11965K [0x0000000604800000, 0x0000000800000000)
+  region size 4096K, 3 young (12288K), 3 survivors (12288K)
+ Metaspace       used 21165K, committed 21504K, reserved 1114112K
+  class space    used 3150K, committed 3328K, reserved 1048576K
+}
+
+Dll operation events (20 events):
+Event: 0.561 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-locale-l1-1-0.dll
+Event: 0.566 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-math-l1-1-0.dll
+Event: 0.570 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-multibyte-l1-1-0.dll
+Event: 0.577 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-private-l1-1-0.dll
+Event: 0.582 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-process-l1-1-0.dll
+Event: 0.587 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-runtime-l1-1-0.dll
+Event: 0.593 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-stdio-l1-1-0.dll
+Event: 0.597 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-string-l1-1-0.dll
+Event: 0.601 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-time-l1-1-0.dll
+Event: 0.605 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-utility-l1-1-0.dll
+Event: 0.625 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\ucrtbase.dll
+Event: 0.633 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\vcruntime140.dll
+Event: 0.639 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\vcruntime140_1.dll
+Event: 0.651 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\msvcp140.dll
+Event: 0.655 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\msvcp140_1.dll
+Event: 0.664 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\msvcp140_2.dll
+Event: 0.716 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\prism_d3d.dll
+Event: 2.596 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\glass.dll
+Event: 2.805 Loaded shared library C:\Program Files\Java\jdk-21\bin\jimage.dll
+Event: 2.973 Loaded shared library C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\javafx_font.dll
+
+Deoptimization events (20 events):
+Event: 48.275 Thread 0x000002db999bde00 DEOPT PACKING pc=0x000002db3e973554 sp=0x000000ddb37fc4d0
+Event: 48.275 Thread 0x000002db999bde00 DEOPT UNPACKING pc=0x000002db3e1c46a2 sp=0x000000ddb37fc3e0 mode 2
+Event: 48.275 Thread 0x000002db999bde00 Uncommon trap: trap_request=0xffffffbe fr.pc=0x000002db3e973554 relative=0x0000000000004474
+Event: 48.275 Thread 0x000002db999bde00 Uncommon trap: reason=profile_predicate action=maybe_recompile pc=0x000002db3e973554 method=javafx.scene.CssStyleHelper$CacheContainer.<init>(Ljavafx/scene/Node;Lcom/sun/javafx/css/StyleMap;I)V @ 164 c2
+Event: 48.275 Thread 0x000002db999bde00 DEOPT PACKING pc=0x000002db3e973554 sp=0x000000ddb37fb9a0
+Event: 48.275 Thread 0x000002db999bde00 DEOPT UNPACKING pc=0x000002db3e1c46a2 sp=0x000000ddb37fb8b0 mode 2
+Event: 48.276 Thread 0x000002db999bde00 Uncommon trap: trap_request=0xffffffbe fr.pc=0x000002db3e973554 relative=0x0000000000004474
+Event: 48.276 Thread 0x000002db999bde00 Uncommon trap: reason=profile_predicate action=maybe_recompile pc=0x000002db3e973554 method=javafx.scene.CssStyleHelper$CacheContainer.<init>(Ljavafx/scene/Node;Lcom/sun/javafx/css/StyleMap;I)V @ 164 c2
+Event: 48.276 Thread 0x000002db999bde00 DEOPT PACKING pc=0x000002db3e973554 sp=0x000000ddb37fb9a0
+Event: 48.276 Thread 0x000002db999bde00 DEOPT UNPACKING pc=0x000002db3e1c46a2 sp=0x000000ddb37fb8b0 mode 2
+Event: 48.317 Thread 0x000002db999bde00 DEOPT PACKING pc=0x000002db373ef413 sp=0x000000ddb37fbd50
+Event: 48.317 Thread 0x000002db999bde00 DEOPT UNPACKING pc=0x000002db3e1c4e42 sp=0x000000ddb37fb2c8 mode 0
+Event: 48.342 Thread 0x000002db999bde00 DEOPT PACKING pc=0x000002db3720221c sp=0x000000ddb37fbcf0
+Event: 48.342 Thread 0x000002db999bde00 DEOPT UNPACKING pc=0x000002db3e1c4e42 sp=0x000000ddb37fb150 mode 0
+Event: 48.352 Thread 0x000002db999bde00 DEOPT PACKING pc=0x000002db3720221c sp=0x000000ddb37fb460
+Event: 48.352 Thread 0x000002db999bde00 DEOPT UNPACKING pc=0x000002db3e1c4e42 sp=0x000000ddb37fa8c0 mode 0
+Event: 48.363 Thread 0x000002db999bde00 DEOPT PACKING pc=0x000002db373ef413 sp=0x000000ddb37fbc70
+Event: 48.363 Thread 0x000002db999bde00 DEOPT UNPACKING pc=0x000002db3e1c4e42 sp=0x000000ddb37fb1e8 mode 0
+Event: 48.364 Thread 0x000002db999bde00 DEOPT PACKING pc=0x000002db3720221c sp=0x000000ddb37fbb50
+Event: 48.364 Thread 0x000002db999bde00 DEOPT UNPACKING pc=0x000002db3e1c4e42 sp=0x000000ddb37fafb0 mode 0
+
+Classes loaded (20 events):
+Event: 16.485 Loading class java/lang/FdLibm
+Event: 16.485 Loading class java/lang/FdLibm done
+Event: 16.570 Loading class jdk/internal/icu/impl/UCharacterProperty
+Event: 16.570 Loading class jdk/internal/icu/impl/UCharacterProperty done
+Event: 16.570 Loading class jdk/internal/icu/impl/UCharacterProperty$1
+Event: 16.570 Loading class jdk/internal/icu/impl/UCharacterProperty$BiDiIntProperty
+Event: 16.570 Loading class jdk/internal/icu/impl/UCharacterProperty$IntProperty
+Event: 16.570 Loading class jdk/internal/icu/impl/UCharacterProperty$IntProperty done
+Event: 16.570 Loading class jdk/internal/icu/impl/UCharacterProperty$BiDiIntProperty done
+Event: 16.570 Loading class jdk/internal/icu/impl/UCharacterProperty$1 done
+Event: 16.570 Loading class jdk/internal/icu/impl/UCharacterProperty$IsAcceptable
+Event: 16.570 Loading class jdk/internal/icu/impl/UCharacterProperty$IsAcceptable done
+Event: 16.570 Loading class jdk/internal/icu/util/VersionInfo
+Event: 16.571 Loading class jdk/internal/icu/util/VersionInfo done
+Event: 16.725 Loading class java/lang/CharacterData01
+Event: 16.725 Loading class java/lang/CharacterData01 done
+Event: 17.035 Loading class java/lang/FdLibm$Atan2
+Event: 17.035 Loading class java/lang/FdLibm$Atan2 done
+Event: 17.094 Loading class java/lang/FdLibm$Acos
+Event: 17.095 Loading class java/lang/FdLibm$Acos done
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (20 events):
+Event: 16.608 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x00000006079243e0}> (0x00000006079243e0) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.630 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x000000060793a2a0}> (0x000000060793a2a0) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.635 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x00000006079472e8}> (0x00000006079472e8) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.635 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x0000000607948ef0}> (0x0000000607948ef0) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.685 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x0000000607974288}> (0x0000000607974288) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.686 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x0000000607975e68}> (0x0000000607975e68) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.704 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x00000006079cbb98}> (0x00000006079cbb98) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.704 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x00000006079cd728}> (0x00000006079cd728) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.708 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x00000006079ee768}> (0x00000006079ee768) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.708 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x00000006079f02f0}> (0x00000006079f02f0) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.732 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x0000000607b931c0}> (0x0000000607b931c0) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.732 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x0000000607b94d50}> (0x0000000607b94d50) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.732 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x0000000607b968f8}> (0x0000000607b968f8) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.732 Thread 0x000002db999bde00 Exception <a 'java/io/FileNotFoundException'{0x0000000607b98480}> (0x0000000607b98480) 
+thrown [s\open\src\hotspot\share\prims\jni.cpp, line 520]
+Event: 16.890 Thread 0x000002db999bde00 Exception <a 'java/lang/NoSuchMethodError'{0x000000060736e198}: 'void java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(java.lang.Object, java.lang.Object, int, int)'> (0x000000060736e198) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 16.891 Thread 0x000002db999bde00 Exception <a 'java/lang/NoSuchMethodError'{0x00000006073744d8}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.newInvokeSpecial(java.lang.Object, java.lang.Object, int, int)'> (0x00000006073744d8) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 16.891 Thread 0x000002db999bde00 Exception <a 'java/lang/NoSuchMethodError'{0x00000006073789a8}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(java.lang.Object, java.lang.Object, java.lang.Object, int, int)'> (0x00000006073789a8) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 23.459 Thread 0x000002db999bde00 Implicit null exception at 0x000002db3e913984 to 0x000002db3e91a35c
+Event: 23.493 Thread 0x000002db999bde00 Exception <a 'java/lang/NoSuchMethodError'{0x00000006065391e0}: 'int java.lang.invoke.DirectMethodHandle$Holder.invokeVirtual(java.lang.Object, java.lang.Object)'> (0x00000006065391e0) 
+thrown [s\open\src\hotspot\share\interpreter\linkResolver.cpp, line 773]
+Event: 23.542 Thread 0x000002db999bde00 Implicit null exception at 0x000002db3e836908 to 0x000002db3e837260
+
+ZGC Phase Switch (0 events):
+No events
+
+VM Operations (20 events):
+Event: 16.725 Executing VM operation: HandshakeAllThreads (Deoptimize)
+Event: 16.725 Executing VM operation: HandshakeAllThreads (Deoptimize) done
+Event: 16.992 Executing VM operation: ICBufferFull
+Event: 16.992 Executing VM operation: ICBufferFull done
+Event: 18.993 Executing VM operation: Cleanup
+Event: 18.993 Executing VM operation: Cleanup done
+Event: 20.994 Executing VM operation: Cleanup
+Event: 20.994 Executing VM operation: Cleanup done
+Event: 21.995 Executing VM operation: Cleanup
+Event: 21.995 Executing VM operation: Cleanup done
+Event: 22.996 Executing VM operation: Cleanup
+Event: 22.996 Executing VM operation: Cleanup done
+Event: 23.504 Executing VM operation: ICBufferFull
+Event: 23.504 Executing VM operation: ICBufferFull done
+Event: 23.613 Executing VM operation: ICBufferFull
+Event: 23.613 Executing VM operation: ICBufferFull done
+Event: 25.613 Executing VM operation: Cleanup
+Event: 25.614 Executing VM operation: Cleanup done
+Event: 47.623 Executing VM operation: Cleanup
+Event: 47.624 Executing VM operation: Cleanup done
+
+Events (20 events):
+Event: 2.992 Thread 0x000002db9a25ede0 Thread added: 0x000002db9a25ede0
+Event: 3.310 Thread 0x000002db9a25ede0 Thread exited: 0x000002db9a25ede0
+Event: 3.338 Thread 0x000002db9a25ede0 Thread added: 0x000002db9a25ede0
+Event: 3.713 Thread 0x000002dba3662db0 Thread added: 0x000002dba3662db0
+Event: 4.088 Thread 0x000002db9a1b7f10 Thread exited: 0x000002db9a1b7f10
+Event: 15.699 Thread 0x000002dba3663ad0 Thread added: 0x000002dba3663ad0
+Event: 15.888 Thread 0x000002dba3b444f0 Thread added: 0x000002dba3b444f0
+Event: 16.403 Thread 0x000002db9a6f1a70 Thread added: 0x000002db9a6f1a70
+Event: 17.467 Thread 0x000002db9a6f1a70 Thread exited: 0x000002db9a6f1a70
+Event: 17.467 Thread 0x000002dba3b444f0 Thread exited: 0x000002dba3b444f0
+Event: 18.113 Thread 0x000002dbb9efe250 Thread added: 0x000002dbb9efe250
+Event: 18.747 Thread 0x000002dbb9efe250 Thread exited: 0x000002dbb9efe250
+Event: 18.795 Thread 0x000002dbb9efe250 Thread added: 0x000002dbb9efe250
+Event: 19.353 Thread 0x000002dbb9efe250 Thread exited: 0x000002dbb9efe250
+Event: 23.291 Thread 0x000002db9a73ea40 Thread added: 0x000002db9a73ea40
+Event: 23.475 Thread 0x000002db9a6f1a70 Thread added: 0x000002db9a6f1a70
+Event: 24.088 Thread 0x000002db9a6f1a70 Thread exited: 0x000002db9a6f1a70
+Event: 24.088 Thread 0x000002db9a73ea40 Thread exited: 0x000002db9a73ea40
+Event: 48.247 Thread 0x000002dbb5402bd0 Thread added: 0x000002dbb5402bd0
+Event: 48.247 Thread 0x000002dbb5405b80 Thread added: 0x000002dbb5405b80
+
+
+Dynamic libraries:
+0x00007ff757f00000 - 0x00007ff757f10000 	C:\Program Files\Java\jdk-21\bin\java.exe
+0x00007ffd7dc40000 - 0x00007ffd7dea7000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffd7c490000 - 0x00007ffd7c559000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffd7b040000 - 0x00007ffd7b42f000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffd7ad90000 - 0x00007ffd7aedb000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffd71d60000 - 0x00007ffd71d7b000 	C:\Program Files\Java\jdk-21\bin\VCRUNTIME140.dll
+0x00007ffd6f930000 - 0x00007ffd6f949000 	C:\Program Files\Java\jdk-21\bin\jli.dll
+0x00007ffd7c600000 - 0x00007ffd7c6b4000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffd7bdd0000 - 0x00007ffd7be79000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffd7c360000 - 0x00007ffd7c406000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffd7bcb0000 - 0x00007ffd7bdc8000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffd7cf30000 - 0x00007ffd7d0f5000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffd7b4d0000 - 0x00007ffd7b4f7000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffd61570000 - 0x00007ffd61803000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.7309_none_3e05feeae336a044\COMCTL32.dll
+0x00007ffd7ba60000 - 0x00007ffd7ba8b000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffd7b5c0000 - 0x00007ffd7b6ec000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffd7af90000 - 0x00007ffd7b033000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffd70d10000 - 0x00007ffd70d1b000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffd7c6c0000 - 0x00007ffd7c6f1000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffd71d50000 - 0x00007ffd71d5c000 	C:\Program Files\Java\jdk-21\bin\vcruntime140_1.dll
+0x00007ffd6f4f0000 - 0x00007ffd6f57e000 	C:\Program Files\Java\jdk-21\bin\msvcp140.dll
+0x00007ffcec2c0000 - 0x00007ffcecfdd000 	C:\Program Files\Java\jdk-21\bin\server\jvm.dll
+0x00007ffd7be80000 - 0x00007ffd7bef4000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffd7a5f0000 - 0x00007ffd7a64e000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007ffd6ba50000 - 0x00007ffd6ba85000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffd7a5d0000 - 0x00007ffd7a5e4000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007ffd79b00000 - 0x00007ffd79b1b000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffd6f920000 - 0x00007ffd6f92a000 	C:\Program Files\Java\jdk-21\bin\jimage.dll
+0x00007ffd78440000 - 0x00007ffd78682000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ffd7d100000 - 0x00007ffd7d486000 	C:\WINDOWS\System32\combase.dll
+0x00007ffd7bfb0000 - 0x00007ffd7c086000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffd4fe80000 - 0x00007ffd4febc000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ffd7aee0000 - 0x00007ffd7af85000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ffd6f8f0000 - 0x00007ffd6f90f000 	C:\Program Files\Java\jdk-21\bin\java.dll
+0x00007ffd7d490000 - 0x00007ffd7dbe3000 	C:\WINDOWS\System32\SHELL32.dll
+0x00007ffd7b870000 - 0x00007ffd7b9da000 	C:\WINDOWS\System32\wintypes.dll
+0x00007ffd78950000 - 0x00007ffd791ae000 	C:\WINDOWS\SYSTEM32\windows.storage.dll
+0x00007ffd7c090000 - 0x00007ffd7c185000 	C:\WINDOWS\System32\SHCORE.dll
+0x00007ffd7c420000 - 0x00007ffd7c486000 	C:\WINDOWS\System32\shlwapi.dll
+0x00007ffd7acb0000 - 0x00007ffd7acd9000 	C:\WINDOWS\SYSTEM32\profapi.dll
+0x00007ffd58650000 - 0x00007ffd58727000 	C:\Program Files\Java\jdk-21\bin\jsvml.dll
+0x00007ffd6f8e0000 - 0x00007ffd6f8f0000 	C:\Program Files\Java\jdk-21\bin\net.dll
+0x00007ffd720f0000 - 0x00007ffd72218000 	C:\WINDOWS\SYSTEM32\WINHTTP.dll
+0x00007ffd7a050000 - 0x00007ffd7a0bb000 	C:\WINDOWS\system32\mswsock.dll
+0x00007ffd6f4d0000 - 0x00007ffd6f4e6000 	C:\Program Files\Java\jdk-21\bin\nio.dll
+0x00007ffd6f480000 - 0x00007ffd6f498000 	C:\Program Files\Java\jdk-21\bin\zip.dll
+0x000002db2d400000 - 0x000002db2d403000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-console-l1-1-0.dll
+0x000002db2d410000 - 0x000002db2d413000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-console-l1-2-0.dll
+0x000002db2d420000 - 0x000002db2d423000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-datetime-l1-1-0.dll
+0x000002db2d430000 - 0x000002db2d433000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-debug-l1-1-0.dll
+0x000002db2d440000 - 0x000002db2d443000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-errorhandling-l1-1-0.dll
+0x000002db539d0000 - 0x000002db539d4000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-file-l1-1-0.dll
+0x000002db539e0000 - 0x000002db539e3000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-file-l1-2-0.dll
+0x000002db539f0000 - 0x000002db539f3000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-file-l2-1-0.dll
+0x000002db53a00000 - 0x000002db53a03000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-handle-l1-1-0.dll
+0x000002db53a10000 - 0x000002db53a13000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-heap-l1-1-0.dll
+0x000002db53a20000 - 0x000002db53a23000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-interlocked-l1-1-0.dll
+0x000002db53a30000 - 0x000002db53a33000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-libraryloader-l1-1-0.dll
+0x000002db53a40000 - 0x000002db53a43000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-localization-l1-2-0.dll
+0x000002db53a50000 - 0x000002db53a53000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-memory-l1-1-0.dll
+0x000002db53a60000 - 0x000002db53a63000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-namedpipe-l1-1-0.dll
+0x000002db53a70000 - 0x000002db53a73000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-processenvironment-l1-1-0.dll
+0x000002db53a80000 - 0x000002db53a83000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-processthreads-l1-1-0.dll
+0x000002db53a90000 - 0x000002db53a93000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-processthreads-l1-1-1.dll
+0x000002db53aa0000 - 0x000002db53aa3000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-profile-l1-1-0.dll
+0x000002db53ab0000 - 0x000002db53ab3000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-rtlsupport-l1-1-0.dll
+0x000002db53ac0000 - 0x000002db53ac3000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-string-l1-1-0.dll
+0x000002db53ad0000 - 0x000002db53ad3000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-synch-l1-1-0.dll
+0x000002db53ae0000 - 0x000002db53ae3000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-synch-l1-2-0.dll
+0x000002db53af0000 - 0x000002db53af3000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-sysinfo-l1-1-0.dll
+0x000002db53b00000 - 0x000002db53b03000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-timezone-l1-1-0.dll
+0x000002db53b10000 - 0x000002db53b13000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-core-util-l1-1-0.dll
+0x000002db53b20000 - 0x000002db53b23000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-conio-l1-1-0.dll
+0x000002db53b30000 - 0x000002db53b34000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-convert-l1-1-0.dll
+0x000002db53b40000 - 0x000002db53b43000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-environment-l1-1-0.dll
+0x000002db53b50000 - 0x000002db53b53000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-filesystem-l1-1-0.dll
+0x000002db53b60000 - 0x000002db53b63000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-heap-l1-1-0.dll
+0x000002db53b70000 - 0x000002db53b73000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-locale-l1-1-0.dll
+0x000002db53b80000 - 0x000002db53b85000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-math-l1-1-0.dll
+0x000002db53b90000 - 0x000002db53b95000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-multibyte-l1-1-0.dll
+0x000002db53ba0000 - 0x000002db53bb0000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-private-l1-1-0.dll
+0x000002db53bb0000 - 0x000002db53bb3000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-process-l1-1-0.dll
+0x000002db53bc0000 - 0x000002db53bc4000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-runtime-l1-1-0.dll
+0x000002db53bd0000 - 0x000002db53bd4000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-stdio-l1-1-0.dll
+0x000002db53be0000 - 0x000002db53be4000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-string-l1-1-0.dll
+0x000002db53bf0000 - 0x000002db53bf3000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-time-l1-1-0.dll
+0x000002db53c00000 - 0x000002db53c03000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\api-ms-win-crt-utility-l1-1-0.dll
+0x00007ffd2f910000 - 0x00007ffd2fa0c000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\ucrtbase.dll
+0x00007ffd6f2c0000 - 0x00007ffd6f2db000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\vcruntime140.dll
+0x00007ffd6f460000 - 0x00007ffd6f46c000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\vcruntime140_1.dll
+0x00007ffd45240000 - 0x00007ffd452ce000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\msvcp140.dll
+0x00007ffd7ba90000 - 0x00007ffd7bc27000 	C:\WINDOWS\System32\ole32.dll
+0x00007ffd6f2b0000 - 0x00007ffd6f2b9000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\msvcp140_1.dll
+0x00007ffd585e0000 - 0x00007ffd5860f000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\msvcp140_2.dll
+0x00007ffd459a0000 - 0x00007ffd459cf000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\prism_d3d.dll
+0x00007ffd427c0000 - 0x00007ffd42973000 	C:\WINDOWS\system32\d3d9.dll
+0x00007ffd77c20000 - 0x00007ffd77c50000 	C:\WINDOWS\SYSTEM32\dwmapi.dll
+0x00007ffd77c70000 - 0x00007ffd77cb4000 	C:\WINDOWS\SYSTEM32\dxcore.dll
+0x00007ffd77990000 - 0x00007ffd77a3b000 	C:\WINDOWS\system32\uxtheme.dll
+0x00007ffd39180000 - 0x00007ffd393f3000 	C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_eb07181cd8456323\igdumdim64.dll
+0x00007ffd37c40000 - 0x00007ffd39177000 	C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_eb07181cd8456323\igd9trinity64.dll
+0x00007ffd77aa0000 - 0x00007ffd77bdb000 	C:\WINDOWS\system32\dxgi.dll
+0x00007ffd6b410000 - 0x00007ffd6b850000 	C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_eb07181cd8456323\igdgmm64.dll
+0x00007ffd6b940000 - 0x00007ffd6b966000 	C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_eb07181cd8456323\igc64.dll
+0x00007ffd37b50000 - 0x00007ffd37b9d000 	C:\WINDOWS\SYSTEM32\ControlLib.dll
+0x00007ffd7a9f0000 - 0x00007ffd7aa47000 	C:\WINDOWS\SYSTEM32\CFGMGR32.dll
+0x00007ffd6b9b0000 - 0x00007ffd6ba4c000 	C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_eb07181cd8456323\IntelControlLib.dll
+0x00007ffd754e0000 - 0x00007ffd75543000 	C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll
+0x00007ffd365e0000 - 0x00007ffd37b08000 	C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_eb07181cd8456323\igd9dxva64.dll
+0x00007ffd7c700000 - 0x00007ffd7cb8a000 	C:\WINDOWS\System32\SETUPAPI.dll
+0x00007ffd348b0000 - 0x00007ffd365de000 	C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_eb07181cd8456323\media_bin_64.dll
+0x00007ffd39480000 - 0x00007ffd394c2000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\glass.dll
+0x00007ffd7ce30000 - 0x00007ffd7cf20000 	C:\WINDOWS\System32\COMDLG32.dll
+0x00007ffd7c1f0000 - 0x00007ffd7c34e000 	C:\WINDOWS\System32\MSCTF.dll
+0x00007ffd67500000 - 0x00007ffd6b409000 	C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_eb07181cd8456323\igc1464.dll
+0x00007ffd2c1d0000 - 0x00007ffd2c319000 	C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_eb07181cd8456323\igdml64.dll
+0x00007ffd132d0000 - 0x00007ffd132f9000 	C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_eb07181cd8456323\igdinfo64.dll
+0x00007ffd45160000 - 0x00007ffd45174000 	C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64\javafx_font.dll
+0x00007ffd76230000 - 0x00007ffd76497000 	C:\WINDOWS\SYSTEM32\dwrite.dll
+0x00007ffd7cd70000 - 0x00007ffd7ce20000 	C:\WINDOWS\System32\clbcatq.dll
+0x00007ffd75ff0000 - 0x00007ffd76220000 	C:\WINDOWS\SYSTEM32\WindowsCodecs.dll
+0x00007ffd3d440000 - 0x00007ffd3d49a000 	C:\WINDOWS\system32\dataexchange.dll
+0x00007ffd6e120000 - 0x00007ffd6e364000 	C:\WINDOWS\system32\twinapi.appcore.dll
+0x00007ffd402c0000 - 0x00007ffd402ec000 	C:\Program Files\Common Files\Microsoft Shared\Ink\rtscom.dll
+0x00007ffd626c0000 - 0x00007ffd62808000 	C:\WINDOWS\SYSTEM32\textinputframework.dll
+0x00007ffd773e0000 - 0x00007ffd77507000 	C:\WINDOWS\SYSTEM32\CoreMessaging.dll
+0x00007ffd6dbb0000 - 0x00007ffd6de92000 	C:\WINDOWS\SYSTEM32\CoreUIComponents.dll
+0x00007ffd7a2a0000 - 0x00007ffd7a2ac000 	C:\WINDOWS\SYSTEM32\CRYPTBASE.DLL
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.7309_none_3e05feeae336a044;C:\Program Files\Java\jdk-21\bin\server;C:\Users\MSI\.openjfx\cache\21.0.1+6\amd64;C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_eb07181cd8456323;C:\Program Files\Common Files\Microsoft Shared\Ink
+
+VM Arguments:
+jvm_args: --module-path=C:\Users\MSI\Desktop\java_project\wedding_planner1\wedding_planner\target\classes;C:\Users\MSI\.m2\repository\org\openjfx\javafx-base\21.0.1\javafx-base-21.0.1-win.jar;C:\Users\MSI\.m2\repository\org\openjfx\javafx-controls\21.0.1\javafx-controls-21.0.1-win.jar;C:\Users\MSI\.m2\repository\org\openjfx\javafx-fxml\21.0.1\javafx-fxml-21.0.1-win.jar;C:\Users\MSI\.m2\repository\org\openjfx\javafx-graphics\21.0.1\javafx-graphics-21.0.1-win.jar --add-modules=wedding.planner -Djdk.module.main=wedding.planner 
+java_command: wedding.planner/ui.WeddingPlannerApp
+java_class_path (initial): C:\Users\MSI\.m2\repository\com\google\protobuf\protobuf-java\4.26.1\protobuf-java-4.26.1.jar;C:\Users\MSI\.m2\repository\com\mysql\mysql-connector-j\9.1.0\mysql-connector-j-9.1.0.jar;C:\Users\MSI\.m2\repository\org\openjfx\javafx-base\21.0.1\javafx-base-21.0.1.jar;C:\Users\MSI\.m2\repository\org\openjfx\javafx-controls\21.0.1\javafx-controls-21.0.1.jar;C:\Users\MSI\.m2\repository\org\openjfx\javafx-fxml\21.0.1\javafx-fxml-21.0.1.jar;C:\Users\MSI\.m2\repository\org\openjfx\javafx-graphics\21.0.1\javafx-graphics-21.0.1.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 3                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 10                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 4194304                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 532676608                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 8514437120                                {product} {ergonomic}
+   size_t MaxNewSize                               = 5108662272                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 4194304                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5839372                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122909434                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122909434                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 8514437120                             {manageable} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags foldmultilines=false
+ #1: stderr all=off uptime,level,tags foldmultilines=false
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Java\jdk-21
+PATH=C:\Program Files\Common Files\Oracle\Java\javapath;C:\oraclexe\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\xampp\php;C:\composer;C:\altera\13.1\quartus\bin;C:\ProgramData\chocolatey\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.12\bin;C:\Users\MSI\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\MSI\AppData\Local\Programs\Python\Python313\;C:\Users\MSI\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\MSI\AppData\Local\Programs\Python\Python312\;C:\Users\MSI\AppData\Local\Programs\Python\Launcher\;C:\Users\MSI\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\PyCharm 2023.3.5\bin;;C:\Users\MSI\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\MSI\AppData\Roaming\Composer\vendor\bin;C:\Users\MSI\Downloads\PortableGit\cmd;C:\Program Files\CodeBlocks\MinGW\bin;C:\Users\MSI\AppData\Local\pip\cursor\resources\app\bin;C:\Program Files\mosquitto;C:\Program Files\JetBrains\IntelliJ IDEA 2025.2.1\bin;C:\Program Files\Java\jdk-21;
+USERNAME=MSI
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+TMP=C:\Users\MSI\AppData\Local\Temp
+TEMP=C:\Users\MSI\AppData\Local\Temp
+
+
+
+
+Periodic native trim disabled
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.7623)
+OS uptime: 0 days 0:10 hours
+Hyper-V role detected
+
+CPU: total 12 (initial active 12) (6 cores per cpu, 2 threads per core) family 6 model 154 stepping 3 microcode 0x424, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, clwb, hv, serialize, rdtscp, rdpid, fsrm, f16c, cet_ibt, cet_ss
+Processor Information for processor 0
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 1
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 2
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 3
+  Max Mhz: 2000, Current Mhz: 1520, Mhz Limit: 2000
+Processor Information for processor 4
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 5
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 6
+  Max Mhz: 2000, Current Mhz: 1520, Mhz Limit: 2000
+Processor Information for processor 7
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 8
+  Max Mhz: 2000, Current Mhz: 1466, Mhz Limit: 2000
+Processor Information for processor 9
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 10
+  Max Mhz: 2000, Current Mhz: 2000, Mhz Limit: 2000
+Processor Information for processor 11
+  Max Mhz: 2000, Current Mhz: 1466, Mhz Limit: 2000
+
+Memory: 4k page, system-wide physical 32469M (19723M free)
+TotalPageFile size 34517M (AvailPageFile size 22027M)
+current process WorkingSet (physical memory assigned to process): 589M, peak: 593M
+current process commit charge ("private bytes"): 613M, peak: 1016M
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (21.0.8+12-LTS-250) for windows-amd64 JRE (21.0.8+12-LTS-250), built on 2025-06-27T08:11:22Z by "mach5one" with MS VC++ 17.6 (VS2022)
+
+END.

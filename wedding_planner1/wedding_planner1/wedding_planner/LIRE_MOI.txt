@@ -1,0 +1,169 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║              🎉 WEDDING PLANNER - INTERFACES JAVAFX 🎉         ║
+║                                                                ║
+║         ✅ INTERFACES GRAPHIQUES CRÉÉES AVEC SUCCÈS !          ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+
+📋 FICHIERS CRÉÉS :
+═══════════════════════════════════════════════════════════════════
+
+✅ Application JavaFX :
+   📄 src/main/java/ui/WeddingPlannerApp.java
+
+✅ Contrôleurs :
+   📄 src/main/java/ui/controller/MainMenuController.java
+   📄 src/main/java/ui/controller/EvenementController.java
+   📄 src/main/java/ui/controller/InviteController.java
+
+✅ Interfaces FXML :
+   📄 src/main/resources/fxml/MainMenu.fxml
+   📄 src/main/resources/fxml/EvenementView.fxml
+   📄 src/main/resources/fxml/InviteView.fxml
+
+✅ Configuration :
+   📄 pom.xml (modifié - dépendances JavaFX ajoutées)
+   📄 src/main/java/module-info.java
+
+✅ Documentation :
+   📄 START_HERE.md ⭐ COMMENCEZ ICI !
+   📄 GUIDE_DEMARRAGE.md
+   📄 README_JAVAFX.md
+   📄 INTERFACES_JAVAFX.md
+
+✅ Scripts de lancement :
+   📄 open_with_intellij.bat
+   📄 run_app.ps1
+
+
+🎯 FONCTIONNALITÉS IMPLÉMENTÉES :
+═══════════════════════════════════════════════════════════════════
+
+📅 GESTION DES ÉVÉNEMENTS :
+   ✓ Affichage en tableau (TableView)
+   ✓ Ajout d'événements
+   ✓ Modification d'événements
+   ✓ Suppression avec confirmation
+   ✓ Types : HENNA, WTIYA, KATB_EN_SDEK, MARIAGE
+   ✓ Validation des champs
+   ✓ Messages d'erreur/succès
+
+👥 GESTION DES INVITÉS :
+   ✓ Affichage en tableau (TableView)
+   ✓ Ajout d'invités
+   ✓ Modification d'invités
+   ✓ Suppression avec confirmation
+   ✓ Statuts : INVITE, CONFIRME, REFUSE
+   ✓ Nombre d'accompagnants (0-10)
+   ✓ Filtrage par statut
+   ✓ Validation des champs
+   ✓ Messages d'erreur/succès
+
+
+🚀 COMMENT LANCER L'APPLICATION :
+═══════════════════════════════════════════════════════════════════
+
+OPTION 1 - IntelliJ IDEA (RECOMMANDÉ) :
+   1. Double-cliquez sur : open_with_intellij.bat
+   2. Attendez le chargement des dépendances Maven
+   3. Ouvrez : src/main/java/ui/WeddingPlannerApp.java
+   4. Clic droit → Run 'WeddingPlannerApp.main()'
+
+OPTION 2 - Maven (si installé) :
+   cd C:\Users\MSI\Desktop\java_project\wedding_planner1\wedding_planner
+   mvn javafx:run
+
+OPTION 3 - Script PowerShell :
+   .\run_app.ps1
+
+
+📖 LISEZ EN PREMIER :
+═══════════════════════════════════════════════════════════════════
+
+⭐ START_HERE.md        → Guide ultra-rapide avec visuels
+📚 GUIDE_DEMARRAGE.md   → Guide détaillé pas à pas
+📘 README_JAVAFX.md     → Documentation technique complète
+
+
+💡 CONSEILS IMPORTANTS :
+═══════════════════════════════════════════════════════════════════
+
+📅 Format de date pour les événements :
+   Format : dd/MM/yyyy HH:mm
+   Exemple : 25/12/2026 18:00
+
+⚠️ Champs obligatoires :
+   Événements : Type, Lieu, Date, Coût
+   Invités : Nom, Téléphone, Statut
+
+🎨 Interface utilisateur :
+   - Interface moderne avec icônes emoji
+   - Couleurs distinctives par section
+   - Confirmations avant suppression
+   - Messages de validation
+
+
+🎨 APERÇU VISUEL :
+═══════════════════════════════════════════════════════════════════
+
+MENU PRINCIPAL :
+┌────────────────────────┐
+│   Wedding Planner      │
+│                        │
+│  [Gestion Événements]  │ ← Ouvre interface événements
+│  [Gestion Invités]     │ ← Ouvre interface invités
+│  [Quitter]             │ ← Ferme l'application
+└────────────────────────┘
+
+
+INTERFACE ÉVÉNEMENTS :
+┌─────────────────────────────────────────────┐
+│ Gestion des Événements                      │
+├─────────────────────────────────────────────┤
+│ Tableau     │  Formulaire                   │
+│ [Données]   │  Type: [▼]                   │
+│             │  Lieu: [_____]               │
+│             │  Date: [_____]               │
+│             │  Coût: [_____]               │
+│             │  Notes: [____]               │
+│             │                               │
+│             │  [➕][✏️][🗑️]              │
+└─────────────────────────────────────────────┘
+
+
+INTERFACE INVITÉS :
+┌─────────────────────────────────────────────┐
+│ Gestion des Invités                         │
+├─────────────────────────────────────────────┤
+│ Tableau     │  Formulaire                   │
+│ [Données]   │  Nom: [_____]                │
+│             │  Tel: [_____]                │
+│ [🔍 Filtrer]│  Email: [____]               │
+│             │  Statut: [▼]                 │
+│             │  Accomp: [⊟0⊞]               │
+│             │  Notes: [____]               │
+│             │                               │
+│             │  [➕][✏️][🗑️]              │
+└─────────────────────────────────────────────┘
+
+
+✅ STATUS : PRÊT À L'EMPLOI !
+═══════════════════════════════════════════════════════════════════
+
+Votre application est complète et fonctionnelle !
+
+Prochaines étapes :
+1. Ouvrez le projet dans IntelliJ IDEA
+2. Laissez Maven télécharger les dépendances JavaFX
+3. Lancez WeddingPlannerApp
+4. Testez les fonctionnalités !
+
+
+🎊 PROFITEZ DE VOTRE NOUVELLE APPLICATION ! 🎊
+
+
+═══════════════════════════════════════════════════════════════════
+Pour plus d'aide, consultez START_HERE.md
+═══════════════════════════════════════════════════════════════════
